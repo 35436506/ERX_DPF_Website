@@ -1,0 +1,146 @@
+0	[index.html]	Trang chủ · ERX Demand Planning
+1	[index.html]	Bỏ qua điều hướng
+2	[index.html]	Lịch học
+3	[index.html]	Bài tập
+4	[index.html]	Tiêu chí chấm
+5	[index.html]	Tiến độ
+6	[index.html]	Trò chơi
+7	[index.html]	Thư viện
+8	[index.html]	Sổ tay
+9	[index.html]	ERX · Chương trình 10 buổi · trực tuyến <span data-cfg="COHORT"></span>
+10	[index.html]	Học dự báo nhu cầu như một Demand Planner thật: từ dữ liệu bán hàng lộn xộn đến con số đồng thuận, tồn kho an toàn và cuộc họp S&amp;OP — trên một công ty xuyên suốt, <strong>Mekong Bloom Foods</strong>.
+11	[index.html]	<a class="btn primary" href="buoi-01.html">Bắt đầu Buổi 1</a><a class="btn" href="lab.html">Mở Forecasting Lab</a><a class="btn" href="so-tay.html">Đọc sổ tay khóa học</a> <a class="btn" data-cfg-href="CLASSROOM_URL" href="#" rel="noopener" target="_blank">Vào phòng học</a>
+12	[index.html]	10 buổi × 3 giờ
+13	[index.html]	Lịch cụ thể do giảng viên cập nhật.
+14	[index.html]	Xem lịch học
+15	[index.html]	Tiến độ của bạn
+16	[index.html]	Đánh dấu việc đã làm ở mỗi buổi — lưu ngay trên trình duyệt này.
+17	[index.html]	Mở bảng tiến độ
+18	[index.html]	Dự án cuối khóa
+19	[index.html]	Chu kỳ dự báo tháng cho 6 chuỗi SKU × kênh
+20	[index.html]	Mỗi bài tập về nhà là một mốc của capstone — đến Buổi 10 bạn đã có gần đủ.
+21	[index.html]	Xem đề bài
+22	[index.html]	Chặng 1 · Nền tảng
+23	[index.html]	Dự báo để làm gì, dữ liệu nhu cầu đáng tin, dự báo đầu tiên và cách đo sai số.
+24	[index.html]	BUỔI 1<span data-date="1" data-fallback="" data-prefix=" · "></span>
+25	[index.html]	Dự báo nhu cầu để làm gì &amp; phân cấp dự báo
+26	[index.html]	Từ con số dự báo đến quyết định của từng phòng ban
+27	[index.html]	BUỔI 2<span data-date="2" data-fallback="" data-prefix=" · "></span>
+28	[index.html]	Hiểu và làm sạch dữ liệu nhu cầu
+29	[index.html]	Từ dữ liệu bán hàng đến dữ liệu nhu cầu đáng tin
+30	[index.html]	BUỔI 3<span data-date="3" data-fallback="" data-prefix=" · "></span>
+31	[index.html]	Dự báo đầu tiên và đo sai số
+32	[index.html]	Ba phương pháp mốc, sáu thước đo, và luật vàng train/test
+33	[index.html]	Chặng 2 · Kỹ thuật cốt lõi
+34	[index.html]	San bằng mũ, mùa vụ &amp; Tết, hồi quy &amp; khuyến mãi, chính sách cho cả danh mục.
+35	[index.html]	BUỔI 4<span data-date="4" data-fallback="" data-prefix=" · "></span>
+36	[index.html]	Exponential Smoothing &amp; dự báo cuốn chiếu
+37	[index.html]	SES, Holt, Solver — và vì sao KPI phải đo ở đúng độ trễ
+38	[index.html]	BUỔI 5<span data-date="5" data-fallback="" data-prefix=" · "></span>
+39	[index.html]	Mùa vụ &amp; hiệu ứng Tết âm lịch
+40	[index.html]	Chỉ số mùa vụ, Holt-Winters và dự báo khi Tết đổi tháng
+41	[index.html]	BUỔI 6<span data-date="6" data-fallback="" data-prefix=" · "></span>
+42	[index.html]	Hồi quy, giá và khuyến mãi
+43	[index.html]	Đưa khuyến mãi vào dự báo và phản biện Marketing bằng số
+44	[index.html]	BUỔI 7<span data-date="7" data-fallback="" data-prefix=" · "></span>
+45	[index.html]	Chọn mô hình theo nhóm sản phẩm
+46	[index.html]	ABC-XYZ, hàng rời rạc, best-fit ngoài mẫu — chính sách cho cả danh mục
+47	[index.html]	Chặng 3 · Quy trình &amp; quyết định
+48	[index.html]	Demand Review, FVA, tồn kho an toàn và S&amp;OP.
+49	[index.html]	BUỔI 8<span data-date="8" data-fallback="" data-prefix=" · "></span>
+50	[index.html]	Phối hợp phòng ban &amp; Demand Review
+51	[index.html]	FVA, Tracking Signal và game họp Demand Review 60 phút
+52	[index.html]	BUỔI 9<span data-date="9" data-fallback="" data-prefix=" · "></span>
+53	[index.html]	Từ dự báo đến tồn kho và S&amp;OP
+54	[index.html]	Safety Stock, cảnh báo sớm, hạn dùng, năng lực và 5 KPI
+55	[index.html]	Chặng 4 · Tổng hợp
+56	[index.html]	Mô phỏng họp S&amp;OP và bàn giao cho Production Planning.
+57	[index.html]	BUỔI 10<span data-date="10" data-fallback="" data-prefix=" · "></span>
+58	[index.html]	Mô phỏng họp S&amp;OP &amp; bàn giao
+59	[index.html]	Trình bày capstone, sự kiện bất ngờ và mở đáp án 'tương lai' của MBF
+60	[index.html]	Học qua trò chơi mô phỏng
+61	[index.html]	Sáu trò chơi chạy ngay trên trình duyệt — dùng trong giờ học hoặc tự luyện ở nhà. <a href="tro-choi.html">Xem tất cả</a>
+62	[index.html]	Beer Game · Hiệu ứng roi da
+63	[index.html]	Trò chơi phân phối bia kinh điển của MIT: bạn điều hành một khâu trong chuỗi 4 khâu, chỉ thấy đơn của khâu sau. Trải nghiệm Bullwhip, rồi chơi lại…
+64	[index.html]	Buổi 1, 8 · 20–30 phút
+65	[index.html]	Đoán ô Pegels
+66	[index.html]	Mười chuỗi ngẫu nhiên: nhìn đường xu hướng (ngang · thẳng · cong) và biên độ mùa vụ (không đổi · loe rộng) để chọn đúng ô trong ma trận Pegels và họ…
+67	[index.html]	Buổi 5, 7 · 10 phút
+68	[index.html]	Người vs máy · Thử thách dự báo
+69	[index.html]	Dự báo 12 tháng liên tiếp cho các chuỗi thật của MBF (ổn định, mùa hè, xu hướng, Tết, khuyến mãi). Sai số của bạn được so với Naive, Seasonal Naive…
+70	[index.html]	Buổi 3, 4, 6, 8 · 15 phút / chuỗi
+71	[index.html]	Thử thách ABC × XYZ
+72	[index.html]	Xếp 23 mã MBF vào nhóm ABC theo giá trị, XYZ theo độ biến động (cẩn thận bẫy CV thô của hàng mùa vụ), rồi chọn chính sách dự báo – tồn kho cho từng…
+73	[index.html]	Buổi 7 · 15 phút
+74	[index.html]	Thử thách tồn kho (s, Q) · (R, S)
+75	[index.html]	Chọn điểm đặt hàng và lượng đặt (hoặc chu kỳ và mức tối đa) cho 52 tuần nhu cầu ngẫu nhiên. Đạt fill rate ≥ 98% với chi phí thấp nhất — rồi bật lead…
+76	[index.html]	Buổi 9 · 15–20 phút
+77	[index.html]	Newsvendor · Sản xuất hàng Tết
+78	[index.html]	Tám sản phẩm quà Tết, mỗi sản phẩm chỉ sản xuất một lần. Dùng tỷ lệ tới hạn để quyết định làm nhiều hay ít hơn dự báo trung bình — và tách bạch quyết…
+79	[index.html]	Buổi 9 · 10 phút
+80	[index.html]	Cách học hiệu quả với website này
+81	[index.html]	Trước buổi
+82	[index.html]	Đọc mục tiêu và tài liệu đọc thêm của buổi
+83	[index.html]	Tải file Excel Student
+84	[index.html]	Nộp bài tập của buổi trước
+85	[index.html]	Trong buổi
+86	[index.html]	Theo slide trên trình xem
+87	[index.html]	Mở trang Lab của buổi khi giảng viên demo
+88	[index.html]	Làm exit ticket 5 câu cuối buổi
+89	[index.html]	Sau buổi
+90	[index.html]	Làm bài tập về nhà = mốc capstone
+91	[index.html]	Đánh dấu tiến độ, ghi điểm khi có kết quả
+92	[index.html]	Ôn lại bằng Lecture Notes
+93	[index.html]	Học xong, bạn làm được
+94	[index.html]	<strong>ILO1</strong> — Giải thích vai trò của dự báo trong hệ thống kế hoạch (S&amp;OP → MPS → MRP), phân biệt nhu cầu – dự báo – kế hoạch – mục tiêu và chọn cấp dự báo phù hợp với từng quyết định.
+95	[index.html]	<strong>ILO2</strong> — Chuẩn bị dữ liệu nhu cầu: phát hiện lỗi và nhiễu (đứt hàng, đẩy hàng cuối kỳ, trả hàng, đổi mã, lỗi đơn vị), phục hồi nhu cầu chưa bị giới hạn và lưu nhật ký điều chỉnh có thể kiểm toán.
+96	[index.html]	<strong>ILO3</strong> — Xây dựng dự báo nền (Naive, MA, SES, Holt) và đánh giá ngoài mẫu bằng thước đo phù hợp (WMAPE, Bias, MASE), kể cả theo độ trễ dự báo.
+97	[index.html]	<strong>ILO4</strong> — Mô hình hóa mùa vụ, hiệu ứng lịch Tết, giá và khuyến mãi; tách baseline – uplift và đánh giá hiệu quả tài chính của khuyến mãi.
+98	[index.html]	<strong>ILO5</strong> — Thiết kế chính sách dự báo cấp danh mục (ABC/XYZ, nhu cầu gián đoạn, cấp tổng hợp) và chọn mô hình bằng bằng chứng ngoài mẫu.
+99	[index.html]	<strong>ILO6</strong> — Vận hành Demand Review: lồng ghép thông tin các phòng ban, đo FVA và Tracking Signal, đặt quy tắc điều chỉnh và phản biện bằng bằng chứng.
+100	[index.html]	<strong>ILO7</strong> — Chuyển dự báo thành quyết định vận hành: Safety Stock từ sai số ngoài mẫu, cảnh báo sớm trong tháng, rủi ro hạn dùng, đối chiếu năng lực và quy đổi giá trị cho S&amp;OP.
+101	[index.html]	<strong>ILO8</strong> — Thực hiện trọn một chu kỳ dự báo tháng, trình bày khuyến nghị S&amp;OP có đánh đổi và bàn giao kế hoạch nhu cầu chưa giới hạn cho Production Planning.
+102	[index.html]	Đánh giá
+103	[index.html]	Bài tập về nhà BT1–BT8
+104	[index.html]	Cá nhân
+105	[index.html]	Capstone cá nhân
+106	[index.html]	Trình bày S&amp;OP nhóm
+107	[index.html]	Nhóm 3–5
+108	[index.html]	Chi tiết thang điểm và rubric: <a href="tieu-chi-cham.html">Tiêu chí chấm điểm</a>.
+109	[index.html]	<img alt="ERX" class="logo-l" height="22" src="assets/img/ERX_Logo_color.png" width="66"/><img alt="" class="logo-d" height="22" src="assets/img/ERX_Logo_white.png" width="66"/><span>Science of Demand Planning · Thư Nguyễn · <a href="mailto:info@erx.vn">info@erx.vn</a></span>
+110	[index.html]	<span class="contact-line">Liên hệ giảng viên: <span data-cfg="CONTACT" data-hide-empty=".contact-line"></span> · </span>Dữ liệu tiến độ chỉ lưu trên trình duyệt của bạn.
+111	[index.html]	@Website học viên khóa Science of Demand Planning của ERX
+112	[index.html]	@Mở menu
+113	[index.html]	@Đổi giao diện sáng/tối
+114	[index.html]	@["Dự báo nhu cầu để làm gì & phân cấp dự báo", "Hiểu và làm sạch dữ liệu nhu cầu", "Dự báo đầu tiên và đo sai số", "Exponential Smoothing & dự báo cuốn chiếu", "Mùa vụ & hiệu ứng Tết âm lịch", "Hồi quy, giá và khuyến mãi", "Chọn mô hình theo nhóm sản phẩm", "Phối hợp phòng ban & Demand Review", "Từ dự báo đến tồn kho và S&OP", "Mô phỏng họp S&OP & bàn giao"]
+115	[lich-hoc.html]	Lịch học · ERX Demand Planning
+116	[lich-hoc.html]	10 buổi · 4 chặng · 1 dự án
+117	[lich-hoc.html]	Mỗi buổi 3 giờ trực tuyến. Hạn nộp bài tập là 23:59, hai ngày trước buổi kế tiếp.
+118	[lich-hoc.html]	Giờ học: <span data-cfg="SESSION_TIME"></span>
+119	[lich-hoc.html]	Buổi
+120	[lich-hoc.html]	Ngày
+121	[lich-hoc.html]	Chủ đề
+122	[lich-hoc.html]	Chặng
+123	[lich-hoc.html]	Bài tập về nhà
+124	[lich-hoc.html]	Hạn nộp
+125	[lich-hoc.html]	<a href="buoi-01.html"><strong>Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</strong></a><br/><span class="small muted">Từ con số dự báo đến quyết định của từng phòng ban</span>
+126	[lich-hoc.html]	Nền tảng
+127	[lich-hoc.html]	BT1 · Bản đồ dự báo của portfolio của tôi
+128	[lich-hoc.html]	<span data-due="1">23:59, 2 ngày trước Buổi 2</span>
+129	[lich-hoc.html]	<a href="buoi-02.html"><strong>Hiểu và làm sạch dữ liệu nhu cầu</strong></a><br/><span class="small muted">Từ dữ liệu bán hàng đến dữ liệu nhu cầu đáng tin</span>
+130	[lich-hoc.html]	BT2 · Làm sạch portfolio của tôi
+131	[lich-hoc.html]	<span data-due="2">2 ngày trước Buổi 3</span>
+132	[lich-hoc.html]	<a href="buoi-03.html"><strong>Dự báo đầu tiên và đo sai số</strong></a><br/><span class="small muted">Ba phương pháp mốc, sáu thước đo, và luật vàng train/test</span>
+133	[lich-hoc.html]	BT3 · Mốc chuẩn cho portfolio của tôi
+134	[lich-hoc.html]	<span data-due="3">2 ngày trước Buổi 4</span>
+135	[lich-hoc.html]	<a href="buoi-04.html"><strong>Exponential Smoothing &amp; dự báo cuốn chiếu</strong></a><br/><span class="small muted">SES, Holt, Solver — và vì sao KPI phải đo ở đúng độ trễ</span>
+136	[lich-hoc.html]	Kỹ thuật cốt lõi
+137	[lich-hoc.html]	BT4 · San bằng mũ cho portfolio của tôi
+138	[lich-hoc.html]	<span data-due="4">2 ngày trước Buổi 5</span>
+139	[lich-hoc.html]	<a href="buoi-05.html"><strong>Mùa vụ &amp; hiệu ứng Tết âm lịch</strong></a><br/><span class="small muted">Chỉ số mùa vụ, Holt-Winters và dự báo khi Tết đổi tháng</span>
+140	[lich-hoc.html]	BT5 · Mùa vụ &amp; Tết trong portfolio của tôi
+141	[lich-hoc.html]	<span data-due="5">2 ngày trước Buổi 6</span>
+142	[lich-hoc.html]	<a href="buoi-06.html"><strong>Hồi quy, giá và khuyến mãi</strong></a><br/><span class="small muted">Đưa khuyến mãi vào dự báo và phản biện Marketing bằng số</span>
+143	[lich-hoc.html]	BT6 · Khuyến mãi trong portfolio của tôi
+144	[lich-hoc.html]	<span data-due="6">2 ngày trước Buổi 7</span>
+145	[lich-hoc.html]	<a href="buoi-07.html"><strong>Chọn mô hình theo nhóm sản phẩm</strong></a><br/><span class="small muted">ABC-XYZ, hàng rời rạc, best-fit ngoài mẫu — chính sách cho cả danh mục</span>
