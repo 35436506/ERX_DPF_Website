@@ -1,0 +1,51 @@
+Giải thích sự khác nhau giữa nhu cầu, dự báo, kế hoạch và mục tiêu, lấy ví dụ trong ngành [ngành của bạn].	Explain the difference between demand, forecast, plan and target, with examples from [your industry].
+đối chiếu với 4 định nghĩa trên slide Buổi 1; AI hay trộn 'dự báo' với 'mục tiêu'.	compare with the 4 definitions on the Session 1 slides; AI often mixes up 'forecast' and 'target'.
+Viết công thức Excel đánh dấu các giá trị nằm ngoài khoảng Q1 − 1,5×IQR đến Q3 + 1,5×IQR cho cột C.	Write an Excel formula that flags values outside Q1 − 1.5×IQR to Q3 + 1.5×IQR for column C.
+chạy công thức trên 5 dòng đã biết đáp án và so với hệ số k = 1,5 trên trang này.	run the formula on 5 rows with known answers and compare with k = 1.5 on this page.
+Cùng một danh mục có MAPE 25% và WMAPE 12%. Giải thích vì sao chênh lệch và nên báo cáo con số nào cho trưởng phòng.	The same portfolio shows MAPE 25% and WMAPE 12%. Explain the gap and which number to report to my manager.
+tính lại hai chỉ số cho chuỗi đang chọn trên trang này; câu trả lời đúng phải nhắc tới các mã bán ít.	recompute both metrics for the selected series on this page; a correct answer must mention low-volume items.
+Viết công thức Simple Exponential Smoothing dạng đệ quy cho Excel với α ở ô B1, và giải thích α lớn nghĩa là gì.	Write a recursive Simple Exponential Smoothing formula for Excel with α in cell B1, and explain what a large α means.
+nhập α tối ưu của trang này vào file Excel; dự báo test phải khớp Lab trong phạm vi ±0,2 điểm %.	enter this page's optimal α in the Excel file; the test forecast must match the Lab within ±0.2 percentage points.
+Liệt kê ngày Tết âm lịch từ 2020 đến 2028 và cho biết cửa sổ mua sắm 3 tuần trước Tết rơi vào tháng nào.	List the Lunar New Year (Tết) dates from 2020 to 2028 and the month in which the 3-week pre-Tết shopping window falls.
+đối chiếu lịch âm chính thức và cột tet_pre_share trong dữ liệu; AI rất hay nhầm ngày Tết.	check against the official lunar calendar and the tet_pre_share column in the data; AI often gets Tết dates wrong.
+Đọc bảng hệ số hồi quy này [dán bảng] và viết 3 câu giải thích cho Marketing, không dùng thuật ngữ thống kê.	Read this regression coefficient table [paste table] and write 3 sentences for Marketing without statistical jargon.
+mỗi câu phải khớp đúng một hệ số và p-value trong bảng ở tab 'Hệ số & độ khớp'.	each sentence must match one coefficient and p-value in the table on the 'Coefficients & fit' tab.
+Phần mềm của tôi báo mô hình best-fit là [tên mô hình]. Liệt kê 5 câu tôi nên hỏi trước khi tin kết quả.	My software reports the best-fit model is [model name]. List 5 questions I should ask before trusting the result.
+chấm lại bằng sai số ngoài mẫu ở tab 'Best-fit trong vs ngoài mẫu' và 'Máy học vs thống kê'.	re-score with out-of-sample error on the 'Best fit in vs out of sample' and 'Machine learning vs statistics' tabs.
+Từ ghi chú họp sau [dán ghi chú], viết biên bản Demand Review gồm: số chốt, giả định, người chịu trách nhiệm, rủi ro.	From these meeting notes [paste notes], write Demand Review minutes with: agreed numbers, assumptions, owners, risks.
+mọi con số trong biên bản phải có trong bảng FVA hoặc nhật ký giả định; AI không được thêm số mới.	every number in the minutes must exist in the FVA table or the assumption log; AI must not add new numbers.
+Giải thích cho Giám đốc Tài chính vì sao tăng mức phục vụ từ 95% lên 99% làm vốn tồn kho tăng nhanh hơn, kèm một ví dụ số.	Explain to the CFO why raising the service level from 95% to 99% grows inventory capital faster, with a numeric example.
+tính lại ví dụ bằng NORM.S.INV hoặc tab 'Safety Stock & ROP' trên trang này.	recompute the example with NORM.S.INV or the 'Safety Stock & ROP' tab on this page.
+Rút gọn báo cáo S&OP này [dán báo cáo] thành 5 gạch đầu dòng cho ban giám đốc, giữ nguyên mọi con số.	Shorten this S&OP report [paste report] into 5 bullet points for the leadership team, keeping every number unchanged.
+so từng con số trong 5 gạch đầu dòng với báo cáo gốc.	compare every number in the 5 bullets with the original report.
+🤖 Câu lệnh AI của buổi — và cách kiểm chứng	🤖 AI prompt of the session — and how to check it
+**Kiểm chứng:**	**How to check:**
+Quy tắc: không dán dữ liệu thật chưa ẩn danh của công ty vào công cụ AI công cộng. 	Rule: never paste real, non-anonymised company data into public AI tools. 
+Con số nào AI đưa ra cũng phải tính lại được bằng Excel hoặc trên Lab.	Every number AI gives must be reproducible in Excel or on the Lab.
+Công thức sáu thước đo (e = thực tế − dự báo)	Formulas of the six metrics (e = actual − forecast)
+Quy ước của khoá: e = thực tế − dự báo, nên ME âm nghĩa là dự báo đang CAO hơn thực tế.	Course convention: e = actual − forecast, so a negative ME means the forecast is HIGHER than actual.
+#### Sai số tốn bao nhiêu tiền?	#### How much does the error cost?
+Thiếu một thùng mất lãi gộp; dư một thùng tốn tiền giữ hàng và rủi ro hết hạn. Hai chi phí này hiếm khi bằng nhau, 	A carton short loses gross margin; a carton over costs holding and expiry risk. The two costs are rarely equal, 
+nên dự báo có WMAPE thấp nhất chưa chắc là dự báo rẻ nhất.	so the forecast with the lowest WMAPE is not always the cheapest.
+Thiếu 1 thùng: mất lãi gộp (nghìn đ)	1 carton short: lost gross margin (VND thousand)
+Dư 1 thùng: giữ hàng, giảm giá, hết hạn (nghìn đ)	1 carton over: holding, markdown, expiry (VND thousand)
+Thùng thiếu	Cartons short
+Thùng dư	Cartons over
+Chi phí (triệu đ)	Cost (VND million)
+ tr" for v in	 m" for v in
+Chi phí sai số trên các tháng test	Cost of error over the test months
+Chính xác nhất là <b>	Most accurate is <b>
+</b>, nhưng rẻ nhất là <b>	</b>, but cheapest is <b>
+</b>: sai số của nó lệch về phía rẻ hơn. 	</b>: its errors lean towards the cheaper side. 
+Đây là lý do Demand Planner báo cả Bias, không chỉ WMAPE.	This is why a Demand Planner reports Bias, not just WMAPE.
+Ở mức chi phí này, <b>	At these costs, <b>
+</b> vừa chính xác nhất vừa rẻ nhất. Thử kéo chi phí thiếu hàng lên cao: thứ tự có đổi không?	</b> is both the most accurate and the cheapest. Raise the shortage cost: does the ranking change?
+Vì sao gọi là san bằng 'mũ'? Xem trọng số α đặt lên từng tháng quá khứ	Why 'exponential' smoothing? See the weight α puts on each past month
+: tháng gần nhất nặng 	: the latest month weighs 
+, 12 tháng gần nhất cộng lại 	, the last 12 months together 
+Trọng số giảm theo cấp số nhân (hàm mũ): α, α(1−α), α(1−α)², … Moving Average thì chia đều cho n tháng và bỏ hẳn tháng thứ n+1.	Weights decay geometrically (exponentially): α, α(1−α), α(1−α)², … A Moving Average splits weight equally over n months and drops month n+1 entirely.
+#### Mở rộng: CPFR với nhà phân phối và chuỗi bán lẻ	#### Extension: CPFR with distributors and retail chains
+CPFR (Collaborative Planning, Forecasting & Replenishment) là khi công ty và khách hàng lớn dùng CHUNG một dự báo: 	CPFR (Collaborative Planning, Forecasting & Replenishment) is when a company and its large customers use ONE shared forecast: 
+nhà phân phối hoặc chuỗi MT chia sẻ sell-out và tồn kho, hai bên thống nhất số đặt hàng và xử lý ngoại lệ hằng tuần. 	the distributor or MT chain shares sell-out and stock, both sides agree order quantities and handle exceptions weekly. 
+Ở MBF, sell-out DMS của kênh GT (Buổi 2) là bước đầu: khi có số bán ra thật, Sales bớt phải 'đoán' và FVA của bước chỉnh số thường tốt lên. 	At MBF, GT sell-out from the DMS (Session 2) is the first step: with real sell-out, Sales guesses less and the FVA of overrides usually improves. 
+Xem tab 'Kênh và tồn NPP' trong Bộ công cụ thực chiến.	See the 'Channel & distributor stock' tab in the Practitioner toolkit.
