@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Module links · ERX Demand Planning</title>
+<meta content="Science of Demand Planning" name="description"/>
+<link href="../assets/img/favicon.png" rel="icon" type="image/png"/>
+<link href="../assets/css/site.css" rel="stylesheet"/>
+<script>try{var t=localStorage.getItem("erx_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link href="../vi/lien-ket.html" hreflang="vi" rel="alternate"/><link href="../en/lien-ket.html" hreflang="en" rel="alternate"/><link href="../vi/lien-ket.html" hreflang="x-default" rel="alternate"/></head>
+<body>
+<a class="sr-only" href="#main" style="position:absolute;left:-9999px">Skip navigation</a>
+<header class="site-header"><div class="container bar">
+<a class="brand" href="index.html"><img alt="ERX" class="logo-l" height="26" src="../assets/img/ERX_Logo_color.png" width="78"/><img alt="ERX" class="logo-d" height="26" src="../assets/img/ERX_Logo_white.png" width="78"/><span class="sep"></span><span class="course-name">Demand Planning &amp; Forecasting</span></a>
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" id="nav-toggle">☰ Menu</button>
+<nav class="nav" id="nav"><a href="lich-hoc.html">Schedule</a><a href="bai-tap.html">Assignments</a><a href="tieu-chi-cham.html">Grading criteria</a><a href="capstone.html">Capstone</a><a href="tien-do.html">Progress</a><a href="tro-choi.html">Games</a><a href="thu-vien.html">Library</a><a href="so-tay.html">Handbook</a><a class="cta" href="lab.html">Forecasting Lab</a><button aria-label="Toggle light/dark mode" class="theme-toggle" id="theme-toggle" title="Toggle light/dark mode"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button></nav>
+<div aria-label="Ngôn ngữ / Language" class="lang-switch" role="group"><a data-lang-switch="vi" href="../vi/lien-ket.html" hreflang="vi" lang="vi">VI</a><a aria-current="true" data-lang-switch="en" href="../en/lien-ket.html" hreflang="en" lang="en">EN</a></div></div></header>
+<div id="main"><section class="page-head"><div class="container"><div class="kicker">Module links</div><h1>How Demand Planning connects to Production Planning</h1><p class="lead">Every ERX module is one link in the same planning chain. This module publishes demand, receives the supply plan back, and brings the gap to the S&amp;OP meeting.</p><div class="chips" style="margin-top:14px"><a class="btn sm primary" data-lab="lien-ket-pp" href="lab.html">Try the handover loop in the Lab</a><a class="btn sm" href="../api/docs" id="api-docs" rel="noopener" target="_blank">Interactive API docs ↗</a><a class="btn sm" href="../api/v1/contract" id="api-contract" rel="noopener" target="_blank">Data contract (JSON) ↗</a></div></div></section><main><div class="container">
+<h2 class="anchor" id="vong-lap">The four-step handover loop</h2>
+<div class="grid c4"><div class="card"><div class="kicker">Step 1 · Demand Planning</div><h3 style="margin:4px 0 6px">Publish unconstrained demand</h3><p style="margin:0">12-month consensus demand by item × channel, with forecast-error σ and safety stock.</p></div><div class="card"><div class="kicker">Step 2 · Production Planning</div><h3 style="margin:4px 0 6px">Check capacity, build the MPS</h3><p style="margin:0">Read demand and master data (pack size, shelf life, MOQ, line) and compare with capacity.</p></div><div class="card"><div class="kicker">Step 3 · Production Planning</div><h3 style="margin:4px 0 6px">Send back the constrained plan</h3><p style="margin:0">The volume the plant commits to supply by item × month.</p></div><div class="card"><div class="kicker">Step 4 · S&amp;OP</div><h3 style="margin:4px 0 6px">Decide on the gap</h3><p style="margin:0">Shortfall, excess, fill rate, revenue and gross margin at risk: the input to Pre-S&amp;OP.</p></div></div>
+<div class="callout" style="margin-top:18px"><div class="t">Principle</div><p style="margin:0">Demand Planning owns the unconstrained demand. Supply modules never overwrite it; they answer with a constrained plan, and the gap is decided in S&amp;OP.</p></div>
+<h2 class="anchor" id="truc-tiep">Live status</h2>
+<p>The table below reads straight from the running module's API: unconstrained demand against the capacity of each line over the next 12 months.</p>
+<div class="card" data-fail="Chưa kết nối được API. Khi deploy cả gói lên Railway, API chạy cùng website ở đường dẫn api/." data-line="Dây chuyền" data-ok="tháng đủ công suất" data-ot="tháng cần tăng ca" data-plan="Phiên bản kế hoạch" data-short="tháng thiếu" id="api-live"><p class="muted" style="margin:0">Reading the API…</p></div>
+<h2 class="anchor" id="module">Which module reads what, and returns what</h2>
+<div class="table-wrap"><table><thead><tr><th>Module</th><th>Reads from Demand Planning</th><th>Returns</th></tr></thead><tbody><tr><td><strong>Production Planning</strong></td><td>Unconstrained demand, σ, safety stock; item master data; rough-cut capacity check</td><td>Constrained supply plan by item × month</td></tr><tr><td><strong>Procurement</strong></td><td>The same demand (through Production Planning's MRP); lead times and MOQ</td><td>Material and packaging constraints (fed into the constrained plan)</td></tr><tr><td><strong>Warehouse</strong></td><td>Safety stock; inventory by lot and shelf life</td><td>Actual stock, lots close to expiry</td></tr><tr><td><strong>Finance</strong></td><td>Demand and gaps converted to revenue and gross margin</td><td>Budget, net price and standard cost</td></tr></tbody></table></div>
+<h2 class="anchor" id="api">API endpoints</h2>
+<p>Same host as the website, prefix <code>api/v1/</code>. Returns JSON; add <code>?format=csv</code> for CSV. Field names are English in both language editions.</p>
+<div class="table-wrap"><table><thead><tr><th>Endpoint</th><th>Content</th></tr></thead><tbody><tr><td><code>GET api/v1/demand-plan</code></td><td>12-month unconstrained consensus demand; <code>level=item</code> to aggregate channels</td></tr><tr><td><code>GET api/v1/master/items</code></td><td>Items: unit of measure, carton and pallet size, shelf life, lead time, MOQ, line</td></tr><tr><td><code>GET api/v1/rough-cut</code></td><td>Demand against capacity by line and month: ok, overtime, short</td></tr><tr><td><code>POST api/v1/supply-response</code></td><td>Accepts the constrained supply plan; returns shortfall, excess, fill rate, revenue and gross margin at risk</td></tr><tr><td><code>GET api/v1/supply-response</code></td><td>The latest supply response</td></tr><tr><td><code>GET api/v1/capacity · GET api/v1/inventory</code></td><td>Shared case data: line capacity, inventory by lot</td></tr><tr><td><code>GET api/v1/contract</code></td><td>Field-by-field description and contract version</td></tr></tbody></table></div>
+<h2 class="anchor" id="quy-uoc">Conventions shared by all modules</h2>
+<ul><li>Volumes are in cartons unless the <code>uom</code> field says otherwise; months are written <code>YYYY-MM</code>; money in <code>_m</code> fields is million VND.</li><li><code>plan_version</code> changes when the demand history is extended; a supply response must say which version it answers.</li><li>Unconstrained demand and the constrained plan are always two separate fields; neither overwrites the other.</li><li>Each module runs on its own; when mounted together, it only needs the API address of the module before it in the chain.</li><li>The data is the simulated Mekong Bloom Foods case, shared by every module.</li></ul>
+<p class="small muted" style="margin-top:14px">Supply responses posted through the API are kept in the service's temporary storage; attach a Railway Volume to keep them. Technical details are in INTEGRATION.md in the source code.</p>
+</div></main></div>
+<footer class="site-footer"><div class="container row">
+<div style="display:flex;align-items:center;gap:12px"><img alt="ERX" class="logo-l" height="22" src="../assets/img/ERX_Logo_color.png" width="66"/><img alt="" class="logo-d" height="22" src="../assets/img/ERX_Logo_white.png" width="66"/><span>Science of Demand Planning · Thư Nguyễn · <a href="mailto:info@erx.vn">info@erx.vn</a></span></div>
+<div><span class="contact-line">Contact the instructor: <span data-cfg="CONTACT" data-hide-empty=".contact-line"></span> · </span>Progress data is stored only in your browser.</div>
+<div class="lang-note small">English edition · slides, workbooks and lecture notes are in Vietnamese; the Lab and the games are fully bilingual.</div></div></footer>
+<script>
+(function(){var el=document.getElementById("api-live");if(!el)return;var d=el.dataset;
+ function cell(t){var x=document.createElement("td");x.textContent=t;return x}
+ fetch("../api/v1/rough-cut",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+  var by={};j.rows.forEach(function(r){(by[r.line]=by[r.line]||{ok:0,overtime:0,short:0})[r.status]++});
+  var t=document.createElement("table"),h=document.createElement("tr");[d.line,d.ok,d.ot,d.short].forEach(function(s){var th=document.createElement("th");th.textContent=s;h.appendChild(th)});
+  var th=document.createElement("thead");th.appendChild(h);t.appendChild(th);var tb=document.createElement("tbody");
+  Object.keys(by).sort().forEach(function(k){var tr=document.createElement("tr");var nm=(j.meta.lines[k]||"");var m=nm.match(/\(([^)]*)\)/);tr.appendChild(cell(k+(m?" · "+m[1]:"")));tr.appendChild(cell(by[k].ok));tr.appendChild(cell(by[k].overtime));tr.appendChild(cell(by[k].short));tb.appendChild(tr)});
+  t.appendChild(tb);el.innerHTML="";var w=document.createElement("div");w.className="table-wrap";w.appendChild(t);el.appendChild(w);
+  return fetch("../api/v1/demand-plan?level=item&month_to=2000-01").then(function(r){return r.json()}).then(function(p){var s=document.createElement("p");s.className="small muted";s.style.margin="10px 0 0";s.textContent=d.plan+": "+p.meta.plan_version;el.appendChild(s)})
+ }).catch(function(){el.innerHTML="";var p=document.createElement("p");p.className="muted";p.style.margin="0";p.textContent=d.fail;el.appendChild(p)});
+})();
+</script><script src="../config.js"></script><script defer="" src="../assets/js/site.js"></script>
+</body></html>
