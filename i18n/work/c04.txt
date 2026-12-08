@@ -1,0 +1,130 @@
+620	[tien-do.html]	Hoàn thành khóa học
+621	[tien-do.html]	Tính trên 5 việc mỗi buổi.
+622	[tien-do.html]	Điểm ước tính
+623	[tien-do.html]	Theo các thành phần đã có điểm. Điểm đã tích lũy: <strong data-grade-earned="">0</strong>/100.
+624	[tien-do.html]	Sao lưu
+625	[tien-do.html]	⤓ Xuất file
+626	[tien-do.html]	⤒ Nhập file<input accept="application/json" hidden="" id="prog-import" type="file"/>
+627	[tien-do.html]	Xóa tiến độ
+628	[tien-do.html]	Cập nhật lần cuối: <span data-updated=""></span> <span id="prog-msg" style="color:var(--green)"></span>
+629	[tien-do.html]	Theo buổi
+630	[tien-do.html]	Tham dự
+631	[tien-do.html]	Nộp bài
+632	[tien-do.html]	Điểm BT (0–4)
+633	[tien-do.html]	<a href="buoi-01.html"><strong>1</strong> · Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</a>
+634	[tien-do.html]	<a href="buoi-02.html"><strong>2</strong> · Hiểu và làm sạch dữ liệu nhu cầu</a>
+635	[tien-do.html]	<a href="buoi-03.html"><strong>3</strong> · Dự báo đầu tiên và đo sai số</a>
+636	[tien-do.html]	<a href="buoi-04.html"><strong>4</strong> · Exponential Smoothing &amp; dự báo cuốn chiếu</a>
+637	[tien-do.html]	<a href="buoi-05.html"><strong>5</strong> · Mùa vụ &amp; hiệu ứng Tết âm lịch</a>
+638	[tien-do.html]	<a href="buoi-06.html"><strong>6</strong> · Hồi quy, giá và khuyến mãi</a>
+639	[tien-do.html]	<a href="buoi-07.html"><strong>7</strong> · Chọn mô hình theo nhóm sản phẩm</a>
+640	[tien-do.html]	<a href="buoi-08.html"><strong>8</strong> · Phối hợp phòng ban &amp; Demand Review</a>
+641	[tien-do.html]	<a href="buoi-09.html"><strong>9</strong> · Từ dự báo đến tồn kho và S&amp;OP</a>
+642	[tien-do.html]	<a href="buoi-10.html"><strong>10</strong> · Mô phỏng họp S&amp;OP &amp; bàn giao</a>
+643	[tien-do.html]	Điểm capstone &amp; trình bày
+644	[tien-do.html]	Capstone cá nhân (0–100)
+645	[tien-do.html]	Trình bày S&amp;OP nhóm (0–100)
+646	[tien-do.html]	Chi tiết điểm
+647	[tien-do.html]	Đã có
+648	[tien-do.html]	Tỷ lệ đạt
+649	[tien-do.html]	Điểm tích lũy
+650	[tien-do.html]	Exit ticket lấy 8/9 buổi tốt nhất. Đây là ước tính để tự theo dõi — điểm chính thức do giảng viên công bố.
+651	[tien-do.html]	Tự kiểm tra capstone · <span data-capcount=""></span>
+652	[tien-do.html]	@att buổi 1
+653	[tien-do.html]	@slides buổi 1
+654	[tien-do.html]	@excel buổi 1
+655	[tien-do.html]	@lab buổi 1
+656	[tien-do.html]	@Nộp BT1
+657	[tien-do.html]	@Exit ticket buổi 1
+658	[tien-do.html]	@Điểm BT1
+659	[tien-do.html]	@att buổi 2
+660	[tien-do.html]	@slides buổi 2
+661	[tien-do.html]	@excel buổi 2
+662	[tien-do.html]	@lab buổi 2
+663	[tien-do.html]	@Nộp BT2
+664	[tien-do.html]	@Exit ticket buổi 2
+665	[tien-do.html]	@Điểm BT2
+666	[tien-do.html]	@att buổi 3
+667	[tien-do.html]	@slides buổi 3
+668	[tien-do.html]	@excel buổi 3
+669	[tien-do.html]	@lab buổi 3
+670	[tien-do.html]	@Nộp BT3
+671	[tien-do.html]	@Exit ticket buổi 3
+672	[tien-do.html]	@Điểm BT3
+673	[tien-do.html]	@att buổi 4
+674	[tien-do.html]	@slides buổi 4
+675	[tien-do.html]	@excel buổi 4
+676	[tien-do.html]	@lab buổi 4
+677	[tien-do.html]	@Nộp BT4
+678	[tien-do.html]	@Exit ticket buổi 4
+679	[tien-do.html]	@Điểm BT4
+680	[tien-do.html]	@att buổi 5
+681	[tien-do.html]	@slides buổi 5
+682	[tien-do.html]	@excel buổi 5
+683	[tien-do.html]	@lab buổi 5
+684	[tien-do.html]	@Nộp BT5
+685	[tien-do.html]	@Exit ticket buổi 5
+686	[tien-do.html]	@Điểm BT5
+687	[tien-do.html]	@att buổi 6
+688	[tien-do.html]	@slides buổi 6
+689	[tien-do.html]	@excel buổi 6
+690	[tien-do.html]	@lab buổi 6
+691	[tien-do.html]	@Nộp BT6
+692	[tien-do.html]	@Exit ticket buổi 6
+693	[tien-do.html]	@Điểm BT6
+694	[tien-do.html]	@att buổi 7
+695	[tien-do.html]	@slides buổi 7
+696	[tien-do.html]	@excel buổi 7
+697	[tien-do.html]	@lab buổi 7
+698	[tien-do.html]	@Nộp BT7
+699	[tien-do.html]	@Exit ticket buổi 7
+700	[tien-do.html]	@Điểm BT7
+701	[tien-do.html]	@att buổi 8
+702	[tien-do.html]	@slides buổi 8
+703	[tien-do.html]	@excel buổi 8
+704	[tien-do.html]	@lab buổi 8
+705	[tien-do.html]	@Nộp BT8
+706	[tien-do.html]	@Exit ticket buổi 8
+707	[tien-do.html]	@Điểm BT8
+708	[tien-do.html]	@att buổi 9
+709	[tien-do.html]	@slides buổi 9
+710	[tien-do.html]	@excel buổi 9
+711	[tien-do.html]	@lab buổi 9
+712	[tien-do.html]	@Nộp BT9
+713	[tien-do.html]	@Exit ticket buổi 9
+714	[tien-do.html]	@att buổi 10
+715	[tien-do.html]	@slides buổi 10
+716	[tien-do.html]	@excel buổi 10
+717	[tien-do.html]	@lab buổi 10
+718	[tien-do.html]	@Nộp capstone
+719	[thu-vien.html]	Thư viện · ERX Demand Planning
+720	[thu-vien.html]	Giáo trình, tài liệu và dữ liệu
+721	[thu-vien.html]	Mọi tài liệu học viên cần trong một nơi — đọc trực tiếp trên trình duyệt hoặc tải về.
+722	[thu-vien.html]	Giáo trình khóa học
+723	[thu-vien.html]	Tài liệu đọc chính, 22 chương. <strong>Phần I (Chương 1–10)</strong> ứng với 10 buổi học, kèm các mục chuyên sâu (Bullwhip, ma trận Pegels, ABC × XYZ) và “Mở rộng nâng cao” cho kiến thức lớp không đủ thời gian trình bày. <strong>Phần II (Chương 11–19)</strong> là chuyên đề nâng cao để tự học: dự báo xác suất, ETS/ARIMA, dự báo phân cấp, học máy, sản phẩm mới, nhân quả trong khuyến mãi, demand sensing, tồn kho nâng cao, quy trình và mức trưởng thành. <strong>Phần III (Chương 20–22)</strong>: 11 case studies doanh nghiệp, phần mềm cao cấp và xu hướng đến 2030, báo cáo tự động bằng Excel VBA · Power BI · AI. Mọi ví dụ dùng case Mekong Bloom Foods, có hình minh họa, code, câu hỏi ôn tập và đáp án gợi ý.
+724	[thu-vien.html]	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=1&amp;t=Gi%C3%A1o%20tr%C3%ACnh%20kh%C3%B3a%20h%E1%BB%8Dc">Đọc từ đầu</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Lecture_Notes.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Lecture_Notes.docx">⤓ Word</a>
+725	[thu-vien.html]	Chương
+726	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=9&amp;t=Ch%C6%B0%C6%A1ng%201%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20nhu%20c%E1%BA%A7u%20%C4%91%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%26%20ph%C3%A2n%20c%E1%BA%A5p%20d%E1%BB%B1%20b%C3%A1o">Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</a>
+727	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=17&amp;t=Ch%C6%B0%C6%A1ng%202%20%C2%B7%20Hi%E1%BB%83u%20v%C3%A0%20l%C3%A0m%20s%E1%BA%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20nhu%20c%E1%BA%A7u">Hiểu và làm sạch dữ liệu nhu cầu</a>
+728	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=23&amp;t=Ch%C6%B0%C6%A1ng%203%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20%C4%91%E1%BA%A7u%20ti%C3%AAn%20v%C3%A0%20%C4%91o%20sai%20s%E1%BB%91">Dự báo đầu tiên và đo sai số</a>
+729	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=28&amp;t=Ch%C6%B0%C6%A1ng%204%20%C2%B7%20Exponential%20Smoothing%20%26%20d%E1%BB%B1%20b%C3%A1o%20cu%E1%BB%91n%20chi%E1%BA%BFu">Exponential Smoothing &amp; dự báo cuốn chiếu</a>
+730	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=33&amp;t=Ch%C6%B0%C6%A1ng%205%20%C2%B7%20M%C3%B9a%20v%E1%BB%A5%20%26%20hi%E1%BB%87u%20%E1%BB%A9ng%20T%E1%BA%BFt%20%C3%A2m%20l%E1%BB%8Bch">Mùa vụ &amp; hiệu ứng Tết âm lịch</a>
+731	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=42&amp;t=Ch%C6%B0%C6%A1ng%206%20%C2%B7%20H%E1%BB%93i%20quy%2C%20gi%C3%A1%20v%C3%A0%20khuy%E1%BA%BFn%20m%C3%A3i">Hồi quy, giá và khuyến mãi</a>
+732	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=46&amp;t=Ch%C6%B0%C6%A1ng%207%20%C2%B7%20Ch%E1%BB%8Dn%20m%C3%B4%20h%C3%ACnh%20theo%20nh%C3%B3m%20s%E1%BA%A3n%20ph%E1%BA%A9m">Chọn mô hình theo nhóm sản phẩm</a>
+733	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=53&amp;t=Ch%C6%B0%C6%A1ng%208%20%C2%B7%20Ph%E1%BB%91i%20h%E1%BB%A3p%20ph%C3%B2ng%20ban%20%26%20Demand%20Review">Phối hợp phòng ban &amp; Demand Review</a>
+734	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=58&amp;t=Ch%C6%B0%C6%A1ng%209%20%C2%B7%20T%E1%BB%AB%20d%E1%BB%B1%20b%C3%A1o%20%C4%91%E1%BA%BFn%20t%E1%BB%93n%20kho%20v%C3%A0%20S%26OP">Từ dự báo đến tồn kho và S&amp;OP</a>
+735	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=63&amp;t=Ch%C6%B0%C6%A1ng%2010%20%C2%B7%20Chu%20k%E1%BB%B3%20d%E1%BB%B1%20b%C3%A1o%20th%C3%A1ng%2C%20tr%C3%ACnh%20b%C3%A0y%20S%26OP%20v%C3%A0%20b%C3%A0n%20giao">Chu kỳ dự báo tháng, trình bày S&amp;OP và bàn giao</a>
+736	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=68&amp;t=Ch%C6%B0%C6%A1ng%2011%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20x%C3%A1c%20su%E1%BA%A5t%2C%20kho%E1%BA%A3ng%20d%E1%BB%B1%20b%C3%A1o%20v%C3%A0%20quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh">Dự báo xác suất, khoảng dự báo và quyết định</a>
+737	[thu-vien.html]	<em>Nâng cao</em>
+738	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=72&amp;t=Ch%C6%B0%C6%A1ng%2012%20%C2%B7%20M%C3%B4%20h%C3%ACnh%20kh%C3%B4ng%20gian%20tr%E1%BA%A1ng%20th%C3%A1i%20ETS%20v%C3%A0%20ARIMA%2FSARIMA">Mô hình không gian trạng thái ETS và ARIMA/SARIMA</a>
+739	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=76&amp;t=Ch%C6%B0%C6%A1ng%2013%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20ph%C3%A2n%20c%E1%BA%A5p%20v%C3%A0%20h%C3%B2a%20h%E1%BB%A3p">Dự báo phân cấp và hòa hợp</a>
+740	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=79&amp;t=Ch%C6%B0%C6%A1ng%2014%20%C2%B7%20H%E1%BB%8Dc%20m%C3%A1y%20%28machine%20learning%29%20cho%20d%E1%BB%B1%20b%C3%A1o%20nhu%20c%E1%BA%A7u">Học máy (machine learning) cho dự báo nhu cầu</a>
+741	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=82&amp;t=Ch%C6%B0%C6%A1ng%2015%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20s%E1%BA%A3n%20ph%E1%BA%A9m%20m%E1%BB%9Bi%20v%C3%A0%20v%C3%B2ng%20%C4%91%E1%BB%9Di%20s%E1%BA%A3n%20ph%E1%BA%A9m">Dự báo sản phẩm mới và vòng đời sản phẩm</a>
+742	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=85&amp;t=Ch%C6%B0%C6%A1ng%2016%20%C2%B7%20Gi%C3%A1%2C%20khuy%E1%BA%BFn%20m%C3%A3i%20v%C3%A0%20y%E1%BA%BFu%20t%E1%BB%91%20nh%C3%A2n%20qu%E1%BA%A3">Giá, khuyến mãi và yếu tố nhân quả</a>
+743	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=88&amp;t=Ch%C6%B0%C6%A1ng%2017%20%C2%B7%20Demand%20sensing%20v%C3%A0%20d%E1%BB%B1%20b%C3%A1o%20ng%E1%BA%AFn%20h%E1%BA%A1n">Demand sensing và dự báo ngắn hạn</a>
+744	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=91&amp;t=Ch%C6%B0%C6%A1ng%2018%20%C2%B7%20T%E1%BB%93n%20kho%20n%C3%A2ng%20cao%20cho%20Demand%20Planner">Tồn kho nâng cao cho Demand Planner</a>
+745	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=94&amp;t=Ch%C6%B0%C6%A1ng%2019%20%C2%B7%20Quy%20tr%C3%ACnh%2C%20t%E1%BB%95%20ch%E1%BB%A9c%2C%20c%C3%B4ng%20ngh%E1%BB%87%20v%C3%A0%20m%E1%BB%A9c%20tr%C6%B0%E1%BB%9Fng%20th%C3%A0nh">Quy trình, tổ chức, công nghệ và mức trưởng thành</a>
+746	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=99&amp;t=Ch%C6%B0%C6%A1ng%2020%20%C2%B7%20Case%20studies%20doanh%20nghi%E1%BB%87p%3A%20h%E1%BB%8Dc%20t%E1%BB%AB%20th%C3%A0nh%20c%C3%B4ng%20v%C3%A0%20th%E1%BA%A5t%20b%E1%BA%A1i">Case studies doanh nghiệp: học từ thành công và thất bại</a>
+747	[thu-vien.html]	<em>Thực tiễn</em>
+748	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=108&amp;t=Ch%C6%B0%C6%A1ng%2021%20%C2%B7%20Ph%E1%BA%A7n%20m%E1%BB%81m%20doanh%20nghi%E1%BB%87p%20v%C3%A0%20xu%20h%C6%B0%E1%BB%9Bng%20t%C6%B0%C6%A1ng%20lai%20c%E1%BB%A7a%20Demand%20Planning">Phần mềm doanh nghiệp và xu hướng tương lai của Demand Planning</a>
+749	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Ch%C6%B0%C6%A1ng%2022%20%C2%B7%20B%C3%A1o%20c%C3%A1o%20d%E1%BB%B1%20b%C3%A1o%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20v%E1%BB%9Bi%20Excel%20VBA%2C%20Power%20BI%20v%C3%A0%20AI">Báo cáo dự báo tự động với Excel VBA, Power BI và AI</a>

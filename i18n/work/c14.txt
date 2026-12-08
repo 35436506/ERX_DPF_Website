@@ -1,0 +1,104 @@
+1838	[buoi-08.html]	Mỗi vai có mục tiêu riêng — và một thông tin mà người khác không có.
+1839	[buoi-08.html]	<strong>Demand Planner (chủ trì)</strong>
+1840	[buoi-08.html]	Chốt 1 số đồng thuận chưa giới hạn + giả định
+1841	[buoi-08.html]	<em>“Mình đi qua từng phiếu, mỗi phiếu 12 phút nhé.”</em>
+1842	[buoi-08.html]	Có đủ hàng cho NPP lớn, không mất khách
+1843	[buoi-08.html]	<em>“NPP miền Tây chắc chắn lấy thêm 6.000 thùng.”</em>
+1844	[buoi-08.html]	Thêm đợt KM tháng 12 cho N02
+1845	[buoi-08.html]	<em>“Giảm 20% ở MT, tăng ít nhất 60%.”</em>
+1846	[buoi-08.html]	<strong>Supply / Sản xuất</strong>
+1847	[buoi-08.html]	Không vượt năng lực tháng 11 (bảo trì)
+1848	[buoi-08.html]	<em>“Tháng 11 chỉ còn ~82.000 thùng mì gói.”</em>
+1849	[buoi-08.html]	<strong>Tài chính</strong>
+1850	[buoi-08.html]	Số khớp ngân sách Q4, lãi gộp không giảm
+1851	[buoi-08.html]	<em>“KM thêm thì ai trả tiền?”</em>
+1852	[buoi-08.html]	FVA của bước 'Sales' = −5 điểm %. Nghĩa là gì?
+1853	[buoi-08.html]	Vì sao đồng thuận giúp nhiều ở tháng có khuyến mãi nhưng hại ở tháng không có?
+1854	[buoi-08.html]	Tracking Signal = −6. Dự báo đang cao hay thấp so với thực tế?
+1855	[buoi-08.html]	Supply báo năng lực thiếu. Số nhu cầu đồng thuận có nên giảm theo không?
+1856	[buoi-08.html]	Ba thông tin bắt buộc của một dòng nhật ký giả định.
+1857	[buoi-08.html]	Bài tập về nhà 8
+1858	[buoi-08.html]	Bài tập về nhà 8 · Mốc 8 của dự án cuối khóa
+1859	[buoi-08.html]	Hạn nộp theo lịch lớp: <strong data-due="8">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt8">Tiêu chí chấm chi tiết</a>
+1860	[buoi-08.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=53&amp;t=Ch%C6%B0%C6%A1ng%208%20%C2%B7%20Ph%E1%BB%91i%20h%E1%BB%A3p%20ph%C3%B2ng%20ban%20%26%20Demand%20Review">Chương 8 · Phối hợp phòng ban &amp; Demand Review</a></strong> — đọc chính
+1861	[buoi-08.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=94&amp;t=Ch%C6%B0%C6%A1ng%2019%20%C2%B7%20Quy%20tr%C3%ACnh%2C%20t%E1%BB%95%20ch%E1%BB%A9c%2C%20c%C3%B4ng%20ngh%E1%BB%87%20v%C3%A0%20m%E1%BB%A9c%20tr%C6%B0%E1%BB%9Fng%20th%C3%A0nh">Chương 19 · Quy trình, tổ chức, công nghệ và mức trưởng thành</a>
+1862	[buoi-08.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Ch%C6%B0%C6%A1ng%2022%20%C2%B7%20B%C3%A1o%20c%C3%A1o%20d%E1%BB%B1%20b%C3%A1o%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20v%E1%BB%9Bi%20Excel%20VBA%2C%20Power%20BI%20v%C3%A0%20AI">Chương 22 · Báo cáo dự báo tự động với Excel VBA, Power BI và AI</a>
+1863	[buoi-08.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=55&amp;t=6.5%20Tracking%20Signal">6.5 Tracking Signal</a>
+1864	[buoi-08.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=61&amp;t=6.9%20S%26OP">6.9 S&amp;OP</a>
+1865	[buoi-08.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=71&amp;t=6.15%20B%E1%BA%A3n%20%C4%91%E1%BB%93%20li%C3%AAn%20ph%C3%B2ng%20ban">6.15 Bản đồ liên phòng ban</a>
+1866	[buoi-08.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 6 · Cuộc họp S&amp;OP khi forecast đi vào kế hoạch sản xuất</a>
+1867	[buoi-08.html]	Nguồn trong sổ tay: LN 6.5, 6.9; Case 6; Gilliland (2010)
+1868	[buoi-08.html]	Mỗi bước chỉnh số phải trả lời: có tốt hơn bước trước không (FVA)?
+1869	[buoi-08.html]	Chỉnh khi có thông tin, không chỉnh theo cảm giác — và ghi giả định
+1870	[buoi-08.html]	Demand Review chốt nhu cầu CHƯA giới hạn; năng lực là việc của Supply Review
+1871	[buoi-08.html]	← Buổi 7
+1872	[buoi-08.html]	Buổi 9 →
+1873	[buoi-08.html]	Tiến độ Buổi 8
+1874	[buoi-08.html]	<input data-p="s.8.att" type="checkbox"/> Đã tham dự buổi học
+1875	[buoi-08.html]	<input data-p="s.8.slides" type="checkbox"/> Đã xem lại slide
+1876	[buoi-08.html]	<input data-p="s.8.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1877	[buoi-08.html]	<input data-p="s.8.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1878	[buoi-08.html]	<input data-p="s.8.hw" type="checkbox"/> Đã nộp Bài tập 8
+1879	[buoi-08.html]	Điểm BT8 khi có kết quả (0–4)
+1880	[buoi-08.html]	@FVA, Tracking Signal và game họp Demand Review 60 phút
+1881	[buoi-09.html]	Buổi 9 · Từ dự báo đến tồn kho và S&amp;OP · ERX Demand Planning
+1882	[buoi-09.html]	Buổi 9 / 10
+1883	[buoi-09.html]	<span class="badge">Chặng 3 · Quy trình &amp; quyết định</span><span class="badge gray">Ngày học: <span data-date="9" data-long="1"></span></span><span class="badge blue">ILO7</span>
+1884	[buoi-09.html]	Chuẩn đầu ra: ILO7 (tồn kho, S&amp;OP, quyết định có đánh đổi)
+1885	[buoi-09.html]	Hết hàng hay tồn kho — bạn bị trách cái nào?
+1886	[buoi-09.html]	Safety Stock từ σ sai số · đường cong phục vụ · cảnh báo sớm · hạn dùng · năng lực · S&amp;OP
+1887	[buoi-09.html]	Excel B09: SS &amp; ROP · đường cong · cảnh báo · hạn dùng · năng lực · 5 KPI
+1888	[buoi-09.html]	<a class="btn sm" download="" href="files/slides/B09_TonKho_SOP.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">⤓ Excel Buổi 9</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1889	[buoi-09.html]	Tải <a download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">B09_TonKho_SOP_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-9" href="lab.html">Forecasting Lab · Buổi 9</a> để xem trực quan và kiểm tra nhanh kết quả.
+1890	[buoi-09.html]	<span class="badge">30 phút</span><span class="badge gray">Cá nhân · Excel</span>
+1891	[buoi-09.html]	Bài 1–3 · SS, ROP, đường cong và cảnh báo sớm
+1892	[buoi-09.html]	Bai1: z = NORM.S.INV(mức phục vụ); SS, ROP, số ngày bán, vốn SS cho 6 chuỗi
+1893	[buoi-09.html]	Bai1: so sánh với SS tính bằng STDEV nhu cầu — chuỗi nào chênh nhiều nhất?
+1894	[buoi-09.html]	Bai2: bảng 80–99,5% → SS, vốn, chi phí giữ hàng; vẽ đường cong
+1895	[buoi-09.html]	Bai3: tỷ lệ run-rate và cờ cảnh báo cho 46 chuỗi tháng 10
+1896	[buoi-09.html]	<strong>Sản phẩm cần có:</strong> Mức phục vụ bạn đề xuất cho N01 GT và lý do bằng tiền (1 câu).
+1897	[buoi-09.html]	<span class="badge">25 phút</span><span class="badge gray">Nhóm · Excel</span>
+1898	[buoi-09.html]	Bài 4–6 · Hạn dùng, năng lực và 5 KPI
+1899	[buoi-09.html]	Bai4: ngày bán hết lũy kế theo FEFO, ngưỡng 67%; lô nào cảnh báo, giá trị bao nhiêu?
+1900	[buoi-09.html]	Bai5: nhu cầu chưa giới hạn tháng 11 vs năng lực; lượng cần sản xuất trước
+1901	[buoi-09.html]	Bai6: bảng 5 KPI cho họp S&amp;OP tháng 10 — mỗi KPI một câu 'vậy thì sao'
+1902	[buoi-09.html]	Chuẩn bị 1 phút trình bày cho phần Góc công ty
+1903	[buoi-09.html]	<strong>Sản phẩm cần có:</strong> Bảng 5 KPI + một đề xuất xử lý tháng 11 có con số.
+1904	[buoi-09.html]	<strong>Họp Executive S&amp;OP: tháng 11 thiếu năng lực</strong> — Mỗi nhóm đề xuất một phương án — lãnh đạo (giảng viên) chốt.
+1905	[buoi-09.html]	Vì sao σ trong công thức Safety Stock nên là sai số dự báo, không phải độ lệch chuẩn nhu cầu?
+1906	[buoi-09.html]	Dự báo tốt hơn 20% thì Safety Stock thay đổi thế nào?
+1907	[buoi-09.html]	Đi từ 95% lên 99% mức phục vụ: vì sao vốn tăng nhanh hơn?
+1908	[buoi-09.html]	Tỷ lệ run-rate ngày 14 = 0,67. Bạn làm gì trong tuần này?
+1909	[buoi-09.html]	Năng lực thiếu: Demand Planner sửa số nhu cầu hay làm gì?
+1910	[buoi-09.html]	Bài tập về nhà 9
+1911	[buoi-09.html]	Bài tập về nhà 9 · Mốc 9 của dự án cuối khóa
+1912	[buoi-09.html]	Hạn nộp theo lịch lớp: <strong data-due="9">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt9">Tiêu chí chấm chi tiết</a>
+1913	[buoi-09.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=58&amp;t=Ch%C6%B0%C6%A1ng%209%20%C2%B7%20T%E1%BB%AB%20d%E1%BB%B1%20b%C3%A1o%20%C4%91%E1%BA%BFn%20t%E1%BB%93n%20kho%20v%C3%A0%20S%26OP">Chương 9 · Từ dự báo đến tồn kho và S&amp;OP</a></strong> — đọc chính
+1914	[buoi-09.html]	<strong>Trò chơi · <a href="game-ton-kho.html">Thử thách tồn kho (s, Q) · (R, S)</a></strong> — 15–20 phút, chơi trên trình duyệt
+1915	[buoi-09.html]	<strong>Trò chơi · <a href="game-newsvendor.html">Newsvendor · Sản xuất hàng Tết</a></strong> — 10 phút, chơi trên trình duyệt
+1916	[buoi-09.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=91&amp;t=Ch%C6%B0%C6%A1ng%2018%20%C2%B7%20T%E1%BB%93n%20kho%20n%C3%A2ng%20cao%20cho%20Demand%20Planner">Chương 18 · Tồn kho nâng cao cho Demand Planner</a>
+1917	[buoi-09.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=88&amp;t=Ch%C6%B0%C6%A1ng%2017%20%C2%B7%20Demand%20sensing%20v%C3%A0%20d%E1%BB%B1%20b%C3%A1o%20ng%E1%BA%AFn%20h%E1%BA%A1n">Chương 17 · Demand sensing và dự báo ngắn hạn</a>
+1918	[buoi-09.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=50&amp;t=6.1%20Safety%20Stock">6.1 Safety Stock</a>
+1919	[buoi-09.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=53&amp;t=6.2%E2%80%936.3%20Chi%20ph%C3%AD%20v%E1%BB%91n%20%26%20v%C3%B2ng%20quay">6.2–6.3 Chi phí vốn &amp; vòng quay</a>
+1920	[buoi-09.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=69&amp;t=6.13%20M%C6%B0%E1%BB%9Di%20ch%E1%BB%89%20s%E1%BB%91%20Planner%20c%E1%BA%A7n%20n%E1%BA%AFm">6.13 Mười chỉ số Planner cần nắm</a>
+1921	[buoi-09.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 4 · Dự báo sửa chữa và số kỹ thuật viên cần chuẩn bị</a>
+1922	[buoi-09.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 9 · Nhà cung cấp giá cao hơn có thể là lựa chọn tốt hơn</a>
+1923	[buoi-09.html]	Nguồn trong sổ tay: LN 6.1–6.3, 6.6, 6.9, 6.13; Case 4, Case 9
+1924	[buoi-09.html]	Tồn kho an toàn trả tiền cho sai số dự báo — dự báo tốt hơn là vốn được giải phóng
+1925	[buoi-09.html]	Cảnh báo sớm và hạn dùng biến dự báo thành hành động trong tháng
+1926	[buoi-09.html]	Khoảng chênh năng lực đi lên S&amp;OP kèm phương án — không sửa số nhu cầu
+1927	[buoi-09.html]	← Buổi 8
+1928	[buoi-09.html]	Buổi 10 →
+1929	[buoi-09.html]	Tiến độ Buổi 9
+1930	[buoi-09.html]	<input data-p="s.9.att" type="checkbox"/> Đã tham dự buổi học
+1931	[buoi-09.html]	<input data-p="s.9.slides" type="checkbox"/> Đã xem lại slide
+1932	[buoi-09.html]	<input data-p="s.9.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1933	[buoi-09.html]	<input data-p="s.9.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1934	[buoi-09.html]	<input data-p="s.9.hw" type="checkbox"/> Đã nộp Bài tập 9
+1935	[buoi-09.html]	@Safety Stock, cảnh báo sớm, hạn dùng, năng lực và 5 KPI
+1936	[buoi-10.html]	Buổi 10 · Mô phỏng họp S&amp;OP &amp; bàn giao · ERX Demand Planning
+1937	[buoi-10.html]	Buổi 10 / 10
+1938	[buoi-10.html]	<span class="badge">Chặng 4 · Tổng hợp</span><span class="badge gray">Ngày học: <span data-date="10" data-long="1"></span></span><span class="badge blue">ILO8</span>
+1939	[buoi-10.html]	Chuẩn đầu ra: ILO8 (tích hợp toàn chu kỳ, trình bày S&amp;OP, bàn giao) · tổng hợp ILO1–ILO7
+1940	[buoi-10.html]	<strong>Mở đầu</strong>
+1941	[buoi-10.html]	Luật chơi · hội đồng · phiếu sự kiện · tiêu chí chấm

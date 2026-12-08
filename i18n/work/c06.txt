@@ -1,0 +1,153 @@
+872	[thu-vien.html]	Số ngày hết hàng trong tháng
+873	[thu-vien.html]	Từ báo cáo kho
+874	[thu-vien.html]	Số bán ra từ NPP tới cửa hàng (DMS)
+875	[thu-vien.html]	Chỉ có cho N01, N02, S01 kênh GT
+876	[thu-vien.html]	Mức giảm giá
+877	[thu-vien.html]	Uplift Marketing kỳ vọng
+878	[thu-vien.html]	Thường lạc quan — kiểm chứng bằng dữ liệu
+879	[thu-vien.html]	Giá thực sau khuyến mãi
+880	[thu-vien.html]	nghìn đồng
+881	[thu-vien.html]	Tăng giá mì 5% từ 01/2025
+882	[thu-vien.html]	Tỷ trọng 35 ngày trước Tết rơi vào tháng
+883	[thu-vien.html]	Biến giải thích cho hiệu ứng Tết dịch tháng
+884	[thu-vien.html]	Tỷ trọng 15 ngày sau Tết rơi vào tháng
+885	[thu-vien.html]	% hạn dùng còn lại
+886	[thu-vien.html]	Ngưỡng nhận hàng của MT thường ≥ 2/3 hạn dùng
+887	[thu-vien.html]	Bán thực tế 14 ngày đầu tháng 10/2026
+888	[thu-vien.html]	So với forecast tháng × 14/31
+889	[thu-vien.html]	Năng lực sản xuất
+890	[thu-vien.html]	thùng/tháng
+891	[thu-vien.html]	Các phiên bản forecast lag-1
+892	[thu-vien.html]	Dùng cho FVA ở Buổi 8
+893	[thu-vien.html]	Tài liệu tham khảo
+894	[thu-vien.html]	Bắt buộc
+895	[thu-vien.html]	Hyndman, R.J. &amp; Athanasopoulos, G. (2021) Forecasting: Principles and Practice, 3rd ed. OTexts (FPP3, đọc miễn phí trực tuyến) — Ch.1, 3, 5, 8.
+896	[thu-vien.html]	Giáo trình khóa học Science of Demand Planning (09_Lecture_Notes) — Chương 1–10, mỗi chương ứng với một buổi.
+897	[thu-vien.html]	Khuyến nghị
+898	[thu-vien.html]	ERX Lecture Notes gốc, Case Studies (9 case) và giáo trình Python cơ bản kèm notebook (10_Python_Co_Ban) — đọc mở rộng theo mục 7.1.
+899	[thu-vien.html]	Chuyên sâu
+900	[thu-vien.html]	Thuật ngữ
+901	[thu-vien.html]	Nghĩa trong khóa học
+902	[thu-vien.html]	Nhu cầu chưa giới hạn (unconstrained demand)
+903	[thu-vien.html]	Lượng khách muốn mua nếu không bị giới hạn bởi tồn kho hay năng lực
+904	[thu-vien.html]	Kênh truyền thống (nhà phân phối, tạp hóa) / kênh hiện đại (siêu thị, chuỗi)
+905	[thu-vien.html]	Bán từ công ty vào nhà phân phối / bán từ nhà phân phối ra cửa hàng
+906	[thu-vien.html]	Phần dữ liệu để xây mô hình / phần giữ lại để chấm ngoài mẫu (6 tháng cuối)
+907	[thu-vien.html]	Σ|sai số| / Σ thực tế — thước đo chính của khóa học
+908	[thu-vien.html]	Σ(dự báo − thực tế) / Σ thực tế — dương là dự báo cao
+909	[thu-vien.html]	MAE của mô hình / MAE của Naive trong mẫu — &lt; 1 là tốt hơn mốc
+910	[thu-vien.html]	Khoảng cách từ lúc chốt dự báo đến tháng được dự báo
+911	[thu-vien.html]	Forecast Value Added — mức giảm sai số do một bước trong quy trình
+912	[thu-vien.html]	Σ sai số / MAD — vượt ±4 là dấu hiệu lệch có hệ thống
+913	[thu-vien.html]	z × σ sai số ngoài mẫu × √lead time
+914	[thu-vien.html]	First Expired, First Out — lô hết hạn trước xuất trước
+915	[thu-vien.html]	Sales &amp; Operations Planning — quy trình tháng thống nhất một kế hoạch
+916	[thu-vien.html]	Python cơ bản
+917	[thu-vien.html]	Báo cáo tự động
+918	[thu-vien.html]	Lecture Notes gốc
+919	[thu-vien.html]	Manual Python gốc &amp; dpkit
+920	[thu-vien.html]	Dữ liệu MBF
+921	[so-tay.html]	Sổ tay khóa học · ERX Demand Planning
+922	[so-tay.html]	Sổ tay khóa học · Module Handbook
+923	[so-tay.html]	Chương trình 10 buổi cân bằng thực chiến và học thuật cho Demand Planner.
+924	[so-tay.html]	1. Tổng quan khóa học
+925	[so-tay.html]	<strong>Science of Demand Planning</strong> là khóa học 10 buổi × 3 giờ dành cho người đã đi làm, cân bằng giữa nền tảng kỹ thuật dự báo (chuẩn học thuật quốc tế) và thực chiến của một Demand Planner tại doanh nghiệp FMCG/F&amp;B Việt Nam. Cả khóa xoay quanh một công ty giả định — <strong>Mekong Bloom Foods (MBF)</strong> — với 36 tháng dữ liệu, các 'bệnh' dữ liệu cài sẵn và các cuộc họp mô phỏng, để mỗi kỹ thuật đều gắn với một quyết định.
+926	[so-tay.html]	Mã học phần
+927	[so-tay.html]	Trình độ
+928	[so-tay.html]	Chuyên môn sau đại học / đào tạo doanh nghiệp (tương đương cấp độ 7, khung FHEQ của Vương quốc Anh, ở mức ứng dụng)
+929	[so-tay.html]	30 giờ học trực tiếp (10 buổi × 3 giờ, trực tuyến) + khoảng 40 giờ bài tập và capstone + 20 giờ tự học = khoảng 90 giờ học tập danh nghĩa
+930	[so-tay.html]	Trực tuyến qua phòng học ảo, một giảng viên; phòng nhóm 3–5 người; Excel là công cụ chính, Forecasting Lab (Streamlit) để trực quan, Python tùy chọn
+931	[so-tay.html]	Đối tượng
+932	[so-tay.html]	Người đi làm 1–5 năm trong Planning, Supply Chain, Sales Ops, Mua hàng hoặc Sản xuất; dùng Excel thành thạo; chưa cần nền tảng thống kê hay lập trình
+933	[so-tay.html]	Điều kiện tiên quyết
+934	[so-tay.html]	Excel ở mức PivotTable, SUMIFS, INDEX/MATCH; biết bật Solver. Có bài kiểm tra Excel 10 phút trong khảo sát đầu khóa
+935	[so-tay.html]	Học phần tiếp nối
+936	[so-tay.html]	Production Planning — nhận kế hoạch nhu cầu chưa giới hạn năng lực mà học viên bàn giao ở Buổi 10
+937	[so-tay.html]	Giảng viên phụ trách
+938	[so-tay.html]	Thư Nguyễn (ERX) — MSc Logistics and Supply Chain Analytics, University of Southampton · info@erx.vn
+939	[so-tay.html]	Liên hệ
+940	[so-tay.html]	1.1 Triết lý thiết kế
+941	[so-tay.html]	<strong>Quyết định trước, mô hình sau.</strong> Mỗi buổi mở bằng một quyết định thật (sản xuất bao nhiêu, khuyến mãi có đáng không, tồn kho an toàn bao nhiêu) rồi mới đến kỹ thuật.
+942	[so-tay.html]	<strong>Tính tay → công cụ tương tác → công thức.</strong> Học viên tính 2–3 dòng bằng tay, kéo thanh trượt trên Lab để thấy hành vi, rồi mới tổng quát hóa bằng công thức và Excel.
+943	[so-tay.html]	<strong>Bằng chứng ngoài mẫu.</strong> Mọi lựa chọn mô hình đều chấm trên dữ liệu chưa dùng để xây mô hình và so với mốc Naive — luật xuyên suốt khóa học.
+944	[so-tay.html]	<strong>Một case, một dòng chảy.</strong> Bài tập về nhà BT1–BT9 chính là các mốc của dự án cuối khóa: đến Buổi 10, học viên đã có sẵn một chu kỳ dự báo hoàn chỉnh.
+945	[so-tay.html]	<strong>Phân biệt nhu cầu – dự báo – kế hoạch – mục tiêu.</strong> Demand Planning sở hữu nhu cầu chưa giới hạn; năng lực và đánh đổi thuộc về Supply Review và S&amp;OP.
+946	[so-tay.html]	2. Chuẩn đầu ra (Intended Learning Outcomes)
+947	[so-tay.html]	Hoàn thành khóa học, học viên có khả năng:
+948	[so-tay.html]	Mức Bloom
+949	[so-tay.html]	Buổi chính
+950	[so-tay.html]	Giải thích vai trò của dự báo trong hệ thống kế hoạch (S&amp;OP → MPS → MRP), phân biệt nhu cầu – dự báo – kế hoạch – mục tiêu và chọn cấp dự báo phù hợp với từng quyết định.
+951	[so-tay.html]	Hiểu
+952	[so-tay.html]	Áp dụng
+953	[so-tay.html]	Phân tích
+954	[so-tay.html]	Sáng tạo
+955	[so-tay.html]	2.1 Liên kết với bảng năng lực Demand Planner
+956	[so-tay.html]	Tám chuẩn đầu ra được thiết kế để phủ đủ tám kỹ năng trong bảng năng lực Demand Planner (Phụ lục A, tài liệu mục tiêu &amp; tiêu chí nghiệm thu v5). Mục tiêu sau khóa: học viên đạt <strong>mức 3</strong> (tự làm được các tình huống quen thuộc, giải thích được lý do) ở cả tám kỹ năng.
+957	[so-tay.html]	Kỹ năng (Phụ lục A)
+958	[so-tay.html]	Chuẩn đầu ra liên quan
+959	[so-tay.html]	1. Quy trình, phân nhóm SKU và vai trò
+960	[so-tay.html]	2. Dữ liệu và tái tạo nhu cầu thật
+961	[so-tay.html]	3. Nhận ra tín hiệu bất thường &amp; đắp thông tin kinh doanh
+962	[so-tay.html]	4. Rà soát forecast và quản lý ngoại lệ
+963	[so-tay.html]	5. Làm việc với các bên
+964	[so-tay.html]	6. Xử lý xung đột
+965	[so-tay.html]	7. KPI, tồn kho và cảnh báo sớm
+966	[so-tay.html]	8. S&amp;OP/IBP và báo cấp trên
+967	[so-tay.html]	2.2 Ma trận chuẩn đầu ra × buổi học
+968	[so-tay.html]	● = trọng tâm của buổi · ○ = có củng cố
+969	[so-tay.html]	3. Cấu trúc chương trình
+970	[so-tay.html]	Mười buổi chia thành bốn chặng. Độ khó tăng dần, đỉnh ở Buổi 6–7; Chặng 3 chuyển từ kỹ thuật sang quy trình và quyết định; Buổi 10 là mô phỏng tổng hợp.
+971	[so-tay.html]	Kỹ thuật &amp; kiến thức
+972	[so-tay.html]	Góc công ty
+973	[so-tay.html]	<strong>Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</strong>
+974	[so-tay.html]	Tầm dự báo – quyết định; phân cấp SKU × kênh × tháng; CV; khuếch đại sai số dọc chuỗi
+975	[so-tay.html]	Ai dùng con số dự báo để quyết định gì; dự báo ≠ mục tiêu
+976	[so-tay.html]	<strong>Hiểu và làm sạch dữ liệu nhu cầu</strong>
+977	[so-tay.html]	Đơn hàng ≠ xuất kho ≠ nhu cầu; phân rã chuỗi; thống kê mô tả; phát hiện bất thường (IQR, robust z); phục hồi đứt hàng; nối mã
+978	[so-tay.html]	SKU bán 0 trong 3 tháng — đứt hàng, ngừng bán hay đổi mã?
+979	[so-tay.html]	<strong>Dự báo đầu tiên và đo sai số</strong>
+980	[so-tay.html]	KPI độ chính xác đo ở cấp nào, ai chịu trách nhiệm
+981	[so-tay.html]	<strong>Exponential Smoothing &amp; dự báo cuốn chiếu</strong>
+982	[so-tay.html]	SES, Holt, Holt tắt dần; Solver tối thiểu SSE; cuốn chiếu và sai số theo lag
+983	[so-tay.html]	'Tuần sau có đơn lớn, sửa số tháng 11 đi!' — khi nào được chỉnh
+984	[so-tay.html]	<strong>Mùa vụ &amp; hiệu ứng Tết âm lịch</strong>
+985	[so-tay.html]	Chỉ số mùa vụ (tỷ lệ CMA 2×12); Holt-Winters cộng/nhân; Tết dịch tháng (phân bổ lại T12–T2)
+986	[so-tay.html]	Lịch sự kiện doanh nghiệp; đỉnh vượt năng lực → sản xuất trước
+987	[so-tay.html]	<strong>Hồi quy, giá và khuyến mãi</strong>
+988	[so-tay.html]	Hồi quy với biến biết trước; baseline – uplift; ăn lạm; tháng sau KM; lãi gộp và uplift hòa vốn; sản phẩm mới
+989	[so-tay.html]	Phiếu khuyến mãi: Marketing gửi Demand Planning
+990	[so-tay.html]	<strong>Chọn mô hình theo nhóm sản phẩm</strong>
+991	[so-tay.html]	ABC/XYZ; SBC (ADI, CV²); Croston/SBA/TSB; best-fit trong/ngoài mẫu; top-down/bottom-up; ARIMA mở rộng
+992	[so-tay.html]	Chính sách dự báo cho 46 chuỗi — ai được tự động, ai cần người
+993	[so-tay.html]	<strong>Phối hợp phòng ban &amp; Demand Review</strong>
+994	[so-tay.html]	Demand Review trong chu kỳ tháng; thiên lệch các bên; FVA; Tracking Signal; quy tắc điều chỉnh; nhật ký giả định
+995	[so-tay.html]	Game họp Demand Review 60 phút — 5 vai, 3 phiếu tình huống
+996	[so-tay.html]	<strong>Từ dự báo đến tồn kho và S&amp;OP</strong>
+997	[so-tay.html]	Safety Stock từ σ sai số ngoài mẫu; đường cong mức phục vụ; cảnh báo sớm run-rate; FEFO &amp; hạn dùng; năng lực; volume → value; 5 KPI
+998	[so-tay.html]	Họp Executive S&amp;OP: tháng 11 thiếu năng lực mì gói
+999	[so-tay.html]	<strong>Mô phỏng họp S&amp;OP &amp; bàn giao</strong>
+1000	[so-tay.html]	Tích hợp toàn chu kỳ; trình bày S&amp;OP; xử lý sự kiện bất ngờ; bàn giao Production Planning
+1001	[so-tay.html]	Mô phỏng họp S&amp;OP trước hội đồng; mở đáp án 'tương lai' của MBF
+1002	[so-tay.html]	3.1 Nhịp của một buổi học (3 giờ)
+1003	[so-tay.html]	Thời gian
+1004	[so-tay.html]	Khởi động
+1005	[so-tay.html]	Nhận xét bài tập trước · câu hỏi/câu đố mở vấn đề
+1006	[so-tay.html]	Kiến thức (≈ 40')
+1007	[so-tay.html]	Tính tay → Lab tương tác → công thức; mỗi khái niệm gắn số liệu MBF
+1008	[so-tay.html]	Thực hành (≈ 55')
+1009	[so-tay.html]	Excel trong phòng nhóm; bài chính + bài mở rộng cho người làm nhanh
+1010	[so-tay.html]	Nghỉ giải lao
+1011	[so-tay.html]	Góc công ty (≈ 35')
+1012	[so-tay.html]	Tình huống, đóng vai, họp mô phỏng — nơi kỹ thuật gặp con người và quy trình
+1013	[so-tay.html]	Tổng kết
+1014	[so-tay.html]	Ý chính · exit ticket 5 câu · giao bài tập về nhà (mốc capstone)
+1015	[so-tay.html]	Buổi 8 và Buổi 10 dùng nhịp riêng (game Demand Review 60 phút; trình bày nhóm 95 phút).
+1016	[so-tay.html]	3.2 Mục tiêu chi tiết từng buổi
+1017	[so-tay.html]	Buổi 1 · Dự báo nhu cầu để làm gì &amp; phân cấp dự báo — Từ con số dự báo đến quyết định của từng phòng ban
+1018	[so-tay.html]	Giải thích dự báo phục vụ quyết định nào ở từng tầm thời gian (tuần, tháng, năm)
+1019	[so-tay.html]	Phân biệt rõ nhu cầu – dự báo – kế hoạch – mục tiêu, và vì sao trộn lẫn chúng gây hại
+1020	[so-tay.html]	Đặt dự báo vào chuỗi kế hoạch: Dự báo → S&amp;OP → MPS → MRP, và các vùng thời gian khóa kế hoạch
+1021	[so-tay.html]	Tính hệ số biến thiên CV ở 4 cấp và chọn cấp dự báo phù hợp cho từng quyết định
+1022	[so-tay.html]	Nhận ra hiệu ứng Bullwhip khi mỗi bộ phận tự dự báo
+1023	[so-tay.html]	Lập bản đồ phòng ban – quyết định – tầm thời gian của chính công ty mình
+1024	[so-tay.html]	Chuẩn đầu ra: ILO1 (vai trò của dự báo trong hệ thống kế hoạch) · nền cho ILO7 (nối với S&amp;OP và Production Planning) · Excel: B01_PhanCap_CV · Tài liệu: LN Ch.1 (1.1–1.6); Case 1; FPP3 Ch.1

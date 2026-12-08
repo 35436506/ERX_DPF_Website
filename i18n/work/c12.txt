@@ -1,0 +1,101 @@
+1632	[buoi-05.html]	Chuẩn đầu ra: ILO4 (mô hình hóa mùa vụ và hiệu ứng lịch) · ILO7 (pre-build, năng lực)
+1633	[buoi-05.html]	Nhận xét Bài tập 4 · câu đố: tháng nào bán nhiều nhất?
+1634	[buoi-05.html]	Chỉ số mùa vụ · cộng vs nhân · khử mùa vụ · Holt-Winters · Tết dịch tháng · lịch sự kiện
+1635	[buoi-05.html]	Excel B05: chỉ số S01 &amp; B01 · dự báo 12 tháng · Holt-Winters · Tết 2027 · (mở rộng) pre-build
+1636	[buoi-05.html]	Lịch sự kiện của công ty · tình huống 'Tết sớm 3 tuần, Sales báo tháng 1 gấp đôi'
+1637	[buoi-05.html]	<a class="btn sm" download="" href="files/slides/B05_MuaVu_HieuUngTet.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B05_MuaVu_Tet_Student.xlsx">⤓ Excel Buổi 5</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1638	[buoi-05.html]	Tải <a download="" href="files/excel/B05_MuaVu_Tet_Student.xlsx">B05_MuaVu_Tet_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-5" href="lab.html">Forecasting Lab · Buổi 5</a> để xem trực quan và kiểm tra nhanh kết quả.
+1639	[buoi-05.html]	<span class="badge">35 phút</span><span class="badge gray">Nhóm · Excel</span>
+1640	[buoi-05.html]	Bài 1–3 · Chỉ số, dự báo 12 tháng, Holt-Winters
+1641	[buoi-05.html]	Bai1: CMA 2×12, tỷ lệ, chỉ số chuẩn hóa cho S01 và B01; kiểm tra TB = 1
+1642	[buoi-05.html]	Bai2: B01 — khử mùa vụ, SLOPE/INTERCEPT, dự báo 12 tháng × chỉ số
+1643	[buoi-05.html]	Bai3: B01 — Holt-Winters nhân với tham số cho sẵn; WMAPE test vs Seasonal Naive vs Naive
+1644	[buoi-05.html]	Thử γ = 0 và γ = 0,8: chuyện gì xảy ra?
+1645	[buoi-05.html]	<strong>Sản phẩm cần có:</strong> Chỉ số 12 tháng của hai chuỗi; WMAPE HW ≈ 3,8% cho B01.
+1646	[buoi-05.html]	<span class="badge">20 phút</span><span class="badge gray">Nhóm · Excel + Lab</span>
+1647	[buoi-05.html]	Bài 4 · Tết 2027 · Mở rộng: pre-build
+1648	[buoi-05.html]	Tính T12+T1+T2, mức thường, phần Tết cho 2024–2026; R trung bình
+1649	[buoi-05.html]	Dự báo T12/2026, T1/2027, T2/2027 theo lịch Tết; so với 'cùng kỳ +3%'
+1650	[buoi-05.html]	Lab: đổi tăng trưởng và mức sụt sau Tết — kết luận có đổi không?
+1651	[buoi-05.html]	Nhóm nhanh: pre-build cho dây chuyền nước chấm
+1652	[buoi-05.html]	<strong>Sản phẩm cần có:</strong> Một câu cho Sales: 'Tháng 2/2027 nên đặt khoảng … thùng S01 GT, ít hơn năm nay … vì …'.
+1653	[buoi-05.html]	<strong>Tết sớm, Sales báo tháng 1 gấp đôi</strong> — Phân biệt dữ kiện, nhận định và giả định khi mùa cao điểm đến gần.
+1654	[buoi-05.html]	Tình huống · 'Tết sớm 3 tuần, tháng 1 phải gấp đôi!'
+1655	[buoi-05.html]	Họp tháng 10/2026. Giám đốc kinh doanh: 'Tết 2027 sớm hơn năm nay gần 2 tuần, NPP sẽ lấy hàng dồn vào tháng 1 — tháng 1 nước mắm phải gấp đôi tháng thường!'
+1656	[buoi-05.html]	Số liệu của bạn: mức thường 2027 ≈ 9.887 thùng/tháng; phần Tết trung bình ≈ 0,50 tháng-thường.
+1657	[buoi-05.html]	Năm 2025 (Tết 29/01, tương tự 2027): T1 cao hơn mức thường khoảng 50–60%.
+1658	[buoi-05.html]	Dây chuyền chiết rót tối đa ~40.300 thùng/tháng cho cả nhóm nước chấm.
+1659	[buoi-05.html]	Câu 'tháng 1 gấp đôi' là dữ kiện, nhận định hay giả định? Kiểm chứng bằng năm nào trong lịch sử?
+1660	[buoi-05.html]	Với dữ liệu, tháng 1/2027 hợp lý trong khoảng nào? Tháng 2?
+1661	[buoi-05.html]	Nếu chấp nhận 'gấp đôi' mà sai, hậu quả với tồn kho tháng 2–3 là gì?
+1662	[buoi-05.html]	Bạn đề xuất cách 'bảo hiểm' nào mà không phải tin hoàn toàn vào con số gấp đôi?
+1663	[buoi-05.html]	Trà xanh chai (B01): tháng nào cao nhất, thấp nhất? Đỉnh cao gấp mấy lần đáy?
+1664	[buoi-05.html]	Nước mắm (S01): tháng cao nhất? Vì sao không phải lúc nào cũng là tháng 1?
+1665	[buoi-05.html]	Bánh quy hộp thiếc (K02): bán bao nhiêu trong tháng 6?
+1666	[buoi-05.html]	Sữa đậu nành hộp (B03): sự kiện nào tạo đỉnh?
+1667	[buoi-05.html]	Bài tập về nhà 5
+1668	[buoi-05.html]	Bài tập về nhà 5 · Mốc 5 của dự án cuối khóa
+1669	[buoi-05.html]	Hạn nộp theo lịch lớp: <strong data-due="5">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt5">Tiêu chí chấm chi tiết</a>
+1670	[buoi-05.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=33&amp;t=Ch%C6%B0%C6%A1ng%205%20%C2%B7%20M%C3%B9a%20v%E1%BB%A5%20%26%20hi%E1%BB%87u%20%E1%BB%A9ng%20T%E1%BA%BFt%20%C3%A2m%20l%E1%BB%8Bch">Chương 5 · Mùa vụ &amp; hiệu ứng Tết âm lịch</a></strong> — đọc chính
+1671	[buoi-05.html]	<strong>Trò chơi · <a href="game-pegels.html">Đoán ô Pegels</a></strong> — 10 phút, chơi trên trình duyệt
+1672	[buoi-05.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=26&amp;t=NB07%20%C2%B7%20M%C3%B9a%20v%E1%BB%A5%2C%20T%E1%BA%BFt%2C%20h%E1%BB%93i%20quy">NB07 · Mùa vụ, Tết, hồi quy</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1673	[buoi-05.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=30&amp;t=3.7%20Holt-Winters">3.7 Holt-Winters</a>
+1674	[buoi-05.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=8&amp;t=1.2%E2%80%931.3%20M%C3%B9a%20v%E1%BB%A5%20%26%20ACF">1.2–1.3 Mùa vụ &amp; ACF</a>
+1675	[buoi-05.html]	Nguồn trong sổ tay: LN 1.2, 3.7; Case 3 (phần C); FPP3 Ch.3, 8.3
+1676	[buoi-05.html]	Mùa vụ là thông tin: tính chỉ số trên chuỗi đã loại sự kiện
+1677	[buoi-05.html]	Chọn đúng dạng (cộng/nhân) quan trọng hơn tinh chỉnh tham số
+1678	[buoi-05.html]	Tết âm lịch phải mô hình hóa riêng — gộp T12–T2 rồi chia theo lịch Tết
+1679	[buoi-05.html]	← Buổi 4
+1680	[buoi-05.html]	Buổi 6 →
+1681	[buoi-05.html]	Tiến độ Buổi 5
+1682	[buoi-05.html]	<input data-p="s.5.att" type="checkbox"/> Đã tham dự buổi học
+1683	[buoi-05.html]	<input data-p="s.5.slides" type="checkbox"/> Đã xem lại slide
+1684	[buoi-05.html]	<input data-p="s.5.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1685	[buoi-05.html]	<input data-p="s.5.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1686	[buoi-05.html]	<input data-p="s.5.hw" type="checkbox"/> Đã nộp Bài tập 5
+1687	[buoi-05.html]	Điểm BT5 khi có kết quả (0–4)
+1688	[buoi-05.html]	@Chỉ số mùa vụ, Holt-Winters và dự báo khi Tết đổi tháng
+1689	[buoi-06.html]	Buổi 6 · Hồi quy, giá và khuyến mãi · ERX Demand Planning
+1690	[buoi-06.html]	Buổi 6 / 10
+1691	[buoi-06.html]	<span class="badge">Chặng 2 · Kỹ thuật cốt lõi</span><span class="badge gray">Ngày học: <span data-date="6" data-long="1"></span></span><span class="badge blue">ILO4</span>
+1692	[buoi-06.html]	Chuẩn đầu ra: ILO4 (giá, khuyến mãi, ăn lạm, NPD) · ILO6 (phản biện thông tin của Marketing)
+1693	[buoi-06.html]	Nhận xét Bài tập 5 · câu hỏi: khuyến mãi có làm công ty giàu hơn?
+1694	[buoi-06.html]	Hồi quy đơn &amp; nhiều biến · đọc bảng hệ số · baseline/uplift · sụt sau KM · lãi gộp · ăn lạm · NPD
+1695	[buoi-06.html]	Excel B06: hồi quy K01 MT · baseline/uplift · kiểm chứng đợt giảm 25% · lãi gộp · phiếu KM · (mở rộng) NPD
+1696	[buoi-06.html]	Làm việc với Marketing: phiếu thông tin KM · đóng vai 'giảm 25%, chắc chắn tăng 110%'
+1697	[buoi-06.html]	<a class="btn sm" download="" href="files/slides/B06_HoiQuy_Gia_KhuyenMai.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B06_HoiQuy_KhuyenMai_Student.xlsx">⤓ Excel Buổi 6</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1698	[buoi-06.html]	Tải <a download="" href="files/excel/B06_HoiQuy_KhuyenMai_Student.xlsx">B06_HoiQuy_KhuyenMai_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-6" href="lab.html">Forecasting Lab · Buổi 6</a> để xem trực quan và kiểm tra nhanh kết quả.
+1699	[buoi-06.html]	<span class="badge">35 phút</span><span class="badge gray">Nhóm · Excel + Lab</span>
+1700	[buoi-06.html]	Bài 1–3 · Hồi quy, baseline, kiểm chứng KM
+1701	[buoi-06.html]	Bai1: INDEX(LINEST(…)) cho hệ số và sai số chuẩn; t, p-value, R², R² hiệu chỉnh
+1702	[buoi-06.html]	Lab: bỏ biến 'Sau KM' rồi 'Khai giảng' — R² hiệu chỉnh và hệ số giảm giá đổi thế nào?
+1703	[buoi-06.html]	Bai2: giá trị khớp, baseline, uplift 36 tháng
+1704	[buoi-06.html]	Bai3: dự báo 10–12/2026; uplift mô hình vs Marketing
+1705	[buoi-06.html]	<strong>Sản phẩm cần có:</strong> Bảng hệ số khớp Lab; dự báo T11 ≈ 7.383 thùng; uplift ≈ 58%.
+1706	[buoi-06.html]	<span class="badge">20 phút</span><span class="badge gray">Nhóm · viết khuyến nghị</span>
+1707	[buoi-06.html]	Bài 4–5 · Lãi gộp, phiếu KM · Mở rộng: NPD
+1708	[buoi-06.html]	Bai4: lãi gộp có/không KM; uplift hòa vốn; viết khuyến nghị 5 dòng cho Marketing
+1709	[buoi-06.html]	Bai5: đọc mẫu phiếu KM — thêm 1 trường mà công ty bạn cần
+1710	[buoi-06.html]	Nhóm nhanh: N05 — so kế hoạch lấp đầy + lặp lại với thực tế 8 tháng
+1711	[buoi-06.html]	<strong>Sản phẩm cần có:</strong> Khuyến nghị 5 dòng có: con số sản lượng, con số lãi gộp, 1 phương án thay thế.
+1712	[buoi-06.html]	<strong>Làm việc với Marketing</strong> — Phiếu thông tin khuyến mãi và nghệ thuật hỏi để lấy thông tin thật.
+1713	[buoi-06.html]	Nhóm 3 người. Kết thúc: con số cho tháng 11 + điều kiện + việc đo lại sau đợt.
+1714	[buoi-06.html]	Bảo vệ chiến dịch, đạt KPI sản lượng và thị phần
+1715	[buoi-06.html]	<em>“Đợt này có trưng bày cuối kệ ở 420 cửa hàng, chắc chắn tăng gấp đôi!”</em>
+1716	[buoi-06.html]	Con số có căn cứ, khoảng dự báo, giả định ghi rõ
+1717	[buoi-06.html]	<em>“Mô hình từ 8 đợt trước cho +58%. Mình xem đợt này khác ở điểm nào nhé?”</em>
+1718	[buoi-06.html]	<strong>Kế toán quản trị</strong>
+1719	[buoi-06.html]	Lãi gộp không giảm; ai trả tiền giảm giá
+1720	[buoi-06.html]	<em>“Với mức giảm này phải tăng hơn 300% mới hòa vốn — ai tài trợ phần chênh?”</em>
+1721	[buoi-06.html]	Hệ số 'mức giảm giá' = 10.880 nghĩa là gì bằng lời?
+1722	[buoi-06.html]	Vì sao không dùng số truy cập web của chính tháng cần dự báo làm biến?
+1723	[buoi-06.html]	Baseline khác dự báo khớp ở điểm nào?
+1724	[buoi-06.html]	Một đợt KM tăng sản lượng 58% nhưng giảm lãi gộp — vì sao có thể xảy ra?
+1725	[buoi-06.html]	Tháng ra mắt N05 bán 9.382 thùng ở MT. Có dùng số này làm mức bán bình thường không?
+1726	[buoi-06.html]	Bài tập về nhà 6
+1727	[buoi-06.html]	Bài tập về nhà 6 · Mốc 6 của dự án cuối khóa
+1728	[buoi-06.html]	Hạn nộp theo lịch lớp: <strong data-due="6">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt6">Tiêu chí chấm chi tiết</a>
+1729	[buoi-06.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=42&amp;t=Ch%C6%B0%C6%A1ng%206%20%C2%B7%20H%E1%BB%93i%20quy%2C%20gi%C3%A1%20v%C3%A0%20khuy%E1%BA%BFn%20m%C3%A3i">Chương 6 · Hồi quy, giá và khuyến mãi</a></strong> — đọc chính
+1730	[buoi-06.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=85&amp;t=Ch%C6%B0%C6%A1ng%2016%20%C2%B7%20Gi%C3%A1%2C%20khuy%E1%BA%BFn%20m%C3%A3i%20v%C3%A0%20y%E1%BA%BFu%20t%E1%BB%91%20nh%C3%A2n%20qu%E1%BA%A3">Chương 16 · Giá, khuyến mãi và yếu tố nhân quả</a>
+1731	[buoi-06.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=82&amp;t=Ch%C6%B0%C6%A1ng%2015%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20s%E1%BA%A3n%20ph%E1%BA%A9m%20m%E1%BB%9Bi%20v%C3%A0%20v%C3%B2ng%20%C4%91%E1%BB%9Di%20s%E1%BA%A3n%20ph%E1%BA%A9m">Chương 15 · Dự báo sản phẩm mới và vòng đời sản phẩm</a>
+1732	[buoi-06.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=41&amp;t=Ch.5%20Regression-based%20forecasting">Ch.5 Regression-based forecasting</a>

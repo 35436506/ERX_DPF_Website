@@ -1,0 +1,99 @@
+1942	[buoi-10.html]	<strong>Trình bày nhóm (95')</strong>
+1943	[buoi-10.html]	6 nhóm × (8' trình bày + 4' hỏi đáp + 3' chuyển) · phiếu sự kiện bất ngờ
+1944	[buoi-10.html]	Hội đồng tổng hợp điểm
+1945	[buoi-10.html]	<strong>Mở đáp án (35')</strong>
+1946	[buoi-10.html]	Tương lai của MBF · Tết 2027 · độ chính xác bài mẫu · bàn giao Production Planning
+1947	[buoi-10.html]	<strong>Tổng kết khóa</strong>
+1948	[buoi-10.html]	10 bài học · ILO · kế hoạch 30–60–90 ngày · phản hồi khóa học
+1949	[buoi-10.html]	<a class="btn sm" download="" href="files/slides/B10_Capstone_MoPhong_SOP.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">⤓ Excel Buổi 10</a><a class="btn sm" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1950	[buoi-10.html]	Tải <a download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">B10_MoPhong_SOP_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-10" href="lab.html">Forecasting Lab · Buổi 10</a> để xem trực quan và kiểm tra nhanh kết quả.
+1951	[buoi-10.html]	<span class="badge">95 phút</span><span class="badge gray">Cả lớp · Excel</span>
+1952	[buoi-10.html]	Trong lúc các nhóm khác trình bày
+1953	[buoi-10.html]	Trước giờ trình bày: dán dòng tổng doanh thu từng thành viên vào Bai1 — tổng nhóm
+1954	[buoi-10.html]	Khi nhóm khác trình bày: ghi 1 câu hỏi phản biện cho mỗi nhóm
+1955	[buoi-10.html]	Với mỗi phiếu sự kiện: tự lượng hóa vào Bai2, so với cách nhóm trình bày xử lý
+1956	[buoi-10.html]	Bình chọn 'quyết định thuyết phục nhất' (không tính điểm, có quà)
+1957	[buoi-10.html]	<strong>Sản phẩm cần có:</strong> Bai1 tổng nhóm + Bai2 lượng hóa 4 sự kiện (nộp cùng phản hồi khóa học).
+1958	[buoi-10.html]	<strong>Tương lai của MBF đã đến</strong> — Ta có nhu cầu 'thật' 10/2026–09/2027 do trình sinh dữ liệu tạo ra — ai dự báo gần nhất?
+1959	[buoi-10.html]	Giảng viên và khách mời đóng vai — mỗi người hỏi theo góc nhìn của mình.
+1960	[buoi-10.html]	<strong>CEO (chủ tọa)</strong>
+1961	[buoi-10.html]	Một quyết định rõ ràng, rủi ro được kiểm soát
+1962	[buoi-10.html]	<em>“Tóm lại, bạn cần tôi chốt gì?”</em>
+1963	[buoi-10.html]	<strong>Giám đốc Tài chính</strong>
+1964	[buoi-10.html]	Doanh thu, lãi gộp, vốn tồn kho
+1965	[buoi-10.html]	<em>“Kế hoạch này lệch ngân sách bao nhiêu tỷ?”</em>
+1966	[buoi-10.html]	<strong>Giám đốc Kinh doanh</strong>
+1967	[buoi-10.html]	Đủ hàng cho kênh và khách lớn
+1968	[buoi-10.html]	<em>“Sao số của em thấp hơn chỉ tiêu?”</em>
+1969	[buoi-10.html]	<strong>Giám đốc Sản xuất</strong>
+1970	[buoi-10.html]	Kế hoạch khả thi, ổn định
+1971	[buoi-10.html]	<em>“Tháng 11 tôi chỉ có 89.800 thùng.”</em>
+1972	[buoi-10.html]	File bàn giao đủ, đúng định dạng
+1973	[buoi-10.html]	<em>“Số này có SS chưa? σ lấy ở đâu?”</em>
+1974	[buoi-10.html]	Sau khóa học · Kế hoạch 30–60–90 ngày
+1975	[buoi-10.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=63&amp;t=Ch%C6%B0%C6%A1ng%2010%20%C2%B7%20Chu%20k%E1%BB%B3%20d%E1%BB%B1%20b%C3%A1o%20th%C3%A1ng%2C%20tr%C3%ACnh%20b%C3%A0y%20S%26OP%20v%C3%A0%20b%C3%A0n%20giao">Chương 10 · Chu kỳ dự báo tháng, trình bày S&amp;OP và bàn giao</a></strong> — đọc chính
+1976	[buoi-10.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=85&amp;t=Ch.9%20Tr%C3%ACnh%20b%C3%A0y%20k%E1%BA%BFt%20qu%E1%BA%A3%20forecast">Ch.9 Trình bày kết quả forecast</a>
+1977	[buoi-10.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=89&amp;t=10.1%20Framework%20s%C3%A1u%20b%C6%B0%E1%BB%9Bc">10.1 Framework sáu bước</a>
+1978	[buoi-10.html]	Nguồn trong sổ tay: LN Ch.9, 10.1; Case 6
+1979	[buoi-10.html]	Dự báo tốt là dự báo được dùng để ra quyết định tốt hơn
+1980	[buoi-10.html]	Quy trình và bằng chứng quan trọng hơn mô hình phức tạp
+1981	[buoi-10.html]	Demand Planning sở hữu nhu cầu; S&amp;OP sở hữu đánh đổi
+1982	[buoi-10.html]	← Buổi 9
+1983	[buoi-10.html]	Tiến độ Buổi 10
+1984	[buoi-10.html]	<input data-p="s.10.att" type="checkbox"/> Đã tham dự buổi học
+1985	[buoi-10.html]	<input data-p="s.10.slides" type="checkbox"/> Đã xem lại slide
+1986	[buoi-10.html]	<input data-p="s.10.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1987	[buoi-10.html]	<input data-p="s.10.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1988	[buoi-10.html]	<input data-p="s.10.cap" type="checkbox"/> Đã nộp capstone &amp; trình bày
+1989	[buoi-10.html]	@Trình bày capstone, sự kiện bất ngờ và mở đáp án 'tương lai' của MBF
+1990	[game-beer-game.html]	Beer Game · Hiệu ứng roi da · ERX Demand Planning
+1991	[game-beer-game.html]	Trò chơi · Buổi 1, 8
+1992	[game-beer-game.html]	<a class="btn sm" href="tro-choi.html">← Tất cả trò chơi</a><a class="btn sm" href="buoi-01.html">Buổi 1</a><a class="btn sm" href="buoi-08.html">Buổi 8</a>
+1993	[game-beer-game.html]	Trò chơi cần bật JavaScript.
+1994	[game-beer-game.html]	Học được gì
+1995	[game-beer-game.html]	Thấy tận mắt Bullwhip sinh ra từ quy tắc đặt hàng hợp lý ở từng khâu
+1996	[game-beer-game.html]	Hiểu vai trò của hàng đang về (supply line) và lead time
+1997	[game-beer-game.html]	So sánh chi phí chuỗi khi chia sẻ dữ liệu bán ra
+1998	[game-beer-game.html]	Dùng trong lớp
+1999	[game-beer-game.html]	Giảng viên chiếu màn hình chơi mẫu 1 vòng, sau đó các nhóm 3–5 người chơi trên máy của mình và so điểm.
+2000	[game-beer-game.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 1.4–1.5 · Chương 20 (P&amp;G, Barilla).
+2001	[game-beer-game.html]	Điểm và kỷ lục chỉ lưu trên trình duyệt của bạn — không gửi đi đâu.
+2002	[game-beer-game.html]	@Trò chơi phân phối bia kinh điển của MIT: bạn điều hành một khâu trong chuỗi 4 khâu, chỉ thấy đơn của khâu sau. Trải nghiệm Bullwhip, rồi chơi lại khi được chia sẻ dữ liệu bán ra.
+2003	[game-pegels.html]	Đoán ô Pegels · ERX Demand Planning
+2004	[game-pegels.html]	Trò chơi · Buổi 5, 7
+2005	[game-pegels.html]	<a class="btn sm" href="tro-choi.html">← Tất cả trò chơi</a><a class="btn sm" href="buoi-05.html">Buổi 5</a><a class="btn sm" href="buoi-07.html">Buổi 7</a>
+2006	[game-pegels.html]	Đọc đặc điểm dữ liệu trước khi chọn phương pháp
+2007	[game-pegels.html]	Phân biệt xu hướng cộng/nhân, mùa vụ cộng/nhân
+2008	[game-pegels.html]	Nối mỗi ô với SES, Holt, Holt-Winters
+2009	[game-pegels.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 5.3 · slide Buổi 5.
+2010	[game-pegels.html]	@Mười chuỗi ngẫu nhiên: nhìn đường xu hướng (ngang · thẳng · cong) và biên độ mùa vụ (không đổi · loe rộng) để chọn đúng ô trong ma trận Pegels và họ phương pháp dự báo.
+2011	[game-du-bao.html]	Người vs máy · Thử thách dự báo · ERX Demand Planning
+2012	[game-du-bao.html]	Trò chơi · Buổi 3, 4, 6, 8
+2013	[game-du-bao.html]	<a class="btn sm" href="tro-choi.html">← Tất cả trò chơi</a><a class="btn sm" href="buoi-03.html">Buổi 3</a><a class="btn sm" href="buoi-04.html">Buổi 4</a><a class="btn sm" href="buoi-06.html">Buổi 6</a><a class="btn sm" href="buoi-08.html">Buổi 8</a>
+2014	[game-du-bao.html]	Đo WMAPE, Bias và FVA của chính mình
+2015	[game-du-bao.html]	Nhận ra hiệu ứng neo (anchoring) khi xem số của máy
+2016	[game-du-bao.html]	Khi nào thông tin kinh doanh (khuyến mãi, Tết) thật sự giúp dự báo
+2017	[game-du-bao.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 3, 4, 8 (FVA) · 8.7 thiên lệch phán đoán.
+2018	[game-du-bao.html]	@Dự báo 12 tháng liên tiếp cho các chuỗi thật của MBF (ổn định, mùa hè, xu hướng, Tết, khuyến mãi). Sai số của bạn được so với Naive, Seasonal Naive và SES — phán đoán của bạn có tạo giá trị (FVA)?
+2019	[game-abc-xyz.html]	Thử thách ABC × XYZ · ERX Demand Planning
+2020	[game-abc-xyz.html]	Trò chơi · Buổi 7
+2021	[game-abc-xyz.html]	<a class="btn sm" href="tro-choi.html">← Tất cả trò chơi</a><a class="btn sm" href="buoi-07.html">Buổi 7</a>
+2022	[game-abc-xyz.html]	Áp dụng quy tắc ABC 80/95 và ngưỡng XYZ
+2023	[game-abc-xyz.html]	Hiểu vì sao phải khử mùa vụ trước khi đo CV
+2024	[game-abc-xyz.html]	Gắn mỗi ô với cách dự báo, mức phục vụ và thời gian planner
+2025	[game-abc-xyz.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 7.1–7.2 · slide Buổi 7.
+2026	[game-abc-xyz.html]	@Xếp 23 mã MBF vào nhóm ABC theo giá trị, XYZ theo độ biến động (cẩn thận bẫy CV thô của hàng mùa vụ), rồi chọn chính sách dự báo – tồn kho cho từng ô.
+2027	[game-ton-kho.html]	Thử thách tồn kho (s, Q) · (R, S) · ERX Demand Planning
+2028	[game-ton-kho.html]	Trò chơi · Buổi 9
+2029	[game-ton-kho.html]	<a class="btn sm" href="tro-choi.html">← Tất cả trò chơi</a><a class="btn sm" href="buoi-09.html">Buổi 9</a>
+2030	[game-ton-kho.html]	Liên hệ tồn kho an toàn, EOQ và mức phục vụ
+2031	[game-ton-kho.html]	Phân biệt fill rate (β) và mức phục vụ chu kỳ (α)
+2032	[game-ton-kho.html]	Thấy tác động của lead time dao động
+2033	[game-ton-kho.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 9, 18.
+2034	[game-ton-kho.html]	@Chọn điểm đặt hàng và lượng đặt (hoặc chu kỳ và mức tối đa) cho 52 tuần nhu cầu ngẫu nhiên. Đạt fill rate ≥ 98% với chi phí thấp nhất — rồi bật lead time dao động để thấy cái giá của bất định.
+2035	[game-newsvendor.html]	Newsvendor · Sản xuất hàng Tết · ERX Demand Planning
+2036	[game-newsvendor.html]	Tính chi phí thiếu c_u, chi phí dư c_o và tỷ lệ tới hạn
+2037	[game-newsvendor.html]	Chọn Q* là phân vị của dự báo xác suất
+2038	[game-newsvendor.html]	Nhận ra thiên lệch “kéo về trung bình”
+2039	[game-newsvendor.html]	Thảo luận 5 phút theo câu hỏi cuối trò chơi; nối với Lecture Notes 11.4.
+2040	[game-newsvendor.html]	@Tám sản phẩm quà Tết, mỗi sản phẩm chỉ sản xuất một lần. Dùng tỷ lệ tới hạn để quyết định làm nhiều hay ít hơn dự báo trung bình — và tách bạch quyết định tốt với kết quả may mắn.

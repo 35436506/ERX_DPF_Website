@@ -1,0 +1,118 @@
+1025	Session 2 · Understanding and cleaning demand data — From sales data to demand data you can trust
+1026	Distinguish orders – shipments – invoices – sell-out – demand and choose the right source
+1027	Read a time series through four components: level, trend, seasonality, noise
+1028	Use the mean, median, standard deviation, CV and IQR to detect anomalies
+1029	Classify anomalies: data error or real event — and treat each correctly
+1030	Restore demand during stock-outs, fix unit errors, join old–new codes, interpolate gaps
+1031	Keep an adjustment log: never delete the raw numbers; every change has a reason and evidence
+1032	Learning outcomes: ILO2 (prepare demand data, restore unconstrained demand, with an audit log) · Excel: B02_LamSach_DuLieu · Reading: LN Ch.8; LN 1.2; Case 8
+1033	Session 3 · Your first forecast and measuring error — Three benchmark methods, six metrics and the golden train/test rule
+1034	Build 3 benchmark forecasts: Naive, Seasonal Naive, Moving Average
+1035	Split the data into train/test by time and evaluate on test only
+1036	Compute ME (Bias), MAE, RMSE, MAPE, WMAPE, MASE — and say which question each metric answers
+1037	Explain why MAPE 'explodes' on slow sellers and why there is no 'standard MAPE' for every SKU
+1038	Distinguish accuracy from the cost of error
+1039	Write a 5-line accuracy report for your manager
+1040	Learning outcomes: ILO3 (baseline forecasts and out-of-sample evaluation with suitable metrics) · Excel: B03_DuBao_SaiSo · Reading: LN Ch.2, 7.4; Case 2, Case 7
+1041	Session 4 · Exponential Smoothing &amp; rolling forecasts — SES, Holt, Solver — and why KPIs must be measured at the right lag
+1042	Explain SES in one sentence: new forecast = old forecast + α × error
+1043	Build SES and Holt with recursive formulas in Excel; understand the damped trend
+1044	Choose parameters with Solver on TRAIN, evaluate on TEST and compare with benchmarks
+1045	Run a monthly rolling forecast and measure error by lag
+1046	Tie KPIs to the planning time fences
+1047	Handle requests to change numbers inside the frozen zone
+1048	Learning outcomes: ILO3 (baseline forecasts, out-of-sample evaluation) · ILO6 (adjustment rules in the process) · Excel: B04_SES_Holt · Reading: LN Ch.3 (3.1–3.6); Case 3; FPP3 Ch.8
+1049	Session 5 · Seasonality &amp; the Lunar New Year (Tết) effect — Seasonal indices, Holt-Winters and forecasting when Tết moves month
+1050	Compute normalised seasonal indices and read the seasonal amplitude
+1051	Distinguish additive and multiplicative seasonality; deseasonalise for a fair comparison
+1052	Forecast 12 months with trend × seasonal index and with Holt-Winters
+1053	Handle Tết falling in January or February using shopping-window shares
+1054	Build the company event calendar and decide on pre-building when the peak exceeds capacity
+1055	Challenge 'Tết is early, so January will surely double' with numbers
+1056	Learning outcomes: ILO4 (modelling seasonality and calendar effects) · ILO7 (pre-build, capacity) · Excel: B05_MuaVu_Tet · Reading: LN 1.2, 3.7; Case 3 (part C); FPP3 Ch.3, 8.3
+1057	Session 6 · Regression, price and promotions — Putting promotions into the forecast and challenging Marketing with numbers
+1058	Run multiple regression with LINEST/Data Analysis and read the coefficients, R², p-values
+1059	Choose explanatory variables that are KNOWN IN ADVANCE at the time of forecasting
+1060	Split the forecast into baseline + uplift; estimate the post-promotion dip
+1061	Test Marketing's proposal with the model and with gross margin
+1062	Understand cannibalisation between SKUs and the limits of monthly data
+1063	Forecast new products: channel fill + repeat sales
+1064	Learning outcomes: ILO4 (price, promotions, cannibalisation, NPD) · ILO6 (challenging Marketing's information) · Excel: B06_HoiQuy_KhuyenMai · Reading: LN Ch.5; Case 5
+1065	Session 7 · Choosing models by product group — ABC-XYZ, intermittent items, out-of-sample best fit — policies for the whole portfolio
+1066	Segment the portfolio by ABC (value) × XYZ (variability) — and know when CV misleads
+1067	Identify demand shapes with ADI and CV² (smooth, erratic, intermittent, lumpy)
+1068	Use Croston/SBA/TSB for intermittent items and understand what that forecast means
+1069	Build a method matrix for 24 SKUs
+1070	Compare top-down and bottom-up; ask the right questions when software reports 'best fit'
+1071	Write the capstone project proposal
+1072	Learning outcomes: ILO5 (portfolio-level forecasting policy) · ILO3 (out-of-sample model selection) · Excel: B07_DanhMuc_ChonMoHinh · Reading: LN 6.10, 6.12, Ch.4, Ch.7; Syntetos &amp; Boylan (2005)
+1073	Session 8 · Cross-functional collaboration &amp; Demand Review — FVA, Tracking Signal and a 60-minute Demand Review meeting game
+1074	Describe what information each department brings to the forecast and which way it tends to be biased
+1075	Measure Forecast Value Added (FVA): which adjustments help and which hurt
+1076	Use the Tracking Signal to detect systematic bias
+1077	Set adjustment rules: who, when, how much, what to record
+1078	Chair a Demand Review meeting and agree the consensus number
+1079	Keep an assumption log for the capstone project
+1080	Learning outcomes: ILO6 (Demand Review, FVA, challenging with evidence) · Excel: B08_DemandReview_FVA · Reading: LN 6.5, 6.9; Case 6; Gilliland (2010)
+1081	Session 9 · From forecast to inventory and S&amp;OP — Safety stock, early warning, shelf life, capacity and 5 KPIs
+1082	Compute safety stock and the reorder point (ROP) from out-of-sample forecast error
+1083	Explain the trade-off between service level and inventory capital
+1084	Build an in-month early warning from the sales rate of the first 14 days
+1085	Spot lots at shelf-life risk under the FEFO rule
+1086	Compare unconstrained demand with capacity and propose options
+1087	Convert volume into value and present 5 KPIs for the S&amp;OP meeting
+1088	Learning outcomes: ILO7 (inventory, S&amp;OP, decisions with trade-offs) · Excel: B09_TonKho_SOP · Reading: LN 6.1–6.3, 6.6, 6.9, 6.13; Case 4, Case 9
+1089	Session 10 · S&amp;OP meeting simulation &amp; handover — Capstone presentations, surprise events and revealing MBF's 'future' answers
+1090	Present the 12-month demand plan as in a real S&amp;OP meeting
+1091	Handle a surprise event in 5 minutes: quantify, choose an option, state the trade-offs
+1092	Answer the panel's challenging questions with data and assumptions
+1093	Hand over the unconstrained demand plan to Production Planning
+1094	Compare your forecast with MBF's 'future' and draw lessons
+1095	Make a 30–60–90 day plan to apply at your company
+1096	Learning outcomes: ILO8 (integrating the full cycle, S&amp;OP presentation, handover) · synthesises ILO1–ILO7 · Excel: B10_MoPhong_SOP · Reading: LN Ch.9, 10.1; Case 6
+1097	4. The running case: Mekong Bloom Foods (MBF)
+1098	MBF is a fictional food company selling through two channels: <strong>GT</strong> (general trade: distributors, grocery stores, including HoReCa/B2B) and <strong>MT</strong> (supermarkets, chains). The data is deliberately generated by a model (fixed seed) so there is a 'true demand' answer key — something real data never has.
+1099	Category
+1100	Teaching features
+1101	Instant noodles
+1102	High, stable volume; MT promotions; cannibalisation N02 → N01; N05 new product; N06 discontinued
+1103	Strongly Tết-sensitive (S01); code change S06 → S06N; real event for S01 in Jun 2024
+1104	Beverages
+1105	Strong summer seasonality (multiplicative); short shelf life; near-expiry lots
+1106	Confectionery &amp; gifts
+1107	K01 MT promotions; K02 returns; K04 intermittent
+1108	Intermittent, batch demand — use Croston/SBA/TSB
+1109	36 months of history Oct 2023–Sep 2026; 12-month forecast Oct 2026–Sep 2027
+1110	Scale
+1111	25 item codes (24 planning items), 2 channels, 46 SKU × channel series, 1,536 rows of sales_history
+1112	Data tables
+1113	sku_master, sales_history (orders, shipments, returns, stockout_days), sellout_dms, promo_calendar, prices, calendar (Tết), inventory_snapshot, in_month_tracking, capacity, forecast_history, data_dictionary; demand_clean (the clean reference version from Session 3)
+1114	Built-in issues
+1115	End-of-quarter loading (GT) · 6 stock-out episodes · ×24 unit error · missing months · returns · a real event · a code change · new/discontinued products · cannibalisation · intermittent demand
+1116	Tết
+1117	10/02/2024 · 29/01/2025 · 17/02/2026 · 06/02/2027 — the moving-Tết effect is the topic of Session 5
+1118	Why use controlled, generated data?
+1119	There is a 'true demand' answer key to grade data cleaning and 12-month forecast accuracy (revealed in Session 10).
+1120	No company's information is exposed, yet the demand shapes and typical business problems of Vietnamese FMCG are preserved.
+1121	Real situations from industry experts are woven into the 'Company corner' after anonymisation.
+1122	5. Assessment
+1123	Assessment follows the principle of <strong>constructive alignment</strong>: each component directly measures the learning outcomes, and the small assignments build up into the final product.
+1124	5.1 Classification
+1125	Learners who fail the capstone may resubmit once within 14 days; the maximum resubmitted capstone score is 50.
+1126	5.2 Shared 0–4 scale
+1127	The scale follows the competency framework (Appendix A): level 3 means 'handles familiar situations independently and can explain why'.
+1128	5.3 Submission schedule
+1129	Final version: workbook + 6–8 page report + 8-minute slides
+1130	Session 7 (proposal)
+1131	5.4 Late submission, extensions and feedback
+1132	Up to 24 hours late: minus 1 level (0–4 scale). After 24 hours: 0 points, but you still get feedback so your capstone stays on track.
+1133	Extensions for good reasons (business travel, health, family matters) — tell the instructor before the deadline.
+1134	Homework feedback: in the next session (general comments) and on the LMS (individual comments) within 5 working days; capstone results within 10 working days.
+1135	6. Academic integrity, AI use and data confidentiality
+1136	6.1 Academic integrity
+1137	Homework and the capstone are <strong>individual</strong> work; group discussion is encouraged but the numbers, reasoning and writing must be your own.
+1138	Cite the source of every formula, figure or idea taken from external material (Harvard referencing).
+1139	Do not optimise parameters on test data or 'peek' at future data — breaking this rule is treated as a serious method error (the 'Model evaluation' criterion is capped at 1/4).
+1140	6.2 Policy on AI tools (ChatGPT, Claude, Copilot…)
+1141	Allowed
+1142	Must be declared

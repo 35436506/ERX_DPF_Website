@@ -1,0 +1,108 @@
+1420	[buoi-01.html]	Gộp làm ổn định: CV từ ≈ 0,30 (SKU × kênh) xuống ≈ 0,14 (toàn công ty)
+1421	[buoi-01.html]	Bullwhip sinh ra từ hành vi và quy trình — dùng dữ liệu gần người mua nhất
+1422	[buoi-01.html]	Buổi 2 →
+1423	[buoi-01.html]	Tiến độ Buổi 1
+1424	[buoi-01.html]	<span data-sprog-t="">0%</span> hoàn thành
+1425	[buoi-01.html]	<input data-p="s.1.att" type="checkbox"/> Đã tham dự buổi học
+1426	[buoi-01.html]	<input data-p="s.1.slides" type="checkbox"/> Đã xem lại slide
+1427	[buoi-01.html]	<input data-p="s.1.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1428	[buoi-01.html]	<input data-p="s.1.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1429	[buoi-01.html]	<input data-p="s.1.hw" type="checkbox"/> Đã nộp Bài tập 1
+1430	[buoi-01.html]	Điểm BT1 khi có kết quả (0–4)
+1431	[buoi-01.html]	Lưu trên trình duyệt này · <a href="tien-do.html">Bảng tiến độ</a>
+1432	[buoi-01.html]	Trong buổi này
+1433	[buoi-01.html]	Tổng quan
+1434	[buoi-01.html]	@Từ con số dự báo đến quyết định của từng phòng ban
+1435	[buoi-01.html]	@Trình xem tài liệu
+1436	[buoi-01.html]	@Toàn màn hình (phím F)
+1437	[buoi-02.html]	Buổi 2 · Hiểu và làm sạch dữ liệu nhu cầu · ERX Demand Planning
+1438	[buoi-02.html]	Buổi 2 / 10
+1439	[buoi-02.html]	<span class="badge">Chặng 1 · Nền tảng</span><span class="badge gray">Ngày học: <span data-date="2" data-long="1"></span></span><span class="badge blue">ILO2</span>
+1440	[buoi-02.html]	Chuẩn đầu ra: ILO2 (chuẩn bị dữ liệu nhu cầu, phục hồi nhu cầu chưa bị giới hạn, có nhật ký kiểm toán)
+1441	[buoi-02.html]	Nhận xét Bài tập 1 · trò chơi 'Con số này là gì?'
+1442	[buoi-02.html]	5 loại số · 4 thành phần chuỗi · thống kê mô tả · 9 loại bất thường của MBF · IQR · phục hồi hết hàng · nhật ký
+1443	[buoi-02.html]	Excel B02: sell-out vs xuất kho · phục hồi hết hàng · IQR · nối mã · nhật ký · (mở rộng) ba lớp số
+1444	[buoi-02.html]	Dữ liệu đến từ đâu, ai sở hữu, ngày nào chốt số · tình huống 'bán 0 trong 3 tháng'
+1445	[buoi-02.html]	<a class="btn sm" download="" href="files/slides/B02_LamSach_DuLieu_NhuCau.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">⤓ Excel Buổi 2</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1446	[buoi-02.html]	Tải <a download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">B02_LamSach_DuLieu_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-2" href="lab.html">Forecasting Lab · Buổi 2</a> để xem trực quan và kiểm tra nhanh kết quả.
+1447	[buoi-02.html]	<span class="badge">22 phút</span><span class="badge gray">Nhóm 4–5 người · Excel</span>
+1448	[buoi-02.html]	Bài 1–2 · Nguồn số và phục hồi hết hàng
+1449	[buoi-02.html]	N01 GT: tính chênh lệch % xuất kho/sell-out từng tháng; TB chênh lệch các tháng cuối quý
+1450	[buoi-02.html]	So CV xuất kho và CV sell-out; chọn cột 'Nhu cầu chọn'
+1451	[buoi-02.html]	S04 GT: phục hồi tháng hết hàng theo số ngày; phần mất do hết hàng
+1452	[buoi-02.html]	B01 MT: tính tỷ lệ đáp ứng (fill rate) và nhu cầu theo PO
+1453	[buoi-02.html]	<strong>Sản phẩm cần có:</strong> Một câu kết luận cho mỗi chuỗi: nguồn nhu cầu được chọn và vì sao.
+1454	[buoi-02.html]	<span class="badge">33 phút</span><span class="badge gray">Nhóm · Excel, chia sẻ 1 nhóm cuối giờ</span>
+1455	[buoi-02.html]	Bài 3–5 · IQR, đổi mã, nhật ký · Mở rộng: ba lớp số
+1456	[buoi-02.html]	N03 GT: Q1, Q3, IQR, ngưỡng; gắn cờ; điều tra bằng units_per_carton; sửa và so trung bình
+1457	[buoi-02.html]	S06 → S06N: cộng hai mã; S02 MT: nội suy tháng thiếu
+1458	[buoi-02.html]	Ghi TẤT CẢ điều chỉnh vào nhật ký (đủ 6 cột)
+1459	[buoi-02.html]	Nhóm nhanh: S01 GT — dựng cột baseline loại sự kiện 06–07/2024; K02 — hàng trả về
+1460	[buoi-02.html]	<strong>Sản phẩm cần có:</strong> Nhật ký ≥ 6 dòng đủ lý do và bằng chứng; trung bình N03 trước/sau sửa.
+1461	[buoi-02.html]	<strong>Dữ liệu ở công ty thật trông thế nào?</strong> — Ai sở hữu số, ngày nào chốt, ai được sửa — và một tình huống 'bán 0 trong 3 tháng'.
+1462	[buoi-02.html]	Tình huống · SKU bán 0 trong 3 tháng
+1463	[buoi-02.html]	Báo cáo tự động gắn cờ ba mã cùng 'bán 0' ba tháng gần đây:
+1464	[buoi-02.html]	<strong>Mã A:</strong> mì chay — tồn kho vẫn còn, trạng thái ERP 'đang bán'
+1465	[buoi-02.html]	<strong>Mã B:</strong> nước mắm 1L chai PET — tồn = 0, ba tháng trước xuất hiện một mã mới tên gần giống
+1466	[buoi-02.html]	<strong>Mã C:</strong> bột gia vị OEM — lịch sử chỉ có đơn 3–4 tháng một lần, mỗi đơn 4–12 lô
+1467	[buoi-02.html]	Trưởng phòng hỏi: 'Có nên cho dự báo của ba mã này bằng 0 không?'
+1468	[buoi-02.html]	Với mỗi mã, chẩn đoán: đứt hàng, đổi mã, ngừng bán hay nhu cầu rời rạc thật?
+1469	[buoi-02.html]	Bạn cần kiểm tra dữ liệu nào và hỏi ai cho từng mã?
+1470	[buoi-02.html]	Dự báo bằng 0 đúng cho mã nào? Hậu quả nếu áp sai cho mã C?
+1471	[buoi-02.html]	Viết một quy tắc 'Khi… nếu… thì… trừ khi…' cho tình huống này.
+1472	[buoi-02.html]	Siêu thị A gửi PO 7.700 thùng trà xanh, kho chỉ giao được 5.450 vì thiếu chai → nhu cầu tháng đó là bao nhiêu?
+1473	[buoi-02.html]	Nhà phân phối nhận 56.000 thùng mì tháng 9 nhưng chỉ bán ra cửa hàng 49.300 → con số nào là 'doanh số' của kế toán, con số nào gần nhu cầu?
+1474	[buoi-02.html]	Tháng 3, NPP trả về 1.450 thùng bánh quy Tết → nhu cầu tháng 3 có âm không?
+1475	[buoi-02.html]	Báo cáo ERP ghi N03 tháng 8 bán 136.656 'thùng' trong khi các tháng khác ~6.000 → chuyện gì có thể đã xảy ra?
+1476	[buoi-02.html]	Bài tập về nhà 2
+1477	[buoi-02.html]	Bài tập về nhà 2 · Mốc 2 của dự án cuối khóa
+1478	[buoi-02.html]	Thang 0–4 · nhận xét ở Buổi 3
+1479	[buoi-02.html]	Hạn nộp theo lịch lớp: <strong data-due="2">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt2">Tiêu chí chấm chi tiết</a>
+1480	[buoi-02.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=17&amp;t=Ch%C6%B0%C6%A1ng%202%20%C2%B7%20Hi%E1%BB%83u%20v%C3%A0%20l%C3%A0m%20s%E1%BA%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20nhu%20c%E1%BA%A7u">Chương 2 · Hiểu và làm sạch dữ liệu nhu cầu</a></strong> — đọc chính
+1481	[buoi-02.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=15&amp;t=NB03%20%C2%B7%20Bi%E1%BB%83u%20%C4%91%E1%BB%93">NB03 · Biểu đồ</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1482	[buoi-02.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=18&amp;t=NB04%20%C2%B7%20L%C3%A0m%20s%E1%BA%A1ch%20d%E1%BB%AF%20li%E1%BB%87u">NB04 · Làm sạch dữ liệu</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1483	[buoi-02.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=81&amp;t=Ch.8%20X%E1%BB%AD%20l%C3%BD%20d%E1%BB%AF%20li%E1%BB%87u%20kh%C3%B3%20trong%20th%E1%BB%B1c%20t%E1%BA%BF">Ch.8 Xử lý dữ liệu khó trong thực tế</a>
+1484	[buoi-02.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=8&amp;t=1.2%20Ph%C3%A2n%20r%C3%A3%20chu%E1%BB%97i%20th%E1%BB%9Di%20gian">1.2 Phân rã chuỗi thời gian</a>
+1485	[buoi-02.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 8 · ERP báo nhu cầu giảm nhưng khách vẫn đang chờ hàng</a>
+1486	[buoi-02.html]	Nguồn trong sổ tay: LN Ch.8; LN 1.2; Case 8
+1487	[buoi-02.html]	Chọn nguồn gần người mua nhất — và ghi rõ đã dùng nguồn nào
+1488	[buoi-02.html]	Cờ thống kê là câu hỏi; điều tra nghiệp vụ mới cho câu trả lời
+1489	[buoi-02.html]	Ba lớp số + nhật ký: không xóa, chỉ thêm cột, mọi thay đổi có bằng chứng
+1490	[buoi-02.html]	← Buổi 1
+1491	[buoi-02.html]	Buổi 3 →
+1492	[buoi-02.html]	Tiến độ Buổi 2
+1493	[buoi-02.html]	<input data-p="s.2.att" type="checkbox"/> Đã tham dự buổi học
+1494	[buoi-02.html]	<input data-p="s.2.slides" type="checkbox"/> Đã xem lại slide
+1495	[buoi-02.html]	<input data-p="s.2.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1496	[buoi-02.html]	<input data-p="s.2.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1497	[buoi-02.html]	<input data-p="s.2.hw" type="checkbox"/> Đã nộp Bài tập 2
+1498	[buoi-02.html]	Điểm BT2 khi có kết quả (0–4)
+1499	[buoi-02.html]	@Từ dữ liệu bán hàng đến dữ liệu nhu cầu đáng tin
+1500	[buoi-03.html]	Buổi 3 · Dự báo đầu tiên và đo sai số · ERX Demand Planning
+1501	[buoi-03.html]	Buổi 3 / 10
+1502	[buoi-03.html]	<span class="badge">Chặng 1 · Nền tảng</span><span class="badge gray">Ngày học: <span data-date="3" data-long="1"></span></span><span class="badge blue">ILO3</span>
+1503	[buoi-03.html]	Chuẩn đầu ra: ILO3 (dự báo nền và đánh giá ngoài mẫu với thước đo phù hợp)
+1504	[buoi-03.html]	Nhận xét Bài tập 2 · câu đố 'dự báo nào tốt hơn?'
+1505	[buoi-03.html]	3 phương pháp mốc · train/test · 6 thước đo · bẫy MAPE · bias · độ chính xác ≠ chi phí
+1506	[buoi-03.html]	Excel B03: dự báo 6 tháng test cho 6 chuỗi · bảng sai số · báo cáo 5 dòng · (mở rộng) Bếp Bánh
+1507	[buoi-03.html]	KPI độ chính xác đo ở cấp nào, ai chịu trách nhiệm · tình huống 'MAPE &lt; 10% cho mọi SKU'
+1508	[buoi-03.html]	<a class="btn sm" download="" href="files/slides/B03_DuBao_DauTien_DoSaiSo.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">⤓ Excel Buổi 3</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1509	[buoi-03.html]	Tải <a download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">B03_DuBao_SaiSo_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-3" href="lab.html">Forecasting Lab · Buổi 3</a> để xem trực quan và kiểm tra nhanh kết quả.
+1510	[buoi-03.html]	<span class="badge">40 phút</span><span class="badge gray">Nhóm · Excel</span>
+1511	[buoi-03.html]	Bài 1–2 · Dự báo test &amp; bảng sai số
+1512	[buoi-03.html]	Bai1: điền dự báo Naive, Seasonal Naive, MA(3) cho 6 tháng test × 6 chuỗi (chốt tại 03/2026)
+1513	[buoi-03.html]	Bai1: tính e = Thực tế − Dự báo cho 3 phương pháp
+1514	[buoi-03.html]	Bai2: ME, MAE, RMSE, MAPE, WMAPE, MASE cho 18 dòng; xếp hạng trong mỗi chuỗi
+1515	[buoi-03.html]	Đối chiếu với Lab → Buổi 3 (kéo 'số tháng test' = 6)
+1516	[buoi-03.html]	<strong>Sản phẩm cần có:</strong> Bảng 18 dòng; phương pháp thắng của từng chuỗi khớp với Lab.
+1517	[buoi-03.html]	<span class="badge">15 phút</span><span class="badge gray">Cá nhân viết, nhóm góp ý</span>
+1518	[buoi-03.html]	Bài 3 · Báo cáo 5 dòng · Mở rộng: chi phí sai số
+1519	[buoi-03.html]	Viết 5 dòng: kết luận · con số chính · đề xuất · cảnh báo · việc tiếp theo
+1520	[buoi-03.html]	Mỗi dòng ≤ 30 từ, có ít nhất 1 con số
+1521	[buoi-03.html]	Nhóm nhanh: tính chi phí thiếu/dư của dự báo A, B trong case Bếp Bánh
+1522	[buoi-03.html]	<strong>Sản phẩm cần có:</strong> Báo cáo 5 dòng dán vào chat lớp — giảng viên chọn 2 bài để góp ý.
+1523	[buoi-03.html]	<strong>Độ chính xác trong phòng họp</strong> — Ai bị đánh giá bằng KPI nào — và các KPI đó dẫn đến hành vi gì.
+1524	[buoi-03.html]	Tình huống · 'MAPE dưới 10% cho mọi SKU'
+1525	[buoi-03.html]	Giám đốc chuỗi cung ứng mới về MBF đặt KPI cho phòng Planning: <strong>'MAPE từng SKU &lt; 10%, thưởng theo quý'</strong>.
+1526	[buoi-03.html]	Sau 2 tháng, bạn thấy: đồng nghiệp bắt đầu 'làm mượt' dữ liệu quá tay, các mã HoReCa bị gộp vào mã khác cho đẹp báo cáo, và mọi người né dự báo sản phẩm mới.
+1527	[buoi-03.html]	Báo cáo tháng: 18/44 chuỗi đạt; H01–H03, K04 'đỏ' tháng nào cũng đỏ.

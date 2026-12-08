@@ -1,0 +1,118 @@
+1025	[so-tay.html]	Buổi 2 · Hiểu và làm sạch dữ liệu nhu cầu — Từ dữ liệu bán hàng đến dữ liệu nhu cầu đáng tin
+1026	[so-tay.html]	Phân biệt đơn hàng – xuất kho – hóa đơn – sell-out – nhu cầu và chọn nguồn phù hợp
+1027	[so-tay.html]	Đọc một chuỗi thời gian qua bốn thành phần: mức nền, xu hướng, mùa vụ, nhiễu
+1028	[so-tay.html]	Dùng trung bình, trung vị, độ lệch chuẩn, CV và IQR để phát hiện bất thường
+1029	[so-tay.html]	Phân loại bất thường: lỗi dữ liệu hay sự kiện thật — và xử lý đúng cách
+1030	[so-tay.html]	Phục hồi nhu cầu khi hết hàng, sửa lỗi đơn vị, nối mã cũ–mới, nội suy ô trống
+1031	[so-tay.html]	Ghi nhật ký điều chỉnh: không xóa số gốc, mọi thay đổi có lý do và bằng chứng
+1032	[so-tay.html]	Chuẩn đầu ra: ILO2 (chuẩn bị dữ liệu nhu cầu, phục hồi nhu cầu chưa bị giới hạn, có nhật ký kiểm toán) · Excel: B02_LamSach_DuLieu · Tài liệu: LN Ch.8; LN 1.2; Case 8
+1033	[so-tay.html]	Buổi 3 · Dự báo đầu tiên và đo sai số — Ba phương pháp mốc, sáu thước đo, và luật vàng train/test
+1034	[so-tay.html]	Làm 3 dự báo mốc: Naive, Seasonal Naive, Moving Average
+1035	[so-tay.html]	Chia dữ liệu train/test theo thời gian và chỉ chấm trên test
+1036	[so-tay.html]	Tính ME (Bias), MAE, RMSE, MAPE, WMAPE, MASE — và nói được mỗi thước đo trả lời câu hỏi gì
+1037	[so-tay.html]	Giải thích vì sao MAPE 'nổ' ở mã bán ít và vì sao không có 'MAPE chuẩn' cho mọi SKU
+1038	[so-tay.html]	Phân biệt độ chính xác với chi phí của sai số
+1039	[so-tay.html]	Viết báo cáo độ chính xác 5 dòng cho trưởng phòng
+1040	[so-tay.html]	Chuẩn đầu ra: ILO3 (dự báo nền và đánh giá ngoài mẫu với thước đo phù hợp) · Excel: B03_DuBao_SaiSo · Tài liệu: LN Ch.2, 7.4; Case 2, Case 7
+1041	[so-tay.html]	Buổi 4 · Exponential Smoothing &amp; dự báo cuốn chiếu — SES, Holt, Solver — và vì sao KPI phải đo ở đúng độ trễ
+1042	[so-tay.html]	Giải thích SES bằng một câu: dự báo mới = dự báo cũ + α × sai số
+1043	[so-tay.html]	Dựng SES và Holt bằng công thức đệ quy trong Excel; hiểu xu hướng tắt dần
+1044	[so-tay.html]	Chọn tham số bằng Solver trên TRAIN, chấm trên TEST và so với mốc
+1045	[so-tay.html]	Vận hành dự báo cuốn chiếu hằng tháng và đo sai số theo độ trễ (lag)
+1046	[so-tay.html]	Gắn KPI với vùng thời gian khóa kế hoạch
+1047	[so-tay.html]	Xử lý yêu cầu sửa số trong vùng đóng băng
+1048	[so-tay.html]	Chuẩn đầu ra: ILO3 (dự báo nền, đánh giá ngoài mẫu) · ILO6 (quy tắc điều chỉnh trong quy trình) · Excel: B04_SES_Holt · Tài liệu: LN Ch.3 (3.1–3.6); Case 3; FPP3 Ch.8
+1049	[so-tay.html]	Buổi 5 · Mùa vụ &amp; hiệu ứng Tết âm lịch — Chỉ số mùa vụ, Holt-Winters và dự báo khi Tết đổi tháng
+1050	[so-tay.html]	Tính chỉ số mùa vụ chuẩn hóa và đọc được biên độ mùa vụ
+1051	[so-tay.html]	Phân biệt mùa vụ cộng và nhân; khử mùa vụ để so sánh công bằng
+1052	[so-tay.html]	Dự báo 12 tháng bằng xu hướng × chỉ số mùa vụ và bằng Holt-Winters
+1053	[so-tay.html]	Xử lý Tết âm lịch rơi vào tháng 1 hoặc tháng 2 bằng tỷ trọng cửa sổ mua sắm
+1054	[so-tay.html]	Dựng lịch sự kiện của công ty và quyết định sản xuất trước (pre-build) khi đỉnh vượt năng lực
+1055	[so-tay.html]	Phản biện câu 'Tết sớm, tháng 1 chắc gấp đôi' bằng số
+1056	[so-tay.html]	Chuẩn đầu ra: ILO4 (mô hình hóa mùa vụ và hiệu ứng lịch) · ILO7 (pre-build, năng lực) · Excel: B05_MuaVu_Tet · Tài liệu: LN 1.2, 3.7; Case 3 (phần C); FPP3 Ch.3, 8.3
+1057	[so-tay.html]	Buổi 6 · Hồi quy, giá và khuyến mãi — Đưa khuyến mãi vào dự báo và phản biện Marketing bằng số
+1058	[so-tay.html]	Chạy hồi quy nhiều biến bằng LINEST/Data Analysis và đọc hệ số, R², p-value
+1059	[so-tay.html]	Chọn biến giải thích BIẾT TRƯỚC được tại thời điểm dự báo
+1060	[so-tay.html]	Tách dự báo thành baseline + uplift; ước lượng sụt sau khuyến mãi
+1061	[so-tay.html]	Kiểm chứng đề xuất của Marketing bằng mô hình và bằng lãi gộp
+1062	[so-tay.html]	Hiểu ăn lạm giữa các SKU và giới hạn của dữ liệu tháng
+1063	[so-tay.html]	Dự báo sản phẩm mới: lấp đầy kênh + bán lặp lại
+1064	[so-tay.html]	Chuẩn đầu ra: ILO4 (giá, khuyến mãi, ăn lạm, NPD) · ILO6 (phản biện thông tin của Marketing) · Excel: B06_HoiQuy_KhuyenMai · Tài liệu: LN Ch.5; Case 5
+1065	[so-tay.html]	Buổi 7 · Chọn mô hình theo nhóm sản phẩm — ABC-XYZ, hàng rời rạc, best-fit ngoài mẫu — chính sách cho cả danh mục
+1066	[so-tay.html]	Phân nhóm danh mục theo ABC (giá trị) × XYZ (biến động) — và biết khi nào CV đánh lừa
+1067	[so-tay.html]	Nhận diện hình dạng nhu cầu bằng ADI và CV² (smooth, erratic, intermittent, lumpy)
+1068	[so-tay.html]	Dùng Croston/SBA/TSB cho mã rời rạc và hiểu dự báo đó nghĩa là gì
+1069	[so-tay.html]	Lập ma trận phương pháp cho 24 SKU
+1070	[so-tay.html]	So top-down, bottom-up; hỏi đúng câu khi phần mềm báo 'best-fit'
+1071	[so-tay.html]	Viết đề xuất dự án cuối khóa
+1072	[so-tay.html]	Chuẩn đầu ra: ILO5 (chính sách dự báo cấp danh mục) · ILO3 (chọn mô hình ngoài mẫu) · Excel: B07_DanhMuc_ChonMoHinh · Tài liệu: LN 6.10, 6.12, Ch.4, Ch.7; Syntetos &amp; Boylan (2005)
+1073	[so-tay.html]	Buổi 8 · Phối hợp phòng ban &amp; Demand Review — FVA, Tracking Signal và game họp Demand Review 60 phút
+1074	[so-tay.html]	Mô tả mỗi phòng ban đưa thông tin gì vào dự báo và hay lệch theo hướng nào
+1075	[so-tay.html]	Đo Forecast Value Added (FVA): lần chỉnh số nào giúp, lần nào hại
+1076	[so-tay.html]	Dùng Tracking Signal để phát hiện thiên lệch có hệ thống
+1077	[so-tay.html]	Đặt quy tắc điều chỉnh: ai, khi nào, bao nhiêu, ghi gì
+1078	[so-tay.html]	Chủ trì một cuộc họp Demand Review và chốt con số đồng thuận
+1079	[so-tay.html]	Giữ nhật ký giả định cho dự án cuối khóa
+1080	[so-tay.html]	Chuẩn đầu ra: ILO6 (Demand Review, FVA, phản biện bằng bằng chứng) · Excel: B08_DemandReview_FVA · Tài liệu: LN 6.5, 6.9; Case 6; Gilliland (2010)
+1081	[so-tay.html]	Buổi 9 · Từ dự báo đến tồn kho và S&amp;OP — Safety Stock, cảnh báo sớm, hạn dùng, năng lực và 5 KPI
+1082	[so-tay.html]	Tính Safety Stock và điểm đặt hàng (ROP) từ sai số dự báo ngoài mẫu
+1083	[so-tay.html]	Giải thích đánh đổi giữa mức phục vụ và vốn tồn kho
+1084	[so-tay.html]	Dựng cảnh báo sớm trong tháng từ tốc độ bán 14 ngày đầu
+1085	[so-tay.html]	Phát hiện lô hàng có rủi ro hạn dùng theo nguyên tắc FEFO
+1086	[so-tay.html]	Đối chiếu nhu cầu chưa giới hạn với năng lực và đề xuất phương án
+1087	[so-tay.html]	Quy đổi sản lượng ra giá trị và trình bày 5 KPI cho họp S&amp;OP
+1088	[so-tay.html]	Chuẩn đầu ra: ILO7 (tồn kho, S&amp;OP, quyết định có đánh đổi) · Excel: B09_TonKho_SOP · Tài liệu: LN 6.1–6.3, 6.6, 6.9, 6.13; Case 4, Case 9
+1089	[so-tay.html]	Buổi 10 · Mô phỏng họp S&amp;OP &amp; bàn giao — Trình bày capstone, sự kiện bất ngờ và mở đáp án 'tương lai' của MBF
+1090	[so-tay.html]	Trình bày kế hoạch nhu cầu 12 tháng như trong một cuộc họp S&amp;OP thật
+1091	[so-tay.html]	Xử lý một sự kiện bất ngờ trong 5 phút: lượng hóa, chọn phương án, nêu đánh đổi
+1092	[so-tay.html]	Trả lời câu hỏi phản biện của hội đồng bằng số liệu và giả định
+1093	[so-tay.html]	Bàn giao kế hoạch nhu cầu chưa giới hạn cho Production Planning
+1094	[so-tay.html]	So dự báo của mình với 'tương lai' của MBF và rút bài học
+1095	[so-tay.html]	Lập kế hoạch 30–60–90 ngày áp dụng tại công ty
+1096	[so-tay.html]	Chuẩn đầu ra: ILO8 (tích hợp toàn chu kỳ, trình bày S&amp;OP, bàn giao) · tổng hợp ILO1–ILO7 · Excel: B10_MoPhong_SOP · Tài liệu: LN Ch.9, 10.1; Case 6
+1097	[so-tay.html]	4. Case xuyên suốt: Mekong Bloom Foods (MBF)
+1098	[so-tay.html]	MBF là công ty thực phẩm giả định, phân phối qua hai kênh <strong>GT</strong> (truyền thống: nhà phân phối, tạp hóa, gồm cả HoReCa/B2B) và <strong>MT</strong> (siêu thị, chuỗi). Dữ liệu được sinh có chủ đích bằng mô hình (seed cố định) để có 'nhu cầu thật' làm đáp án — điều mà dữ liệu thật không bao giờ có.
+1099	[so-tay.html]	Ngành hàng
+1100	[so-tay.html]	Đặc điểm dạy học
+1101	[so-tay.html]	Mì ăn liền
+1102	[so-tay.html]	Khối lượng lớn, ổn định; khuyến mãi MT; ăn lạm N02 → N01; N05 sản phẩm mới; N06 ngừng bán
+1103	[so-tay.html]	Nhạy Tết mạnh (S01); đổi mã S06 → S06N; sự kiện thật S01 06/2024
+1104	[so-tay.html]	Đồ uống
+1105	[so-tay.html]	Mùa vụ hè mạnh (nhân); hạn dùng ngắn; lô cận date
+1106	[so-tay.html]	Bánh kẹo &amp; quà
+1107	[so-tay.html]	Khuyến mãi K01 MT; trả hàng K02; K04 gián đoạn
+1108	[so-tay.html]	Nhu cầu gián đoạn, theo lô — dùng Croston/SBA/TSB
+1109	[so-tay.html]	36 tháng lịch sử 10/2023–09/2026; dự báo 12 tháng 10/2026–09/2027
+1110	[so-tay.html]	Quy mô
+1111	[so-tay.html]	25 mã hàng (24 mã kế hoạch), 2 kênh, 46 chuỗi SKU × kênh, 1.536 dòng sales_history
+1112	[so-tay.html]	Bảng dữ liệu
+1113	[so-tay.html]	sku_master, sales_history (orders, shipments, returns, stockout_days), sellout_dms, promo_calendar, prices, calendar (Tết), inventory_snapshot, in_month_tracking, capacity, forecast_history, data_dictionary; demand_clean (bản sạch tham chiếu từ Buổi 3)
+1114	[so-tay.html]	Vấn đề cài sẵn
+1115	[so-tay.html]	Đẩy hàng cuối quý (GT) · 6 đợt đứt hàng · lỗi đơn vị ×24 · tháng thiếu dữ liệu · trả hàng · sự kiện thật · đổi mã · sản phẩm mới/ngừng bán · ăn lạm · nhu cầu gián đoạn
+1116	[so-tay.html]	Tết
+1117	[so-tay.html]	10/02/2024 · 29/01/2025 · 17/02/2026 · 06/02/2027 — hiệu ứng Tết dịch tháng là chủ đề của Buổi 5
+1118	[so-tay.html]	Vì sao dùng dữ liệu sinh có kiểm soát?
+1119	[so-tay.html]	Có đáp án 'nhu cầu thật' để chấm bài làm sạch dữ liệu và độ chính xác dự báo 12 tháng (mở ở Buổi 10).
+1120	[so-tay.html]	Không lộ thông tin của bất kỳ doanh nghiệp nào, nhưng giữ đúng hình dạng nhu cầu và các vấn đề nghiệp vụ điển hình của FMCG Việt Nam.
+1121	[so-tay.html]	Tình huống thật của chuyên gia doanh nghiệp được lồng vào phần 'Góc công ty' sau khi đã ẩn danh.
+1122	[so-tay.html]	5. Đánh giá
+1123	[so-tay.html]	Thiết kế đánh giá theo nguyên tắc <strong>constructive alignment</strong>: mỗi thành phần đánh giá đo trực tiếp chuẩn đầu ra, và các bài tập nhỏ dồn dần vào sản phẩm cuối.
+1124	[so-tay.html]	5.1 Xếp loại
+1125	[so-tay.html]	Học viên chưa đạt capstone được nộp lại một lần trong 14 ngày; điểm capstone nộp lại tối đa 50.
+1126	[so-tay.html]	5.2 Thang điểm 0–4 dùng chung
+1127	[so-tay.html]	Thang này bám bảng năng lực (Phụ lục A): mức 3 tương ứng 'tự làm được tình huống quen thuộc và giải thích được lý do'.
+1128	[so-tay.html]	5.3 Lịch nộp bài
+1129	[so-tay.html]	Bản cuối: workbook + báo cáo 6–8 trang + slide 8 phút
+1130	[so-tay.html]	Buổi 7 (đề xuất)
+1131	[so-tay.html]	5.4 Nộp muộn, gia hạn và phản hồi
+1132	[so-tay.html]	Nộp muộn đến 24 giờ: trừ 1 mức (thang 0–4). Sau 24 giờ: 0 điểm, nhưng vẫn được nhận xét để không đứt mạch capstone.
+1133	[so-tay.html]	Gia hạn khi có lý do chính đáng (công tác, sức khỏe, việc gia đình) — báo giảng viên trước hạn nộp.
+1134	[so-tay.html]	Phản hồi bài tập: trong buổi học kế tiếp (nhận xét chung) và trên LMS (nhận xét cá nhân) trong 5 ngày làm việc; kết quả capstone trong 10 ngày làm việc.
+1135	[so-tay.html]	6. Liêm chính học thuật, dùng AI và bảo mật dữ liệu
+1136	[so-tay.html]	6.1 Liêm chính học thuật
+1137	[so-tay.html]	Bài tập và capstone là bài <strong>cá nhân</strong>; thảo luận nhóm được khuyến khích nhưng con số, lập luận và văn bản phải là của bạn.
+1138	[so-tay.html]	Trích nguồn cho mọi công thức, số liệu hoặc ý tưởng lấy từ tài liệu bên ngoài (kiểu trích dẫn Harvard).
+1139	[so-tay.html]	Không tối ưu tham số trên dữ liệu test, không 'nhìn trước' dữ liệu tương lai — vi phạm luật này bị xử lý như một lỗi phương pháp nghiêm trọng (tiêu chí 'Đánh giá mô hình' tối đa 1/4).
+1140	[so-tay.html]	6.2 Chính sách dùng công cụ AI (ChatGPT, Claude, Copilot…)
+1141	[so-tay.html]	Được phép
+1142	[so-tay.html]	Cần khai báo

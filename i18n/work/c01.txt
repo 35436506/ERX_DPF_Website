@@ -1,0 +1,166 @@
+146	[lich-hoc.html]	BT7 · Đề xuất capstone (Capstone proposal)
+147	[lich-hoc.html]	<span data-due="7">2 ngày trước Buổi 8</span>
+148	[lich-hoc.html]	<a href="buoi-08.html"><strong>Phối hợp phòng ban &amp; Demand Review</strong></a><br/><span class="small muted">FVA, Tracking Signal và game họp Demand Review 60 phút</span>
+149	[lich-hoc.html]	Quy trình &amp; quyết định
+150	[lich-hoc.html]	BT8 · Số đồng thuận cho portfolio của tôi
+151	[lich-hoc.html]	<span data-due="8">2 ngày trước Buổi 9</span>
+152	[lich-hoc.html]	<a href="buoi-09.html"><strong>Từ dự báo đến tồn kho và S&amp;OP</strong></a><br/><span class="small muted">Safety Stock, cảnh báo sớm, hạn dùng, năng lực và 5 KPI</span>
+153	[lich-hoc.html]	BT9 · Tồn kho, bàn giao và trang S&amp;OP
+154	[lich-hoc.html]	<span data-due="9">48 giờ trước Buổi 10 (bản cuối capstone)</span>
+155	[lich-hoc.html]	<a href="buoi-10.html"><strong>Mô phỏng họp S&amp;OP &amp; bàn giao</strong></a><br/><span class="small muted">Trình bày capstone, sự kiện bất ngờ và mở đáp án 'tương lai' của MBF</span>
+156	[lich-hoc.html]	Tổng hợp
+157	[lich-hoc.html]	Trình bày capstone
+158	[lich-hoc.html]	Nhịp của một buổi học
+159	[lich-hoc.html]	Khởi động 10' → Kiến thức ~40' → Thực hành Excel ~55' → Nghỉ 10' → Góc công ty ~35' → Tổng kết &amp; exit ticket 30'. Buổi 8 có game họp Demand Review 60 phút; Buổi 10 là phần trình bày nhóm trước hội đồng.
+160	[bai-tap.html]	Bài tập về nhà · ERX Demand Planning
+161	[bai-tap.html]	Chín mốc đến dự án cuối khóa
+162	[bai-tap.html]	Mỗi bài làm trên chính portfolio của bạn và điền dần vào Capstone_Template.xlsx.
+163	[bai-tap.html]	<a class="btn sm" download="" href="files/docs/ERX_DPF_Homework_Pack.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Homework_Pack.docx">⤓ Word</a><a class="btn sm" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template</a><a class="btn sm primary" data-lms="" href="#">Nộp bài</a>
+164	[bai-tap.html]	Tổng hợp &amp; hạn nộp
+165	[bai-tap.html]	Bài
+166	[bai-tap.html]	Nội dung (mốc capstone)
+167	[bai-tap.html]	Đã nộp
+168	[bai-tap.html]	Bản đồ dự báo của portfolio của tôi
+169	[bai-tap.html]	Buổi 1
+170	[bai-tap.html]	Làm sạch portfolio của tôi
+171	[bai-tap.html]	Buổi 2
+172	[bai-tap.html]	Mốc chuẩn cho portfolio của tôi
+173	[bai-tap.html]	Buổi 3
+174	[bai-tap.html]	San bằng mũ cho portfolio của tôi
+175	[bai-tap.html]	Buổi 4
+176	[bai-tap.html]	Mùa vụ &amp; Tết trong portfolio của tôi
+177	[bai-tap.html]	Buổi 5
+178	[bai-tap.html]	Khuyến mãi trong portfolio của tôi
+179	[bai-tap.html]	Buổi 6
+180	[bai-tap.html]	Đề xuất capstone (Capstone proposal)
+181	[bai-tap.html]	Buổi 7
+182	[bai-tap.html]	Số đồng thuận cho portfolio của tôi
+183	[bai-tap.html]	Buổi 8
+184	[bai-tap.html]	Tồn kho, bàn giao và trang S&amp;OP
+185	[bai-tap.html]	Buổi 9
+186	[bai-tap.html]	Cách làm bài tập về nhà
+187	[bai-tap.html]	Mỗi bài tập là <strong>một mốc của dự án cuối khóa</strong>: bạn làm trên chính portfolio của mình (P1–P6 hoặc dữ liệu công ty đã được duyệt) và điền dần vào Capstone_Template.xlsx. Đến Buổi 10, bạn đã có gần đủ một chu kỳ dự báo hoàn chỉnh.
+188	[bai-tap.html]	Trọng số
+189	[bai-tap.html]	BT1–BT8: 30% tổng điểm khóa (3,75% mỗi bài). BT9 là bản hoàn thiện capstone, chấm theo rubric capstone (45%).
+190	[bai-tap.html]	Nộp
+191	[bai-tap.html]	Trên LMS, trước 23:59 của hạn nộp (thường là 2 ngày trước buổi kế tiếp) để giảng viên kịp nhận xét trong buổi.
+192	[bai-tap.html]	Chấm
+193	[bai-tap.html]	Thang 0–4 dùng chung (bên dưới) + mô tả riêng cho từng bài. Nhận xét chung đầu buổi kế tiếp, nhận xét cá nhân trên LMS trong 5 ngày làm việc.
+194	[bai-tap.html]	Muộn
+195	[bai-tap.html]	Đến 24 giờ: trừ 1 mức. Sau 24 giờ: 0 điểm nhưng vẫn được nhận xét.
+196	[bai-tap.html]	Công cụ
+197	[bai-tap.html]	Excel là bắt buộc; Forecasting Lab và Python được dùng để kiểm tra hoặc tăng tốc — con số cuối nằm trong workbook.
+198	[bai-tap.html]	Thang điểm 0–4 dùng chung
+199	[bai-tap.html]	Mức
+200	[bai-tap.html]	Mô tả
+201	[bai-tap.html]	4 · Xuất sắc
+202	[bai-tap.html]	Làm đúng và đầy đủ; tự giải thích được vì sao; xử lý được điểm chưa rõ ràng và có kiểm chứng (ví dụ so với mốc, kiểm tra ngoài mẫu). Có thể dùng làm bài mẫu.
+203	[bai-tap.html]	3 · Tốt
+204	[bai-tap.html]	Đúng ở các tình huống quen thuộc, giải thích được lý do; còn thiếu sót nhỏ không làm sai kết luận.
+205	[bai-tap.html]	2 · Đạt
+206	[bai-tap.html]	Làm được phần chính khi bám theo hướng dẫn; có lỗi hoặc lập luận chưa chặt nhưng kết luận vẫn dùng được.
+207	[bai-tap.html]	1 · Yếu
+208	[bai-tap.html]	Nộp nhưng phần lớn chưa đúng, thiếu hoặc không giải thích được; kết luận không dùng được.
+209	[bai-tap.html]	0 · Không nộp
+210	[bai-tap.html]	Không nộp, nộp sai bài, hoặc vi phạm liêm chính học thuật / bảo mật dữ liệu.
+211	[bai-tap.html]	Cuối Buổi 1 · Dự báo nhu cầu để làm gì &amp; phân cấp dự báo
+212	[bai-tap.html]	Mục tiêu
+213	[bai-tap.html]	Hiểu portfolio của bạn trước khi dự báo: hình dạng nhu cầu, độ biến động ở các cấp và ai dùng con số nào.
+214	[bai-tap.html]	Chuẩn đầu ra
+215	[bai-tap.html]	23:59, 2 ngày trước Buổi 2
+216	[bai-tap.html]	Thời lượng
+217	[bai-tap.html]	≈ 2 giờ
+218	[bai-tap.html]	1 file Excel + 1 đoạn văn (LMS)
+219	[bai-tap.html]	1/8 của 30% (BT1–BT8)
+220	[bai-tap.html]	Nhiệm vụ
+221	[bai-tap.html]	Nhận portfolio được giao (P1–P6, 6 chuỗi SKU × kênh) — hoặc đăng ký dùng dữ liệu công ty đã ẩn danh
+222	[bai-tap.html]	Vẽ 6 chuỗi (Lab trang Buổi 1–2 hoặc Excel); tính CV ở cấp chuỗi và cấp SKU
+223	[bai-tap.html]	Lập bản đồ phòng ban – quyết định cho 6 chuỗi này (dùng mẫu Bai2_BanDo)
+224	[bai-tap.html]	Viết 150–200 từ: 3 điều bạn thấy 'lạ' trong dữ liệu và câu hỏi bạn sẽ hỏi ai
+225	[bai-tap.html]	Mô tả cho bài này
+226	[bai-tap.html]	CV đúng ở cả hai cấp, giải thích vì sao cấp cao ổn định hơn; bản đồ phòng ban – quyết định cụ thể cho 6 chuỗi; 3 điểm 'lạ' sắc, câu hỏi gửi đúng người
+227	[bai-tap.html]	CV đúng; bản đồ hợp lý; nhận xét có ý nhưng chưa sâu
+228	[bai-tap.html]	CV có lỗi nhỏ; bản đồ chung chung
+229	[bai-tap.html]	Thiếu CV hoặc bản đồ; nhận xét không gắn dữ liệu
+230	[bai-tap.html]	Không nộp hoặc nộp sai bài
+231	[bai-tap.html]	Gợi ý
+232	[bai-tap.html]	Lab · trang Buổi 1 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+233	[bai-tap.html]	File B01 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+234	[bai-tap.html]	Cuối Buổi 2 · Hiểu và làm sạch dữ liệu nhu cầu
+235	[bai-tap.html]	Biến dữ liệu bán hàng thành dữ liệu nhu cầu đáng tin, có nhật ký kiểm toán.
+236	[bai-tap.html]	2 ngày trước Buổi 3
+237	[bai-tap.html]	Capstone_Template (sheet 02) + 1 quy tắc
+238	[bai-tap.html]	Liên kết
+239	[bai-tap.html]	Tiêu chí 'Dữ liệu' của rubric capstone
+240	[bai-tap.html]	Dùng sales_history (dữ liệu GỐC) cho 6 chuỗi của portfolio — không dùng bản đã làm sạch của lớp
+241	[bai-tap.html]	Phát hiện và xử lý mọi bất thường; ghi nhật ký vào sheet 02 của Capstone_Template.xlsx
+242	[bai-tap.html]	So sánh kết quả của bạn với demand_clean.csv: khác ở đâu, vì sao?
+243	[bai-tap.html]	Viết 1 quy tắc 'Khi… nếu… thì… trừ khi…' rút ra từ portfolio của bạn
+244	[bai-tap.html]	Phát hiện đủ vấn đề; xử lý đúng nguyên tắc từng kênh; nhật ký đủ cột; so sánh với demand_clean có lý giải; quy tắc rút ra dùng được
+245	[bai-tap.html]	Phát hiện và xử lý đúng phần lớn; nhật ký rõ
+246	[bai-tap.html]	Xử lý lỗi rõ ràng nhưng bỏ sót 1–2 vấn đề; nhật ký thiếu lý do
+247	[bai-tap.html]	Sửa đè số gốc hoặc không có nhật ký
+248	[bai-tap.html]	Lab · trang Buổi 2 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+249	[bai-tap.html]	File B02 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+250	[bai-tap.html]	Cuối Buổi 3 · Dự báo đầu tiên và đo sai số
+251	[bai-tap.html]	Có mốc chuẩn để mọi mô hình sau này phải vượt qua; chấm đúng ngoài mẫu.
+252	[bai-tap.html]	2 ngày trước Buổi 4
+253	[bai-tap.html]	Capstone_Template (sheet 03) + báo cáo 5 dòng
+254	[bai-tap.html]	Tiêu chí 'Đánh giá mô hình' của capstone
+255	[bai-tap.html]	Với 6 chuỗi của portfolio: Naive, Seasonal Naive, MA(3) trên 6 tháng test
+256	[bai-tap.html]	Bảng 6 thước đo; chọn mốc phù hợp cho từng chuỗi và giải thích bằng hình dạng nhu cầu
+257	[bai-tap.html]	Điền sheet 03 của Capstone_Template (3 dòng đầu mỗi chuỗi)
+258	[bai-tap.html]	Báo cáo 5 dòng cho portfolio của bạn
+259	[bai-tap.html]	3 mốc × 6 chuỗi đúng; 6 thước đo đúng; chọn mốc theo hình dạng; nhận ra thước đo không phù hợp (ví dụ MAPE với chuỗi có tháng 0); báo cáo 5 dòng sắc
+260	[bai-tap.html]	Tính đúng; lựa chọn hợp lý
+261	[bai-tap.html]	Có lỗi ở 1 thước đo hoặc chấm lẫn train
+262	[bai-tap.html]	Không tách train/test
+263	[bai-tap.html]	Lab · trang Buổi 3 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+264	[bai-tap.html]	File B03 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+265	[bai-tap.html]	Cuối Buổi 4 · Exponential Smoothing &amp; dự báo cuốn chiếu
+266	[bai-tap.html]	Thử san bằng mũ và đánh giá theo độ trễ dự báo.
+267	[bai-tap.html]	2 ngày trước Buổi 5
+268	[bai-tap.html]	Lab Buổi 4 có tab 'Cuốn chiếu theo lag'
+269	[bai-tap.html]	SES, Holt và Holt tắt dần cho các chuỗi không mùa vụ của portfolio (Excel hoặc Lab)
+270	[bai-tap.html]	Tham số chọn trên train; chấm test; so với mốc của Bài tập 3
+271	[bai-tap.html]	Cuốn chiếu: WMAPE lag-1 và lag-3 cho ít nhất 2 chuỗi
+272	[bai-tap.html]	Cập nhật sheet 03 của Capstone_Template
+273	[bai-tap.html]	Tham số tối ưu trên train bằng Solver; so với mốc trên test; cuốn chiếu lag-1/lag-3 đúng; giải thích vì sao sai số tăng theo lag
+274	[bai-tap.html]	Đúng phần chính; cuốn chiếu có nhưng chưa giải thích
+275	[bai-tap.html]	Tham số chọn tay hoặc thiếu cuốn chiếu
+276	[bai-tap.html]	Tối ưu trên test hoặc sai công thức
+277	[bai-tap.html]	Lab · trang Buổi 4 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+278	[bai-tap.html]	File B04 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+279	[bai-tap.html]	Cuối Buổi 5 · Mùa vụ &amp; hiệu ứng Tết âm lịch
+280	[bai-tap.html]	Mô hình hóa mùa vụ và Tết dịch tháng cho portfolio.
+281	[bai-tap.html]	2 ngày trước Buổi 6
+282	[bai-tap.html]	≈ 2–2,5 giờ
+283	[bai-tap.html]	Lab Buổi 5 · tab 'Tết dịch tháng'
+284	[bai-tap.html]	Chỉ số mùa vụ cho các chuỗi mùa vụ của portfolio (loại sự kiện trước)
+285	[bai-tap.html]	Holt-Winters (cộng/nhân) — chọn bằng test; so với Seasonal Naive
+286	[bai-tap.html]	Với mã nhạy Tết: dự báo T12/2026–T2/2027 theo lịch Tết; ghi giả định vào sheet 05
+287	[bai-tap.html]	Dự báo 12 tháng sơ bộ vào sheet 04 của Capstone_Template
+288	[bai-tap.html]	Chỉ số mùa vụ tính sau khi loại sự kiện; chọn cộng/nhân bằng test; Tết 2027 phân bổ lại T12–T2 có giả định; dự báo 12 tháng sơ bộ hợp lý
+289	[bai-tap.html]	Đúng phần chính; Tết có xử lý nhưng chưa ghi đủ giả định
+290	[bai-tap.html]	Mùa vụ đúng nhưng copy cùng tháng năm trước cho Tết
+291	[bai-tap.html]	Không xử lý mùa vụ
+292	[bai-tap.html]	Lab · trang Buổi 5 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+293	[bai-tap.html]	File B05 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+294	[bai-tap.html]	Cuối Buổi 6 · Hồi quy, giá và khuyến mãi
+295	[bai-tap.html]	Tách baseline và uplift, kiểm chứng kỳ vọng của Marketing bằng dữ liệu và tiền.
+296	[bai-tap.html]	2 ngày trước Buổi 7
+297	[bai-tap.html]	Capstone_Template + khuyến nghị 5 dòng
+298	[bai-tap.html]	Chuỗi không có KM?
+299	[bai-tap.html]	Dùng K01 MT làm bài thay thế
+300	[bai-tap.html]	Chuỗi MT có KM của portfolio: hồi quy với ít nhất 3 biến biết trước
+301	[bai-tap.html]	Ước lượng uplift cho các đợt KM đã duyệt 10–12/2026; so với kỳ vọng Marketing
+302	[bai-tap.html]	Lãi gộp có/không KM cho một đợt; khuyến nghị 5 dòng
+303	[bai-tap.html]	Ghi điều chỉnh KM và giả định vào sheet 04–05 của Capstone_Template
+304	[bai-tap.html]	Hồi quy với ≥ 3 biến biết trước, diễn giải hệ số; uplift so với kỳ vọng Marketing; lãi gộp có/không KM gồm tháng sau KM; khuyến nghị rõ
+305	[bai-tap.html]	Mô hình và P&amp;L đúng; khuyến nghị chung
+306	[bai-tap.html]	Có hồi quy nhưng dùng biến không biết trước hoặc P&amp;L thiếu
+307	[bai-tap.html]	Lấy kỳ vọng Marketing không kiểm chứng
+308	[bai-tap.html]	Lab · trang Buổi 6 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+309	[bai-tap.html]	File B06 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+310	[bai-tap.html]	Cuối Buổi 7 · Chọn mô hình theo nhóm sản phẩm
+311	[bai-tap.html]	Chốt phạm vi và phương pháp cho capstone — đề xuất như một dự án thật.

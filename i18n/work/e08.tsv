@@ -1,0 +1,159 @@
+1143	Not allowed
+1144	Asking for explanations of concepts; suggesting Excel formulas; writing/fixing Python code; polishing report wording
+1145	One line at the end of the report: which tool, used for what. You are responsible for verifying every number (see the Python manual, 'Safe vibe coding' section)
+1146	Putting real company data (not anonymised) into public AI tools; submitting numbers you cannot reproduce in the workbook
+1147	6.3 Company data (capstone Option B)
+1148	Learners who want to use their own company's data for the capstone must anonymise it with the rules below and have it approved by the instructor in HW7:
+1149	<strong>Do:</strong> rename products, customers, channels and locations as codes; multiply all quantities and values by <strong>one fixed factor that you keep secret</strong>; round consistently.
+1150	<strong>Avoid:</strong> editing individual values; smoothing or deleting spikes, stock-outs or promotions without recording it; mixing sources/periods; breaking relationships between tables; shifting dates (which misplaces Tết).
+1151	<strong>Must include:</strong> a data dictionary, event notes, an adjustment log and confirmation from your line manager that the data may be used for learning.
+1152	Data is stored only in the authorised class folder; the instructor deletes it once final results are out.
+1153	7. Materials and tools
+1154	Material
+1155	When to use
+1156	<strong>Course text (09_Lecture_Notes)</strong>
+1157	10 chapters matching the 10 sessions, the MBF case, formulas, examples, Excel, review questions with answers
+1158	Read before/after each session — the main reading
+1159	<strong>Python basics (10_Python_Co_Ban)</strong>
+1160	A text + 9 Jupyter notebooks (student and solution versions) on MBF data
+1161	Optional — study in parallel from before Session 1
+1162	10 PowerPoint decks with speaker notes
+1163	In class; review afterwards
+1164	Excel practice files (03_Excel_Exercises)
+1165	10 Student files (yellow cells to work in) + Solutions (released by the instructor after class)
+1166	Practice tasks; extensions
+1167	A Streamlit web app: 10 pages by session + upload your own data
+1168	Visualisation in class; self-study; capstone
+1169	A library and scripts that reproduce every number in the slides and answers
+1170	Optional — for learners who want to automate
+1171	MBF data (06_Data)
+1172	13 CSV tables + data dictionary
+1173	Every session
+1174	Homework &amp; capstone (04_Homework, 05_Capstone)
+1175	Briefs, rubrics, Capstone_Template.xlsx
+1176	After each session
+1177	Original Lecture Notes, Case Studies, Python manual (ERX)
+1178	ERX's foundation texts
+1179	Further reading as in table 7.1
+1180	7.1 Mapping materials to sessions
+1181	For each session n, read <strong>Chapter n</strong> of the course text (09_Lecture_Notes). Python notebooks: NB00–NB01 before Session 1; NB02–NB04 for Sessions 1–2; NB05 Session 3; NB06 Session 4; NB07 Sessions 5–6; NB08 Sessions 7–9. The table below also maps existing ERX materials for further reading.
+1182	Ch.1 (1.1–1.7) Reading demand shapes; 6.6 Bullwhip
+1183	Case 1 · Four SKUs and four decisions
+1184	Sections 1–3 (what Python is, reading code)
+1185	Ch.8 Handling difficult data; 1.2 Decomposition
+1186	Case 8 · The ERP says demand is falling but customers are still waiting
+1187	Sections 4–5 (reading real code, loops)
+1188	Ch.2 Measuring accuracy; 7.4 Train/Test
+1189	Case 2 · More accurate but more expensive; Case 7 · Peeking at the answers
+1190	Case 3 · Smoothing demand
+1191	Checking results
+1192	3.7 Holt-Winters; 1.2–1.3 seasonality, ACF
+1193	Case 3 part C
+1194	Ch.5 Regression; 5.6 continuous exogenous variables
+1195	Case 5 · Does the promotion raise profit?
+1196	6.10 ABC/XYZ; 6.12 Croston; Ch.4 ARIMA (extension); Ch.7 Overfitting
+1197	Running dpkit for many SKUs
+1198	6.5 Tracking Signal; 6.9 S&amp;OP; 6.15 Cross-functional map
+1199	Case 6 · The S&amp;OP meeting when the forecast enters the production plan
+1200	6.1–6.3 Safety stock, capital cost, turnover; 6.13 Ten indicators
+1201	Case 4 · Forecasting repairs; Case 9 · The expensive supplier
+1202	Ch.9 Presenting results; Ch.10 The six-step framework
+1203	Case 6 (synthesis)
+1204	7.2 Reference list
+1205	7.3 Technical requirements
+1206	Microsoft Excel 365 or 2019+ on a computer (with the Solver add-in enabled). Excel for the web does not run Solver.
+1207	Chrome/Edge browser for the Forecasting Lab; webcam and microphone for breakout rooms.
+1208	Optional: Python 3.11+ with pandas, statsmodels, scipy (see 07_Python_Code/README.md).
+1209	8. Pre-course survey and adapting to company type
+1210	A week before Session 1, learners complete a 15-minute survey. The results help the instructor form groups (mixing industries and experience) and choose 'Company corner' examples.
+1211	Industry and company type; current role; years of experience.
+1212	At what level does your company forecast (SKU, product group, channel, customer) and how often?
+1213	Which tools do you use (Excel, which ERP/APS, Python/R)?
+1214	Do you measure forecast accuracy? With which metric?
+1215	A recent decision affected by a wrong forecast — what happened?
+1216	A 10-minute Excel check: SUMIFS, INDEX/MATCH, PivotTable, Solver.
+1217	Would you like to use your company's data for the capstone (Option B)?
+1218	8.1 Emphasis by company type
+1219	The table below (adapted from the 'Company type lookup' appendix to the current 10-session structure) helps the instructor choose what to emphasise and how to 'translate' the MBF case:
+1220	Type
+1221	Demand characteristics
+1222	Translating the MBF case
+1223	Sessions to emphasise
+1224	B2B / make-to-order manufacturing
+1225	Stable or trending, little seasonality; large batch orders
+1226	Use group H (HoReCa/B2B) as the main example
+1227	S4 (Holt), S7 (Croston, ARIMA extension), S8 (large orders without a PO)
+1228	Distribution / wholesale
+1229	Channel-expansion trend + category seasonality
+1230	Use directly
+1231	The whole course; S2 (end-of-period loading, sell-out)
+1232	Chain retail
+1233	Holiday/Tết seasonality, very sensitive to price &amp; promotions
+1234	View it from the MT channel
+1235	S5 (Tết), S6 (promotions, cannibalisation)
+1236	Multiplicative seasonality, heavy promotions
+1237	Default case
+1238	S5 (additive vs multiplicative), S6, S9 (shelf life)
+1239	Weather seasonality, short shelf life
+1240	Beverage group B
+1241	Pharmaceuticals / healthcare
+1242	Stable but the cost of error is very high
+1243	Stress service levels and confidence intervals
+1244	S3 (error), S8 (Tracking Signal), S9 (service curve)
+1245	Spare parts / technical services
+1246	Intermittent, many zero periods
+1247	Group H and K04
+1248	S7 (Croston/SBA/TSB) — allow extra Q&amp;A time
+1249	Fashion
+1250	Short life cycles, new SKUs with no history
+1251	N05 (new product)
+1252	S6 (new product forecasting), S7
+1253	E-commerce
+1254	Very many SKUs, flash sales, cancelled/returned orders
+1255	Stress the Lab and Python for many SKUs
+1256	S2 (dirty data), S6, S7 (automation)
+1257	Services / logistics
+1258	'Demand' means visits, labour hours, trips
+1259	Change 'SKU' to route/service
+1260	The whole course — only the terminology changes (mentioned in S1)
+1261	When a company has several product lines, go back to Session 1 and classify by the metrics themselves (CV, share of zero periods, trend) rather than by industry name.
+1262	9. Link to the Production Planning module
+1263	The Session 10 output is the input to the Production Planning module. The boundary of responsibilities is agreed as follows:
+1264	Item
+1265	Demand Planning (this course)
+1266	Production Planning (next module)
+1267	Number owned
+1268	Consensus demand NOT constrained by capacity
+1269	Production plan that IS constrained (MPS)
+1270	Handover
+1271	File 07_BanGiao_PP: 6 series × 12 months, error σ, safety stock, assumptions, risks
+1272	Receives the file, checks rough-cut capacity (RCCP), builds the MPS/MRP
+1273	When capacity is short
+1274	Raise the gap + options at S&amp;OP; do not change the demand numbers
+1275	Propose pre-building, overtime, prioritisation
+1276	Feedback
+1277	Receives actual error to improve next month
+1278	Reports new constraints (maintenance, materials)
+1279	Appendix A. Key terms
+1280	Simulation games · ERX Demand Planning
+1281	Simulation games
+1282	Learning Demand Planning through games
+1283	Six browser-based games, each linked to a session and a chapter of the course text. No installation, no account needed.
+1284	<a class="badge" href="buoi-01.html">Session 1</a><a class="badge" href="buoi-08.html">Session 8</a><span class="badge gray">20–30 min</span>
+1285	MIT's classic beer distribution game: you run one stage of a 4-stage chain and only see the orders from the stage below. Experience the bullwhip, then play again with sell-out data shared.
+1286	Play now
+1287	<a class="badge" href="buoi-05.html">Session 5</a><a class="badge" href="buoi-07.html">Session 7</a><span class="badge gray">10 min</span>
+1288	Ten random series: read the trend line (flat · straight · curved) and the seasonal amplitude (constant · widening) to pick the right cell of the Pegels matrix and the forecasting method family.
+1289	<a class="badge" href="buoi-03.html">Session 3</a><a class="badge" href="buoi-04.html">Session 4</a><a class="badge" href="buoi-06.html">Session 6</a><a class="badge" href="buoi-08.html">Session 8</a><span class="badge gray">15 min / series</span>
+1290	Forecast 12 consecutive months for real MBF series (stable, summer, trend, Tết, promotion). Your error is compared with Naive, Seasonal Naive and SES — does your judgement add value (FVA)?
+1291	<a class="badge" href="buoi-07.html">Session 7</a><span class="badge gray">15 min</span>
+1292	Classify 23 MBF items into ABC by value and XYZ by variability (beware the raw-CV trap of seasonal items), then choose a forecasting – inventory policy for each cell.
+1293	<a class="badge" href="buoi-09.html">Session 9</a><span class="badge gray">15–20 min</span>
+1294	Choose the reorder point and order quantity (or review period and order-up-to level) for 52 weeks of random demand. Reach a fill rate ≥ 98% at the lowest cost — then switch on variable lead times to see the price of uncertainty.
+1295	<a class="badge" href="buoi-09.html">Session 9</a><span class="badge gray">10 min</span>
+1296	Eight Tết gift products, each produced only once. Use the critical ratio to decide whether to make more or less than the mean forecast — and separate good decisions from lucky outcomes.
+1297	Tips for running them in an online class
+1298	Before
+1299	The instructor posts the game link in the chat; learners open it on a computer (phones work too).
+1300	Play in breakout rooms for 10–20 minutes. Each group screenshots its final result and pastes it into the chat.
+1301	Discuss the questions at the end of the game and link them to the concepts in the slides. Whoever holds the best record shares how they did it.

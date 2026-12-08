@@ -1,0 +1,146 @@
+0	Home · ERX Demand Planning
+1	Skip navigation
+2	Schedule
+3	Assignments
+4	Grading criteria
+5	Progress
+6	Games
+7	Library
+8	Handbook
+9	ERX · 10-session online programme <span data-cfg="COHORT"></span>
+10	Learn demand forecasting the way a real Demand Planner does it: from messy sales data to a consensus number, safety stock and the S&amp;OP meeting — all on one company that runs through the whole course, <strong>Mekong Bloom Foods</strong>.
+11	<a class="btn primary" href="buoi-01.html">Start Session 1</a><a class="btn" href="lab.html">Open Forecasting Lab</a><a class="btn" href="so-tay.html">Read the course handbook</a> <a class="btn" data-cfg-href="CLASSROOM_URL" href="#" rel="noopener" target="_blank">Join the classroom</a>
+12	10 sessions × 3 hours
+13	Exact dates are set by the instructor.
+14	View schedule
+15	Your progress
+16	Tick off what you have done in each session — saved instantly in this browser.
+17	Open progress tracker
+18	Capstone project
+19	A monthly forecasting cycle for 6 SKU × channel series
+20	Each homework is a capstone milestone — by Session 10 you have most of it done.
+21	Read the brief
+22	Stage 1 · Foundations
+23	Why we forecast, trustworthy demand data, your first forecast and how to measure error.
+24	SESSION 1<span data-date="1" data-fallback="" data-prefix=" · "></span>
+25	Why forecast demand &amp; forecasting hierarchy
+26	From a forecast number to each department's decisions
+27	SESSION 2<span data-date="2" data-fallback="" data-prefix=" · "></span>
+28	Understanding and cleaning demand data
+29	From sales data to demand data you can trust
+30	SESSION 3<span data-date="3" data-fallback="" data-prefix=" · "></span>
+31	Your first forecast and measuring error
+32	Three benchmark methods, six metrics and the golden train/test rule
+33	Stage 2 · Core techniques
+34	Exponential smoothing, seasonality &amp; Tết, regression &amp; promotions, policies for a whole portfolio.
+35	SESSION 4<span data-date="4" data-fallback="" data-prefix=" · "></span>
+36	Exponential Smoothing &amp; rolling forecasts
+37	SES, Holt, Solver — and why KPIs must be measured at the right lag
+38	SESSION 5<span data-date="5" data-fallback="" data-prefix=" · "></span>
+39	Seasonality &amp; the Lunar New Year (Tết) effect
+40	Seasonal indices, Holt-Winters and forecasting when Tết moves month
+41	SESSION 6<span data-date="6" data-fallback="" data-prefix=" · "></span>
+42	Regression, price and promotions
+43	Putting promotions into the forecast and challenging Marketing with numbers
+44	SESSION 7<span data-date="7" data-fallback="" data-prefix=" · "></span>
+45	Choosing models by product group
+46	ABC-XYZ, intermittent items, out-of-sample best fit — policies for the whole portfolio
+47	Stage 3 · Process &amp; decisions
+48	Demand Review, FVA, safety stock and S&amp;OP.
+49	SESSION 8<span data-date="8" data-fallback="" data-prefix=" · "></span>
+50	Cross-functional collaboration &amp; Demand Review
+51	FVA, Tracking Signal and a 60-minute Demand Review meeting game
+52	SESSION 9<span data-date="9" data-fallback="" data-prefix=" · "></span>
+53	From forecast to inventory and S&amp;OP
+54	Safety stock, early warning, shelf life, capacity and 5 KPIs
+55	Stage 4 · Synthesis
+56	S&amp;OP meeting simulation and handover to Production Planning.
+57	SESSION 10<span data-date="10" data-fallback="" data-prefix=" · "></span>
+58	S&amp;OP meeting simulation &amp; handover
+59	Capstone presentations, surprise events and revealing MBF's 'future' answers
+60	Learning through simulation games
+61	Six games that run right in your browser — use them in class or practise at home. <a href="tro-choi.html">See all</a>
+62	Beer Game · The bullwhip effect
+63	MIT's classic beer distribution game: you run one stage of a 4-stage chain and only see the orders from the stage below. Experience the bullwhip, then play again…
+64	Sessions 1, 8 · 20–30 min
+65	Guess the Pegels cell
+66	Ten random series: read the trend line (flat · straight · curved) and the seasonal amplitude (constant · widening) to pick the right cell of the Pegels matrix and the method…
+67	Sessions 5, 7 · 10 min
+68	Human vs machine · Forecasting challenge
+69	Forecast 12 consecutive months for real MBF series (stable, summer, trend, Tết, promotion). Your error is compared with Naive, Seasonal Naive…
+70	Sessions 3, 4, 6, 8 · 15 min / series
+71	ABC × XYZ challenge
+72	Classify 23 MBF items into ABC by value and XYZ by variability (beware the raw-CV trap of seasonal items), then choose a forecasting – inventory policy for each…
+73	Session 7 · 15 min
+74	Inventory challenge (s, Q) · (R, S)
+75	Choose the reorder point and order quantity (or review period and order-up-to level) for 52 weeks of random demand. Reach a fill rate ≥ 98% at the lowest cost — then switch on lead…
+76	Session 9 · 15–20 min
+77	Newsvendor · Producing Tết goods
+78	Eight Tết gift products, each produced only once. Use the critical ratio to decide whether to make more or less than the mean forecast — and separate good decisions…
+79	Session 9 · 10 min
+80	How to get the most out of this website
+81	Before the session
+82	Read the session objectives and further reading
+83	Download the Student Excel file
+84	Submit the previous session's homework
+85	During the session
+86	Follow the slides in the viewer
+87	Open the session's Lab page when the instructor demos
+88	Complete the 5-question exit ticket at the end
+89	After the session
+90	Do the homework = a capstone milestone
+91	Tick off your progress and record your scores
+92	Review with the Lecture Notes
+93	By the end you will be able to
+94	<strong>ILO1</strong> — Explain the role of forecasting in the planning system (S&amp;OP → MPS → MRP), distinguish demand, forecast, plan and target, and choose the right forecasting level for each decision.
+95	<strong>ILO2</strong> — Prepare demand data: detect errors and noise (stock-outs, end-of-period loading, returns, code changes, unit errors), restore unconstrained demand and keep an auditable adjustment log.
+96	<strong>ILO3</strong> — Build baseline forecasts (Naive, MA, SES, Holt) and evaluate them out of sample with suitable metrics (WMAPE, Bias, MASE), including by forecast lag.
+97	<strong>ILO4</strong> — Model seasonality, the Tết calendar effect, price and promotions; separate baseline from uplift and assess the financial return of promotions.
+98	<strong>ILO5</strong> — Design portfolio-level forecasting policies (ABC/XYZ, intermittent demand, aggregate levels) and select models on out-of-sample evidence.
+99	<strong>ILO6</strong> — Run a Demand Review: bring in information from every department, measure FVA and Tracking Signal, set adjustment rules and challenge with evidence.
+100	<strong>ILO7</strong> — Turn the forecast into operational decisions: safety stock from out-of-sample error, in-month early warning, shelf-life risk, capacity checks and value conversion for S&amp;OP.
+101	<strong>ILO8</strong> — Complete a full monthly forecasting cycle, present an S&amp;OP recommendation with trade-offs and hand over the unconstrained demand plan to Production Planning.
+102	Assessment
+103	Homework HW1–HW8
+104	Individual
+105	Individual capstone
+106	Group S&amp;OP presentation
+107	Groups of 3–5
+108	Full scoring scale and rubric: <a href="tieu-chi-cham.html">Grading criteria</a>.
+109	<img alt="ERX" class="logo-l" height="22" src="assets/img/ERX_Logo_color.png" width="66"/><img alt="" class="logo-d" height="22" src="assets/img/ERX_Logo_white.png" width="66"/><span>Science of Demand Planning · Thư Nguyễn · <a href="mailto:info@erx.vn">info@erx.vn</a></span>
+110	<span class="contact-line">Contact the instructor: <span data-cfg="CONTACT" data-hide-empty=".contact-line"></span> · </span>Progress data is stored only in your browser.
+111	@ERX student website for the Science of Demand Planning course
+112	@Open menu
+113	@Toggle light/dark mode
+114	@["Why forecast demand & forecasting hierarchy", "Understanding and cleaning demand data", "Your first forecast and measuring error", "Exponential Smoothing & rolling forecasts", "Seasonality & the Lunar New Year (Tết) effect", "Regression, price and promotions", "Choosing models by product group", "Cross-functional collaboration & Demand Review", "From forecast to inventory and S&OP", "S&OP meeting simulation & handover"]
+115	Schedule · ERX Demand Planning
+116	10 sessions · 4 stages · 1 project
+117	Each session is 3 hours online. Homework is due at 23:59, two days before the next session.
+118	Class time: <span data-cfg="SESSION_TIME"></span>
+119	Session
+120	Date
+121	Topic
+122	Stage
+123	Homework
+124	Due
+125	<a href="buoi-01.html"><strong>Why forecast demand &amp; forecasting hierarchy</strong></a><br/><span class="small muted">From a forecast number to each department's decisions</span>
+126	Foundations
+127	HW1 · The forecasting map of my portfolio
+128	<span data-due="1">23:59, 2 days before Session 2</span>
+129	<a href="buoi-02.html"><strong>Understanding and cleaning demand data</strong></a><br/><span class="small muted">From sales data to demand data you can trust</span>
+130	HW2 · Cleaning my portfolio
+131	<span data-due="2">2 days before Session 3</span>
+132	<a href="buoi-03.html"><strong>Your first forecast and measuring error</strong></a><br/><span class="small muted">Three benchmark methods, six metrics and the golden train/test rule</span>
+133	HW3 · Benchmarks for my portfolio
+134	<span data-due="3">2 days before Session 4</span>
+135	<a href="buoi-04.html"><strong>Exponential Smoothing &amp; rolling forecasts</strong></a><br/><span class="small muted">SES, Holt, Solver — and why KPIs must be measured at the right lag</span>
+136	Core techniques
+137	HW4 · Exponential smoothing for my portfolio
+138	<span data-due="4">2 days before Session 5</span>
+139	<a href="buoi-05.html"><strong>Seasonality &amp; the Lunar New Year (Tết) effect</strong></a><br/><span class="small muted">Seasonal indices, Holt-Winters and forecasting when Tết moves month</span>
+140	HW5 · Seasonality &amp; Tết in my portfolio
+141	<span data-due="5">2 days before Session 6</span>
+142	<a href="buoi-06.html"><strong>Regression, price and promotions</strong></a><br/><span class="small muted">Putting promotions into the forecast and challenging Marketing with numbers</span>
+143	HW6 · Promotions in my portfolio
+144	<span data-due="6">2 days before Session 7</span>
+145	<a href="buoi-07.html"><strong>Choosing models by product group</strong></a><br/><span class="small muted">ABC-XYZ, intermittent items, out-of-sample best fit — policies for the whole portfolio</span>

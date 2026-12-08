@@ -1,0 +1,108 @@
+1420	Aggregation stabilises: CV falls from ≈ 0.30 (SKU × channel) to ≈ 0.14 (whole company)
+1421	The bullwhip comes from behaviour and process — use the data closest to the buyer
+1422	Session 2 →
+1423	Session 1 progress
+1424	<span data-sprog-t="">0%</span> complete
+1425	<input data-p="s.1.att" type="checkbox"/> Attended the session
+1426	<input data-p="s.1.slides" type="checkbox"/> Reviewed the slides
+1427	<input data-p="s.1.excel" type="checkbox"/> Completed the Excel practice
+1428	<input data-p="s.1.lab" type="checkbox"/> Tried the session's Lab page
+1429	<input data-p="s.1.hw" type="checkbox"/> Submitted Homework 1
+1430	HW1 score when available (0–4)
+1431	Saved in this browser · <a href="tien-do.html">Progress tracker</a>
+1432	In this session
+1433	Overview
+1434	@From a forecast number to each department's decisions
+1435	@Document viewer
+1436	@Full screen (F key)
+1437	Session 2 · Understanding and cleaning demand data · ERX Demand Planning
+1438	Session 2 / 10
+1439	<span class="badge">Stage 1 · Foundations</span><span class="badge gray">Class date: <span data-date="2" data-long="1"></span></span><span class="badge blue">ILO2</span>
+1440	Learning outcomes: ILO2 (prepare demand data, restore unconstrained demand, with an audit log)
+1441	Feedback on Homework 1 · the game 'What is this number?'
+1442	5 kinds of numbers · 4 series components · descriptive statistics · MBF's 9 anomaly types · IQR · restoring stock-outs · the log
+1443	Excel B02: sell-out vs shipments · restoring stock-outs · IQR · joining codes · the log · (extension) three layers of numbers
+1444	Where data comes from, who owns it, when the numbers are frozen · the 'sold 0 for 3 months' case
+1445	<a class="btn sm" download="" href="files/slides/B02_LamSach_DuLieu_NhuCau.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">⤓ Session 2 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1446	Download <a download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">B02_LamSach_DuLieu_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-2" href="lab.html">Forecasting Lab · Session 2</a> to visualise and quickly check your results.
+1447	<span class="badge">22 min</span><span class="badge gray">Groups of 4–5 · Excel</span>
+1448	Tasks 1–2 · Number sources and restoring stock-outs
+1449	N01 GT: compute the % gap between shipments and sell-out each month; the average gap in quarter-end months
+1450	Compare the CV of shipments with the CV of sell-out; choose the 'Chosen demand' column
+1451	S04 GT: restore stock-out months by the number of days; the volume lost to stock-outs
+1452	B01 MT: compute the fill rate and demand from POs
+1453	<strong>Output:</strong> One concluding sentence per series: the demand source chosen and why.
+1454	<span class="badge">33 min</span><span class="badge gray">Groups · Excel, one group shares at the end</span>
+1455	Tasks 3–5 · IQR, code change, the log · Extension: three layers of numbers
+1456	N03 GT: Q1, Q3, IQR, thresholds; flag; investigate with units_per_carton; fix and compare the mean
+1457	S06 → S06N: add the two codes; S02 MT: interpolate the missing month
+1458	Record ALL adjustments in the log (all 6 columns)
+1459	Fast groups: S01 GT — build a baseline column excluding the Jun–Jul 2024 event; K02 — returns
+1460	<strong>Output:</strong> A log of ≥ 6 rows with full reasons and evidence; the N03 mean before/after the fix.
+1461	<strong>What does data look like in a real company?</strong> — Who owns the numbers, when they are frozen, who may change them — and a 'sold 0 for 3 months' case.
+1462	Case · An SKU sold 0 for 3 months
+1463	An automated report flags three items that all 'sold 0' in the last three months:
+1464	<strong>Item A:</strong> vegetarian noodles — stock still on hand, ERP status 'active'
+1465	<strong>Item B:</strong> fish sauce 1L PET bottle — stock = 0, and a new code with a similar name appeared three months ago
+1466	<strong>Item C:</strong> OEM seasoning powder — history shows orders only every 3–4 months, 4–12 batches each
+1467	The manager asks: 'Should we set the forecast for these three items to 0?'
+1468	For each item, diagnose: stock-out, code change, discontinued or genuinely intermittent demand?
+1469	Which data would you check, and whom would you ask, for each item?
+1470	For which item is a zero forecast right? What happens if you apply it to item C by mistake?
+1471	Write a 'When… if… then… unless…' rule for this situation.
+1472	Supermarket A sends a PO for 7,700 cases of green tea; the warehouse can only ship 5,450 because bottles ran short → what was demand that month?
+1473	A distributor receives 56,000 cases of noodles in September but sells only 49,300 to stores → which number is accounting's 'sales' and which is closer to demand?
+1474	In March a distributor returns 1,450 cases of Tết biscuits → is March demand negative?
+1475	The ERP report shows N03 selling 136,656 'cases' in August while other months are ~6,000 → what might have happened?
+1476	Homework 2
+1477	Homework 2 · Capstone milestone 2
+1478	0–4 scale · feedback in Session 3
+1479	Due according to the class schedule: <strong data-due="2">2 days before the next session</strong> · <a href="bai-tap.html#bt2">Detailed grading criteria</a>
+1480	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=17&amp;t=Chapter%202%20%C2%B7%20Understanding%20and%20cleaning%20demand%20data">Chapter 2 · Understanding and cleaning demand data</a></strong> — main reading (Vietnamese)
+1481	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=15&amp;t=NB03%20%C2%B7%20Charts">NB03 · Charts</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1482	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=18&amp;t=NB04%20%C2%B7%20Data%20cleaning">NB04 · Data cleaning</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1483	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=81&amp;t=Ch.8%20Handling%20difficult%20real-world%20data">Ch.8 Handling difficult real-world data</a>
+1484	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=8&amp;t=1.2%20Time%20series%20decomposition">1.2 Time series decomposition</a>
+1485	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 8 · The ERP says demand is falling but customers are still waiting for goods</a>
+1486	Handbook sources: LN Ch.8; LN 1.2; Case 8
+1487	Choose the source closest to the buyer — and state clearly which source you used
+1488	A statistical flag is a question; only business investigation gives the answer
+1489	Three layers of numbers + a log: never delete, only add columns, every change has evidence
+1490	← Session 1
+1491	Session 3 →
+1492	Session 2 progress
+1493	<input data-p="s.2.att" type="checkbox"/> Attended the session
+1494	<input data-p="s.2.slides" type="checkbox"/> Reviewed the slides
+1495	<input data-p="s.2.excel" type="checkbox"/> Completed the Excel practice
+1496	<input data-p="s.2.lab" type="checkbox"/> Tried the session's Lab page
+1497	<input data-p="s.2.hw" type="checkbox"/> Submitted Homework 2
+1498	HW2 score when available (0–4)
+1499	@From sales data to demand data you can trust
+1500	Session 3 · Your first forecast and measuring error · ERX Demand Planning
+1501	Session 3 / 10
+1502	<span class="badge">Stage 1 · Foundations</span><span class="badge gray">Class date: <span data-date="3" data-long="1"></span></span><span class="badge blue">ILO3</span>
+1503	Learning outcomes: ILO3 (baseline forecasts and out-of-sample evaluation with suitable metrics)
+1504	Feedback on Homework 2 · the puzzle 'which forecast is better?'
+1505	3 benchmark methods · train/test · 6 metrics · the MAPE trap · bias · accuracy ≠ cost
+1506	Excel B03: 6 test-month forecasts for 6 series · error table · 5-line report · (extension) the Bakery case
+1507	At which level is the accuracy KPI measured and who is accountable · the 'MAPE &lt; 10% for every SKU' case
+1508	<a class="btn sm" download="" href="files/slides/B03_DuBao_DauTien_DoSaiSo.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">⤓ Session 3 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1509	Download <a download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">B03_DuBao_SaiSo_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-3" href="lab.html">Forecasting Lab · Session 3</a> to visualise and quickly check your results.
+1510	<span class="badge">40 min</span><span class="badge gray">Groups · Excel</span>
+1511	Tasks 1–2 · Test forecasts &amp; the error table
+1512	Bai1: fill in Naive, Seasonal Naive and MA(3) forecasts for the 6 test months × 6 series (frozen at Mar 2026)
+1513	Bai1: compute e = Actual − Forecast for the 3 methods
+1514	Bai2: ME, MAE, RMSE, MAPE, WMAPE, MASE for 18 rows; rank within each series
+1515	Cross-check with Lab → Session 3 (set 'test months' = 6)
+1516	<strong>Output:</strong> The 18-row table; each series' winning method matches the Lab.
+1517	<span class="badge">15 min</span><span class="badge gray">Written individually, group feedback</span>
+1518	Task 3 · 5-line report · Extension: the cost of error
+1519	Write 5 lines: conclusion · key number · recommendation · warning · next step
+1520	Each line ≤ 30 words, with at least 1 number
+1521	Fast groups: compute the shortage/excess cost of forecasts A and B in the Bakery case
+1522	<strong>Output:</strong> The 5-line report pasted into the class chat — the instructor picks 2 to give feedback on.
+1523	<strong>Accuracy in the meeting room</strong> — Who is judged on which KPI — and what behaviour those KPIs drive.
+1524	Case · 'MAPE below 10% for every SKU'
+1525	MBF's new Supply Chain Director sets a KPI for the Planning team: <strong>'MAPE &lt; 10% for every SKU, with a quarterly bonus'</strong>.
+1526	After 2 months you notice: colleagues start 'smoothing' the data too much, HoReCa items are merged into other codes to make the report look good, and everyone avoids forecasting new products.
+1527	Monthly report: 18/44 series pass; H01–H03 and K04 are 'red' every single month.

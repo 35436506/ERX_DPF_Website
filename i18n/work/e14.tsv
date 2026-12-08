@@ -1,0 +1,104 @@
+1838	Each role has its own goal — and one piece of information the others don't have.
+1839	<strong>Demand Planner (chair)</strong>
+1840	Agree one unconstrained consensus number + assumptions
+1841	<em>“Let's go through each card, 12 minutes per card.”</em>
+1842	Have enough stock for the big distributor, don't lose the customer
+1843	<em>“The Mekong Delta distributor will definitely take an extra 6,000 cases.”</em>
+1844	Add a December promotion for N02
+1845	<em>“20% off in MT, at least a 60% lift.”</em>
+1846	<strong>Supply / Production</strong>
+1847	Don't exceed November capacity (maintenance)
+1848	<em>“November has only ~82,000 cases of packet noodles.”</em>
+1849	<strong>Finance</strong>
+1850	A number that matches the Q4 budget, gross margin not falling
+1851	<em>“Who pays for the extra promotion?”</em>
+1852	The FVA of the 'Sales' step = −5 % points. What does that mean?
+1853	Why does consensus help a lot in promotion months but hurt in months without promotions?
+1854	Tracking Signal = −6. Is the forecast running high or low against actuals?
+1855	Supply reports a capacity shortfall. Should the consensus demand number be reduced to match?
+1856	The three required pieces of information in an assumption log entry.
+1857	Homework 8
+1858	Homework 8 · Capstone milestone 8
+1859	Due according to the class schedule: <strong data-due="8">2 days before the next session</strong> · <a href="bai-tap.html#bt8">Detailed grading criteria</a>
+1860	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=53&amp;t=Chapter%208%20%C2%B7%20Cross-functional%20collaboration%20%26%20Demand%20Review">Chapter 8 · Cross-functional collaboration &amp; Demand Review</a></strong> — main reading (Vietnamese)
+1861	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=94&amp;t=Chapter%2019%20%C2%B7%20Process%2C%20organisation%2C%20technology%20and%20maturity">Chapter 19 · Process, organisation, technology and maturity</a>
+1862	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Chapter%2022%20%C2%B7%20Automated%20forecast%20reporting%20with%20Excel%20VBA%2C%20Power%20BI%20and%20AI">Chapter 22 · Automated forecast reporting with Excel VBA, Power BI and AI</a>
+1863	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=55&amp;t=6.5%20Tracking%20Signal">6.5 Tracking Signal</a>
+1864	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=61&amp;t=6.9%20S%26OP">6.9 S&amp;OP</a>
+1865	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=71&amp;t=6.15%20The%20cross-functional%20map">6.15 The cross-functional map</a>
+1866	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 6 · The S&amp;OP meeting when the forecast goes into the production plan</a>
+1867	Handbook sources: LN 6.5, 6.9; Case 6; Gilliland (2010)
+1868	Every adjustment step must answer: is it better than the previous step (FVA)?
+1869	Adjust when you have information, not on gut feeling — and record the assumptions
+1870	Demand Review agrees UNCONSTRAINED demand; capacity is Supply Review's job
+1871	← Session 7
+1872	Session 9 →
+1873	Session 8 progress
+1874	<input data-p="s.8.att" type="checkbox"/> Attended the session
+1875	<input data-p="s.8.slides" type="checkbox"/> Reviewed the slides
+1876	<input data-p="s.8.excel" type="checkbox"/> Completed the Excel practice
+1877	<input data-p="s.8.lab" type="checkbox"/> Tried the session's Lab page
+1878	<input data-p="s.8.hw" type="checkbox"/> Submitted Homework 8
+1879	HW8 score when available (0–4)
+1880	@FVA, Tracking Signal and the 60-minute Demand Review meeting game
+1881	Session 9 · From forecast to inventory and S&amp;OP · ERX Demand Planning
+1882	Session 9 / 10
+1883	<span class="badge">Stage 3 · Process &amp; decisions</span><span class="badge gray">Class date: <span data-date="9" data-long="1"></span></span><span class="badge blue">ILO7</span>
+1884	Learning outcomes: ILO7 (inventory, S&amp;OP, decisions with trade-offs)
+1885	Stock-outs or excess inventory — which one do you get blamed for?
+1886	Safety Stock from the error σ · the service curve · early warning · shelf life · capacity · S&amp;OP
+1887	Excel B09: SS &amp; ROP · the curve · warnings · shelf life · capacity · 5 KPIs
+1888	<a class="btn sm" download="" href="files/slides/B09_TonKho_SOP.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">⤓ Session 9 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1889	Download <a download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">B09_TonKho_SOP_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-9" href="lab.html">Forecasting Lab · Session 9</a> to visualise and quickly check your results.
+1890	<span class="badge">30 min</span><span class="badge gray">Individual · Excel</span>
+1891	Tasks 1–3 · SS, ROP, the curve and early warning
+1892	Bai1: z = NORM.S.INV(service level); SS, ROP, days of sales, SS capital for 6 series
+1893	Bai1: compare with SS computed from the demand STDEV — which series differs most?
+1894	Bai2: a table from 80–99.5% → SS, capital, holding cost; draw the curve
+1895	Bai3: run-rate ratio and warning flags for 46 series in October
+1896	<strong>Output:</strong> The service level you recommend for N01 GT and the reason in money terms (1 sentence).
+1897	<span class="badge">25 min</span><span class="badge gray">Groups · Excel</span>
+1898	Tasks 4–6 · Shelf life, capacity and 5 KPIs
+1899	Bai4: cumulative sell-through days by FEFO, 67% threshold; which lots are flagged, and what is their value?
+1900	Bai5: November unconstrained demand vs capacity; the volume to pre-build
+1901	Bai6: a 5-KPI table for the October S&amp;OP meeting — one 'so what' sentence per KPI
+1902	Prepare a 1-minute presentation for the Company corner
+1903	<strong>Output:</strong> The 5-KPI table + a proposal for handling November, with numbers.
+1904	<strong>Executive S&amp;OP meeting: a November capacity shortfall</strong> — Each group proposes one option — leadership (the instructor) decides.
+1905	Why should σ in the Safety Stock formula be the forecast error, not the standard deviation of demand?
+1906	If the forecast improves by 20%, how does Safety Stock change?
+1907	Going from 95% to 99% service level: why does capital rise faster?
+1908	The run-rate ratio on day 14 = 0.67. What do you do this week?
+1909	Capacity is short: does the Demand Planner change the demand number, or do something else?
+1910	Homework 9
+1911	Homework 9 · Capstone milestone 9
+1912	Due according to the class schedule: <strong data-due="9">2 days before the next session</strong> · <a href="bai-tap.html#bt9">Detailed grading criteria</a>
+1913	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=58&amp;t=Chapter%209%20%C2%B7%20From%20forecast%20to%20inventory%20and%20S%26OP">Chapter 9 · From forecast to inventory and S&amp;OP</a></strong> — main reading (Vietnamese)
+1914	<strong>Game · <a href="game-ton-kho.html">Inventory challenge (s, Q) · (R, S)</a></strong> — 15–20 min, plays in the browser
+1915	<strong>Game · <a href="game-newsvendor.html">Newsvendor · Producing Tết goods</a></strong> — 10 min, plays in the browser
+1916	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=91&amp;t=Chapter%2018%20%C2%B7%20Advanced%20inventory%20for%20the%20Demand%20Planner">Chapter 18 · Advanced inventory for the Demand Planner</a>
+1917	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=88&amp;t=Chapter%2017%20%C2%B7%20Demand%20sensing%20and%20short-term%20forecasting">Chapter 17 · Demand sensing and short-term forecasting</a>
+1918	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=50&amp;t=6.1%20Safety%20Stock">6.1 Safety Stock</a>
+1919	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=53&amp;t=6.2%E2%80%936.3%20Cost%20of%20capital%20%26%20turnover">6.2–6.3 Cost of capital &amp; turnover</a>
+1920	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=69&amp;t=6.13%20Ten%20metrics%20every%20Planner%20should%20know">6.13 Ten metrics every Planner should know</a>
+1921	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 4 · Forecasting repairs and how many technicians to prepare</a>
+1922	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 9 · A more expensive supplier can be the better choice</a>
+1923	Handbook sources: LN 6.1–6.3, 6.6, 6.9, 6.13; Case 4, Case 9
+1924	Safety stock pays for forecast error — a better forecast means capital released
+1925	Early warning and shelf life turn the forecast into action within the month
+1926	The capacity gap goes up to S&amp;OP with options — don't change the demand number
+1927	← Session 8
+1928	Session 10 →
+1929	Session 9 progress
+1930	<input data-p="s.9.att" type="checkbox"/> Attended the session
+1931	<input data-p="s.9.slides" type="checkbox"/> Reviewed the slides
+1932	<input data-p="s.9.excel" type="checkbox"/> Completed the Excel practice
+1933	<input data-p="s.9.lab" type="checkbox"/> Tried the session's Lab page
+1934	<input data-p="s.9.hw" type="checkbox"/> Submitted Homework 9
+1935	@Safety Stock, early warning, shelf life, capacity and 5 KPIs
+1936	Session 10 · S&amp;OP meeting simulation &amp; handover · ERX Demand Planning
+1937	Session 10 / 10
+1938	<span class="badge">Stage 4 · Synthesis</span><span class="badge gray">Class date: <span data-date="10" data-long="1"></span></span><span class="badge blue">ILO8</span>
+1939	Learning outcomes: ILO8 (integrating the full cycle, S&amp;OP presentation, handover) · synthesis of ILO1–ILO7
+1940	<strong>Opening</strong>
+1941	Rules · the panel · event cards · grading criteria

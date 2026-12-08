@@ -1,0 +1,118 @@
+1302	The Beer Game is based on MIT's beer distribution game (Sterman, 1989); the computer-run stages order with Sterman's anchoring-and-adjustment model. The other games use the Mekong Bloom Foods case data or simulated data.
+1303	@Demand Planning simulation games: Beer Game, Pegels, FVA, ABC-XYZ, inventory, Newsvendor
+1304	@lowest chain cost
+1305	@highest score
+1306	@lowest WMAPE
+1307	@lowest cost reaching 98%
+1308	@best decision quality
+1309	Interactive forecasting lab
+1310	Drag the sliders, change the model and watch the error change instantly — same data and formulas as the Excel files. Upload your own CSV on the Session 10 page.
+1311	<a class="btn sm primary" data-lab="" href="#">Open the Lab in a new tab ↗</a>
+1312	Lab home
+1313	Connecting to the Lab…
+1314	If the frame above stays empty, the Lab (a Streamlit app) has not been enabled for this website. The instructor needs to deploy the Lab and set <code>LAB_URL</code> in <code>config.js</code> — see the deployment guide that comes with the materials. The first time it opens after a period of inactivity, the Lab may take 30–60 seconds to start.
+1315	Tip: data you upload to the Lab is processed only during your session and is not stored. Do not upload real, non-anonymised company data.
+1316	Document reader · ERX Demand Planning
+1317	Document reader
+1318	<a class="btn sm" href="thu-vien.html">← Library</a><a class="btn sm" download="" href="#" id="doc-dl">⤓ Download PDF</a>
+1319	Loading…
+1320	⛶ Full screen
+1321	@Previous page
+1322	Page not found · ERX Demand Planning
+1323	Page not found
+1324	The page you are looking for does not exist or has been renamed.
+1325	<a class="btn primary" href="index.html">Back to home</a>
+1326	Session 1 · Why forecast demand &amp; forecasting hierarchy · ERX Demand Planning
+1327	Session 1 / 10
+1328	<span class="badge">Stage 1 · Foundations</span><span class="badge gray">Class date: <span data-date="1" data-long="1"></span></span><span class="badge blue">ILO1</span>
+1329	By the end of this session you will be able to
+1330	Learning outcomes: ILO1 (role of forecasting in the planning system) · foundation for ILO7 (link to S&amp;OP and Production Planning)
+1331	3-hour plan
+1332	<strong>Warm-up</strong>
+1333	Forecast Challenge game in the Lab: guess the next 3 months by eye
+1334	<strong>Concepts (40')</strong>
+1335	Why forecast · 4 concepts · horizons · the planning chain · hierarchy &amp; CV · Bullwhip
+1336	<strong>Practice (55')</strong>
+1337	Excel B01: CV at 4 levels with PivotTable/SUMIFS · department map · (extension) Bullwhip
+1338	<strong>Break</strong>
+1339	Camera off, stand up, drink some water
+1340	<strong>Company corner (35')</strong>
+1341	Who uses the forecast at MBF? · The '50,000 cases target' case · three-party role-play
+1342	<strong>Wrap-up</strong>
+1343	Key points · exit ticket · homework
+1344	Lecture slides
+1345	Click the right/left half of the slide or use the ← → keys to move; press F for full screen.
+1346	Preparing the viewer…
+1347	Go to <input class="pg" min="1" style="width:64px;padding:6px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)" type="number" value="1"/>
+1348	⤓ Download PDF
+1349	<a class="btn sm" download="" href="files/slides/B01_DuBao_DeLamGi_PhanCap.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">⤓ Session 1 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1350	Practice
+1351	Preparation
+1352	Download <a download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">B01_PhanCap_CV_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-1" href="lab.html">Forecasting Lab · Session 1</a> to visualise and quickly check your results.
+1353	<span class="badge">10 min</span><span class="badge gray">Individual, in the Forecasting Lab → Session 1 → 'Forecast Challenge game' tab</span>
+1354	Warm-up · Forecast Challenge
+1355	File: Forecasting Lab · Session 1
+1356	Look at 24 months of history for an anonymous series
+1357	Enter your guesses for the next 3 months and click 'Submit forecast'
+1358	Compare your WMAPE with the Naive method (last month's number)
+1359	Play 2 rounds and type in the chat: 'Beat/Lost to Naive by how many % points'
+1360	<strong>Output:</strong> One line per person in the chat: results of the 2 rounds + 1 sentence 'what I based my guess on'.
+1361	<span class="badge">30 min</span><span class="badge gray">Groups of 4–5 · desktop Excel</span>
+1362	Task 1 · CV at 4 forecasting levels
+1363	Create a PivotTable from the Data sheet: Rows = item, Columns = month, Values = Sum of shipments — look before you calculate
+1364	In sheet Bai1_CV_3cap: fill in the Mean (AVERAGE), Standard deviation (STDEV) and CV for all 4 blocks
+1365	Fill in the Summary table: median and mean CV at each level; watch the chart update
+1366	Find the 3 SKU × channel series with the highest CV — guess why (seasonality? intermittent? bad data?)
+1367	<strong>Output:</strong> The 4-level summary table + the 3 highest-CV series with your hypotheses (posted in the group chat).
+1368	<span class="badge">25 min</span><span class="badge gray">Groups · Excel, then one group shares</span>
+1369	Task 2 · Department map &amp; Bullwhip extension
+1370	Complete the map for MBF's 6 departments: decision, horizon, level of detail, frequency
+1371	For each department: the cost when the forecast is HIGHER than actual and when it is LOWER — which is more expensive?
+1372	Mark the 2 departments you think 'adjust the numbers' most, and in which direction
+1373	Fast groups: sheet MoRong_Bullwhip — compute the variance, the bullwhip ratio and overtime cost
+1374	<strong>Output:</strong> A 6-row map; one concluding sentence: 'At MBF, under-forecasting is more/less expensive than over-forecasting because…'.
+1375	<strong>Who does the forecast number pass through?</strong> — How coordination really works in Vietnamese companies — domestic FMCG, B2B/OEM and exporters.
+1376	Case · 'November's target is 50,000 cases'
+1377	Early-October 2026 meeting. The GT Sales Director: 'In November GT must hit 50,000 cases of N01 — that's the target the company set. Just put 50,000 in the forecast.'
+1378	Your statistical forecast: ~44,000 cases (typical error ±4,500).
+1379	Factory: in November the packet-noodle line is down for 6 days of maintenance, cutting capacity to ~82,000 cases for the whole packet-noodle group.
+1380	Finance: the Q4 budget is based on the Sales target.
+1381	Discussion questions
+1382	Is 50,000 demand, a forecast, a plan or a target? How do you answer the Sales Director in 2 sentences?
+1383	If we produce 50,000 and actually sell 44,000: what happens to noodles with a 180-day shelf life?
+1384	Which numbers would you record in the meeting minutes (and what would you call them)?
+1385	When should the 6,000-case gap be raised at the leadership S&amp;OP meeting?
+1386	Groups of 3, one role each. Goal: leave the meeting with ONE forecast number and a list of assumptions.
+1387	Opening line
+1388	<strong>GT Sales Director</strong>
+1389	Doesn't want to look as if they 'don't believe in the target'; afraid of running short in the peak season
+1390	<em>“Last November we ran short and lost hundreds of millions. This year we must have extra.”</em>
+1391	Defend an unbiased number, separate the target from the forecast, record assumptions
+1392	<em>“I agree the target is 50,000. Let's look together at where the extra 6,000 will come from.”</em>
+1393	<strong>Head of Finance</strong>
+1394	Wants the number to match the Q4 budget; worried about working capital
+1395	<em>“If the forecast is below budget, how do I report that to the board?”</em>
+1396	Exit ticket · self-check
+1397	Answer in the last 2–3 minutes of the session. The instructor goes through the answers in class — record how many you got right.
+1398	Distinguish a forecast from a target in one sentence.
+1399	Why is the CV of the whole company smaller than the CV of each SKU × channel?
+1400	Which level of forecast should line capacity planning use? Why not the SKU × channel level?
+1401	What does a bullwhip ratio of 9 mean?
+1402	Name one source of the bullwhip effect that appears in the MBF data.
+1403	Number of questions I answered correctly (0–5)
+1404	Homework 1
+1405	Homework 1 · Capstone milestone 1
+1406	0–4 scale, feedback in Session 2
+1407	Due according to the class schedule: <strong data-due="1">2 days before the next session</strong> · <a href="bai-tap.html#bt1">Detailed grading criteria</a>
+1408	<a class="btn sm primary" data-lms="" href="#">Submit</a><a class="btn sm" href="capstone.html">Link to the capstone</a>
+1409	Further reading
+1410	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=9&amp;t=Chapter%201%20%C2%B7%20Why%20forecast%20demand%20%26%20forecasting%20hierarchy">Chapter 1 · Why forecast demand &amp; forecasting hierarchy</a></strong> — main reading (Vietnamese)
+1411	<strong>Game · <a href="game-beer-game.html">Beer Game · The bullwhip effect</a></strong> — 20–30 min, plays in the browser
+1412	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=99&amp;t=Chapter%2020%20%C2%B7%20Company%20case%20studies%3A%20learning%20from%20success%20and%20failure">Chapter 20 · Company case studies: learning from success and failure</a>
+1413	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=10&amp;t=NB02%20%C2%B7%20pandas%20%26%20MBF%20data">NB02 · pandas &amp; MBF data</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1414	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=7&amp;t=Ch.1%20Reading%20demand%20shapes">Ch.1 Reading demand shapes</a>
+1415	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=57&amp;t=6.6%20The%20bullwhip%20effect">6.6 The bullwhip effect</a>
+1416	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 1 · Four SKUs and four different decisions</a>
+1417	Handbook sources: LN Ch.1 (1.1–1.6); Case 1; FPP3 Ch.1
+1418	Key points to remember
+1419	Forecast ≠ target ≠ plan — call each number by its right name

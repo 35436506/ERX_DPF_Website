@@ -1,0 +1,99 @@
+1942	<strong>Group presentations (95')</strong>
+1943	6 groups × (8' presentation + 4' Q&amp;A + 3' changeover) · surprise event cards
+1944	The panel totals the scores
+1945	<strong>Reveal the answers (35')</strong>
+1946	MBF's future · Tết 2027 · accuracy of the model answer · handover to Production Planning
+1947	<strong>Course wrap-up</strong>
+1948	10 lessons · ILOs · a 30–60–90 day plan · course feedback
+1949	<a class="btn sm" download="" href="files/slides/B10_Capstone_MoPhong_SOP.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">⤓ Session 10 Excel</a><a class="btn sm" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1950	Download <a download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">B10_MoPhong_SOP_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-10" href="lab.html">Forecasting Lab · Session 10</a> to visualise and quickly check your results.
+1951	<span class="badge">95 min</span><span class="badge gray">Whole class · Excel</span>
+1952	While the other groups present
+1953	Before presenting: paste each member's total revenue row into Bai1 — the group total
+1954	While another group presents: write 1 challenge question for each group
+1955	For each event card: quantify it yourself in Bai2 and compare with how the presenting group handled it
+1956	Vote for 'the most convincing decision' (not graded, there's a prize)
+1957	<strong>Output:</strong> Bai1 group total + Bai2 quantifying the 4 events (submitted with the course feedback).
+1958	<strong>MBF's future has arrived</strong> — We have the 'real' demand for 10/2026–09/2027 created by the data generator — whose forecast was closest?
+1959	The instructor and guests play roles — each asks questions from their own point of view.
+1960	<strong>CEO (chair)</strong>
+1961	One clear decision, with risks under control
+1962	<em>“In short, what do you need me to decide?”</em>
+1963	<strong>Finance Director</strong>
+1964	Revenue, gross margin, inventory capital
+1965	<em>“How many billion dong is this plan off budget?”</em>
+1966	<strong>Sales Director</strong>
+1967	Enough stock for the channels and the big customers
+1968	<em>“Why is your number lower than the target?”</em>
+1969	<strong>Production Director</strong>
+1970	A feasible, stable plan
+1971	<em>“In November I only have 89,800 cases.”</em>
+1972	A complete handover file in the right format
+1973	<em>“Does this number include SS? Where does σ come from?”</em>
+1974	After the course · A 30–60–90 day plan
+1975	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=63&amp;t=Chapter%2010%20%C2%B7%20The%20monthly%20forecasting%20cycle%2C%20S%26OP%20presentation%20and%20handover">Chapter 10 · The monthly forecasting cycle, S&amp;OP presentation and handover</a></strong> — main reading (Vietnamese)
+1976	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=85&amp;t=Ch.9%20Presenting%20forecast%20results">Ch.9 Presenting forecast results</a>
+1977	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=89&amp;t=10.1%20The%20six-step%20framework">10.1 The six-step framework</a>
+1978	Handbook sources: LN Ch.9, 10.1; Case 6
+1979	A good forecast is one that is used to make better decisions
+1980	Process and evidence matter more than complex models
+1981	Demand Planning owns demand; S&amp;OP owns the trade-offs
+1982	← Session 9
+1983	Session 10 progress
+1984	<input data-p="s.10.att" type="checkbox"/> Attended the session
+1985	<input data-p="s.10.slides" type="checkbox"/> Reviewed the slides
+1986	<input data-p="s.10.excel" type="checkbox"/> Completed the Excel practice
+1987	<input data-p="s.10.lab" type="checkbox"/> Tried the session's Lab page
+1988	<input data-p="s.10.cap" type="checkbox"/> Submitted &amp; presented the capstone
+1989	@Capstone presentations, surprise events and revealing MBF's 'future'
+1990	Beer Game · The bullwhip effect · ERX Demand Planning
+1991	Game · Sessions 1, 8
+1992	<a class="btn sm" href="tro-choi.html">← All games</a><a class="btn sm" href="buoi-01.html">Session 1</a><a class="btn sm" href="buoi-08.html">Session 8</a>
+1993	The game needs JavaScript enabled.
+1994	What you learn
+1995	See for yourself how the bullwhip arises from sensible ordering rules at each stage
+1996	Understand the role of goods in transit (the supply line) and lead time
+1997	Compare chain cost when sell-out data is shared
+1998	Using it in class
+1999	The instructor shares the screen and plays one sample round, then groups of 3–5 play on their own machines and compare scores.
+2000	5-minute discussion on the questions at the end of the game; links to Lecture Notes 1.4–1.5 · Chapter 20 (P&amp;G, Barilla).
+2001	Scores and records are stored only in your browser — nothing is sent anywhere.
+2002	@MIT's classic beer distribution game: you run one stage of a 4-stage chain and see only the orders from the stage below. Experience the bullwhip, then play again with sell-out data shared.
+2003	Guess the Pegels cell · ERX Demand Planning
+2004	Game · Sessions 5, 7
+2005	<a class="btn sm" href="tro-choi.html">← All games</a><a class="btn sm" href="buoi-05.html">Session 5</a><a class="btn sm" href="buoi-07.html">Session 7</a>
+2006	Read the data's characteristics before choosing a method
+2007	Tell additive from multiplicative trend, and additive from multiplicative seasonality
+2008	Match each cell to SES, Holt, Holt-Winters
+2009	5-minute discussion on the questions at the end of the game; links to Lecture Notes 5.3 · Session 5 slides.
+2010	@Ten random series: look at the trend line (flat · straight · curved) and the seasonal amplitude (constant · widening) to pick the right cell in the Pegels matrix and the forecasting method family.
+2011	Human vs machine · Forecasting challenge · ERX Demand Planning
+2012	Game · Sessions 3, 4, 6, 8
+2013	<a class="btn sm" href="tro-choi.html">← All games</a><a class="btn sm" href="buoi-03.html">Session 3</a><a class="btn sm" href="buoi-04.html">Session 4</a><a class="btn sm" href="buoi-06.html">Session 6</a><a class="btn sm" href="buoi-08.html">Session 8</a>
+2014	Measure your own WMAPE, Bias and FVA
+2015	Notice the anchoring effect when you see the machine's number
+2016	When business information (promotions, Tết) really helps the forecast
+2017	5-minute discussion on the questions at the end of the game; links to Lecture Notes 3, 4, 8 (FVA) · 8.7 judgemental bias.
+2018	@Forecast 12 consecutive months for real MBF series (stable, summer, trend, Tết, promotion). Your error is compared with Naive, Seasonal Naive and SES — does your judgement add value (FVA)?
+2019	ABC × XYZ challenge · ERX Demand Planning
+2020	Game · Session 7
+2021	<a class="btn sm" href="tro-choi.html">← All games</a><a class="btn sm" href="buoi-07.html">Session 7</a>
+2022	Apply the ABC 80/95 rule and the XYZ thresholds
+2023	Understand why you must deseasonalise before measuring CV
+2024	Link each cell to a forecasting approach, a service level and planner time
+2025	5-minute discussion on the questions at the end of the game; links to Lecture Notes 7.1–7.2 · Session 7 slides.
+2026	@Sort 23 MBF items into ABC groups by value and XYZ by variability (beware the raw-CV trap for seasonal items), then choose a forecasting–inventory policy for each cell.
+2027	Inventory challenge (s, Q) · (R, S) · ERX Demand Planning
+2028	Game · Session 9
+2029	<a class="btn sm" href="tro-choi.html">← All games</a><a class="btn sm" href="buoi-09.html">Session 9</a>
+2030	Connect safety stock, EOQ and service level
+2031	Tell fill rate (β) from cycle service level (α)
+2032	See the impact of variable lead time
+2033	5-minute discussion on the questions at the end of the game; links to Lecture Notes 9, 18.
+2034	@Choose the reorder point and order quantity (or the review period and order-up-to level) for 52 weeks of random demand. Reach a fill rate ≥ 98% at the lowest cost — then switch on variable lead time to see the price of uncertainty.
+2035	Newsvendor · Producing Tết goods · ERX Demand Planning
+2036	Compute the underage cost c_u, the overage cost c_o and the critical ratio
+2037	Choose Q* as a quantile of the probabilistic forecast
+2038	Notice the “pull-to-centre” bias
+2039	5-minute discussion on the questions at the end of the game; links to Lecture Notes 11.4.
+2040	@Eight Tết gift products, each produced only once. Use the critical ratio to decide whether to make more or less than the mean forecast — and separate good decisions from lucky outcomes.

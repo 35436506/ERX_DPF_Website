@@ -1,0 +1,130 @@
+620	Course completion
+621	Based on 5 tasks per session.
+622	Estimated grade
+623	From the components scored so far. Points earned: <strong data-grade-earned="">0</strong>/100.
+624	Backup
+625	⤓ Export file
+626	⤒ Import file<input accept="application/json" hidden="" id="prog-import" type="file"/>
+627	Clear progress
+628	Last updated: <span data-updated=""></span> <span id="prog-msg" style="color:var(--green)"></span>
+629	By session
+630	Attended
+631	Submitted
+632	HW score (0–4)
+633	<a href="buoi-01.html"><strong>1</strong> · Why forecast demand &amp; forecasting hierarchy</a>
+634	<a href="buoi-02.html"><strong>2</strong> · Understanding and cleaning demand data</a>
+635	<a href="buoi-03.html"><strong>3</strong> · Your first forecast and measuring error</a>
+636	<a href="buoi-04.html"><strong>4</strong> · Exponential Smoothing &amp; rolling forecasts</a>
+637	<a href="buoi-05.html"><strong>5</strong> · Seasonality &amp; the Lunar New Year (Tết) effect</a>
+638	<a href="buoi-06.html"><strong>6</strong> · Regression, price and promotions</a>
+639	<a href="buoi-07.html"><strong>7</strong> · Choosing models by product group</a>
+640	<a href="buoi-08.html"><strong>8</strong> · Cross-functional collaboration &amp; Demand Review</a>
+641	<a href="buoi-09.html"><strong>9</strong> · From forecast to inventory and S&amp;OP</a>
+642	<a href="buoi-10.html"><strong>10</strong> · S&amp;OP meeting simulation &amp; handover</a>
+643	Capstone &amp; presentation scores
+644	Individual capstone (0–100)
+645	Group S&amp;OP presentation (0–100)
+646	Score breakdown
+647	Recorded
+648	Achievement
+649	Points earned
+650	Exit tickets count the best 8 of 9 sessions. This is an estimate for your own tracking — official grades are published by the instructor.
+651	Capstone self-check · <span data-capcount=""></span>
+652	@attended session 1
+653	@slides session 1
+654	@excel session 1
+655	@lab session 1
+656	@HW1 submitted
+657	@Exit ticket session 1
+658	@HW1 score
+659	@attended session 2
+660	@slides session 2
+661	@excel session 2
+662	@lab session 2
+663	@HW2 submitted
+664	@Exit ticket session 2
+665	@HW2 score
+666	@attended session 3
+667	@slides session 3
+668	@excel session 3
+669	@lab session 3
+670	@HW3 submitted
+671	@Exit ticket session 3
+672	@HW3 score
+673	@attended session 4
+674	@slides session 4
+675	@excel session 4
+676	@lab session 4
+677	@HW4 submitted
+678	@Exit ticket session 4
+679	@HW4 score
+680	@attended session 5
+681	@slides session 5
+682	@excel session 5
+683	@lab session 5
+684	@HW5 submitted
+685	@Exit ticket session 5
+686	@HW5 score
+687	@attended session 6
+688	@slides session 6
+689	@excel session 6
+690	@lab session 6
+691	@HW6 submitted
+692	@Exit ticket session 6
+693	@HW6 score
+694	@attended session 7
+695	@slides session 7
+696	@excel session 7
+697	@lab session 7
+698	@HW7 submitted
+699	@Exit ticket session 7
+700	@HW7 score
+701	@attended session 8
+702	@slides session 8
+703	@excel session 8
+704	@lab session 8
+705	@HW8 submitted
+706	@Exit ticket session 8
+707	@HW8 score
+708	@attended session 9
+709	@slides session 9
+710	@excel session 9
+711	@lab session 9
+712	@HW9 submitted
+713	@Exit ticket session 9
+714	@attended session 10
+715	@slides session 10
+716	@excel session 10
+717	@lab session 10
+718	@Capstone submitted
+719	Library · ERX Demand Planning
+720	Course text, documents and data
+721	Everything learners need in one place — read in the browser or download. Documents are currently in Vietnamese.
+722	Course text (Lecture Notes)
+723	The main reading, 22 chapters. <strong>Part I (Chapters 1–10)</strong> follows the 10 sessions, with in-depth sections (Bullwhip, the Pegels matrix, ABC × XYZ) and “Advanced extensions” for material there is no time to cover in class. <strong>Part II (Chapters 11–19)</strong> covers advanced topics for self-study: probabilistic forecasting, ETS/ARIMA, hierarchical forecasting, machine learning, new products, causal effects of promotions, demand sensing, advanced inventory, process and maturity. <strong>Part III (Chapters 20–22)</strong>: 11 company case studies, enterprise software and trends to 2030, automated reporting with Excel VBA · Power BI · AI. Every example uses the Mekong Bloom Foods case, with figures, code, review questions and suggested answers.
+724	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=1&amp;t=Lecture%20Notes%20(Vietnamese)">Read from the start (Vietnamese)</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Lecture_Notes.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Lecture_Notes.docx">⤓ Word</a>
+725	Chapter
+726	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=9&amp;t=Chapter%201%20%C2%B7%20Why%20forecast%20demand%20%26%20forecasting%20hierarchy">Why forecast demand &amp; forecasting hierarchy</a>
+727	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=17&amp;t=Chapter%202%20%C2%B7%20Understanding%20and%20cleaning%20demand%20data">Understanding and cleaning demand data</a>
+728	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=23&amp;t=Chapter%203%20%C2%B7%20Your%20first%20forecast%20and%20measuring%20error">Your first forecast and measuring error</a>
+729	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=28&amp;t=Chapter%204%20%C2%B7%20Exponential%20Smoothing%20%26%20rolling%20forecasts">Exponential Smoothing &amp; rolling forecasts</a>
+730	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=33&amp;t=Chapter%205%20%C2%B7%20Seasonality%20%26%20the%20Lunar%20New%20Year%20effect">Seasonality &amp; the Lunar New Year (Tết) effect</a>
+731	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=42&amp;t=Chapter%206%20%C2%B7%20Regression%2C%20price%20and%20promotions">Regression, price and promotions</a>
+732	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=46&amp;t=Chapter%207%20%C2%B7%20Choosing%20models%20by%20product%20group">Choosing models by product group</a>
+733	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=53&amp;t=Chapter%208%20%C2%B7%20Cross-functional%20collaboration%20%26%20Demand%20Review">Cross-functional collaboration &amp; Demand Review</a>
+734	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=58&amp;t=Chapter%209%20%C2%B7%20From%20forecast%20to%20inventory%20and%20S%26OP">From forecast to inventory and S&amp;OP</a>
+735	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=63&amp;t=Chapter%2010%20%C2%B7%20The%20monthly%20forecasting%20cycle%2C%20S%26OP%20presentation%20and%20handover">The monthly forecasting cycle, S&amp;OP presentation and handover</a>
+736	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=68&amp;t=Chapter%2011%20%C2%B7%20Probabilistic%20forecasts%2C%20prediction%20intervals%20and%20decisions">Probabilistic forecasts, prediction intervals and decisions</a>
+737	<em>Advanced</em>
+738	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=72&amp;t=Chapter%2012%20%C2%B7%20ETS%20state%20space%20models%20and%20ARIMA%2FSARIMA">ETS state space models and ARIMA/SARIMA</a>
+739	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=76&amp;t=Chapter%2013%20%C2%B7%20Hierarchical%20forecasting%20and%20reconciliation">Hierarchical forecasting and reconciliation</a>
+740	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=79&amp;t=Chapter%2014%20%C2%B7%20Machine%20learning%20for%20demand%20forecasting">Machine learning for demand forecasting</a>
+741	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=82&amp;t=Chapter%2015%20%C2%B7%20New%20product%20forecasting%20and%20the%20product%20life%20cycle">New product forecasting and the product life cycle</a>
+742	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=85&amp;t=Chapter%2016%20%C2%B7%20Price%2C%20promotions%20and%20causal%20effects">Price, promotions and causal effects</a>
+743	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=88&amp;t=Chapter%2017%20%C2%B7%20Demand%20sensing%20and%20short-term%20forecasting">Demand sensing and short-term forecasting</a>
+744	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=91&amp;t=Chapter%2018%20%C2%B7%20Advanced%20inventory%20for%20the%20Demand%20Planner">Advanced inventory for the Demand Planner</a>
+745	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=94&amp;t=Chapter%2019%20%C2%B7%20Process%2C%20organisation%2C%20technology%20and%20maturity">Process, organisation, technology and maturity</a>
+746	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=99&amp;t=Chapter%2020%20%C2%B7%20Company%20case%20studies%3A%20learning%20from%20success%20and%20failure">Company case studies: learning from success and failure</a>
+747	<em>Practice</em>
+748	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=108&amp;t=Chapter%2021%20%C2%B7%20Enterprise%20software%20and%20the%20future%20of%20Demand%20Planning">Enterprise software and the future of Demand Planning</a>
+749	<a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Chapter%2022%20%C2%B7%20Automated%20forecast%20reporting%20with%20Excel%20VBA%2C%20Power%20BI%20and%20AI">Automated forecast reporting with Excel VBA, Power BI and AI</a>

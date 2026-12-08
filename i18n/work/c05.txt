@@ -1,0 +1,122 @@
+750	[thu-vien.html]	Python cơ bản cho Demand Planner
+751	[thu-vien.html]	Tùy chọn — giáo trình 10 chương kèm 9 notebook Jupyter chạy được ngay trên dữ liệu MBF (bản học viên và bản lời giải). Dùng được trên Google Colab, không cần cài đặt.
+752	[thu-vien.html]	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=1&amp;t=Python%20c%C6%A1%20b%E1%BA%A3n">Đọc giáo trình</a><a class="btn sm" download="" href="files/data/Python_Co_Ban_Notebooks.zip">⤓ Notebook + dữ liệu (.zip)</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Python_Co_Ban.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Python_Co_Ban.docx">⤓ Word</a>
+753	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=4&amp;t=C%C3%A0i%20%C4%91%E1%BA%B7t%20v%C3%A0%20c%C3%A1ch%20d%C3%B9ng%20notebook">Cài đặt và cách dùng notebook</a>
+754	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=6&amp;t=Python%20c%C4%83n%20b%E1%BA%A3n%20qua%20v%C3%AD%20d%E1%BB%A5%20Demand%20Planning">Python căn bản qua ví dụ Demand Planning</a>
+755	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=10&amp;t=pandas%3A%20%C4%91%E1%BB%8Dc%2C%20l%E1%BB%8Dc%2C%20g%E1%BB%99p%20d%E1%BB%AF%20li%E1%BB%87u%20MBF">pandas: đọc, lọc, gộp dữ liệu MBF</a>
+756	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=15&amp;t=V%E1%BA%BD%20bi%E1%BB%83u%20%C4%91%E1%BB%93%20nhu%20c%E1%BA%A7u%20v%E1%BB%9Bi%20matplotlib">Vẽ biểu đồ nhu cầu với matplotlib</a>
+757	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=18&amp;t=L%C3%A0m%20s%E1%BA%A1ch%20d%E1%BB%AF%20li%E1%BB%87u%20nhu%20c%E1%BA%A7u">Làm sạch dữ liệu nhu cầu</a>
+758	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=21&amp;t=D%E1%BB%B1%20b%C3%A1o%20m%E1%BB%91c%20v%C3%A0%20%C4%91o%20sai%20s%E1%BB%91">Dự báo mốc và đo sai số</a>
+759	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=24&amp;t=SES%2C%20Holt%20v%C3%A0%20d%E1%BB%B1%20b%C3%A1o%20cu%E1%BB%91n%20chi%E1%BA%BFu">SES, Holt và dự báo cuốn chiếu</a>
+760	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=26&amp;t=M%C3%B9a%20v%E1%BB%A5%2C%20T%E1%BA%BFt%20v%C3%A0%20h%E1%BB%93i%20quy%20khuy%E1%BA%BFn%20m%C3%A3i">Mùa vụ, Tết và hồi quy khuyến mãi</a>
+761	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=29&amp;t=Danh%20m%E1%BB%A5c%2C%20FVA%20v%C3%A0%20t%E1%BB%93n%20kho%20an%20to%C3%A0n">Danh mục, FVA và tồn kho an toàn</a>
+762	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=32&amp;t=D%C3%B9ng%20AI%20h%E1%BB%97%20tr%E1%BB%A3%20vi%E1%BA%BFt%20code%20%E2%80%94%20an%20to%C3%A0n%20v%C3%A0%20ki%E1%BB%83m%20ch%E1%BB%A9ng">Dùng AI hỗ trợ viết code — an toàn và kiểm chứng</a>
+763	[thu-vien.html]	Bộ công cụ báo cáo tự động (Chương 22)
+764	[thu-vien.html]	Workbook Excel tự tính KPI dự báo (WMAPE, Bias, FVA, Tracking Signal), 3 module VBA (nạp dữ liệu, ngoại lệ, nhận xét, AI, xuất PDF), bộ Power BI (dữ liệu star schema, Power Query, DAX, theme, prompt Copilot) và script Python — cùng cho một bộ số liệu tháng 2026-09.
+765	[thu-vien.html]	<a class="btn sm primary" download="" href="files/data/ERX_Automation_Kit.zip">⤓ Tải bộ công cụ (.zip)</a><a class="btn sm" href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Ch%C6%B0%C6%A1ng%2022%20%C2%B7%20B%C3%A1o%20c%C3%A1o%20d%E1%BB%B1%20b%C3%A1o%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20v%E1%BB%9Bi%20Excel%20VBA%2C%20Power%20BI%20v%C3%A0%20AI">Đọc Chương 22</a>
+766	[thu-vien.html]	Lecture Notes gốc của ERX (đọc mở rộng)
+767	[thu-vien.html]	Giáo trình nền của ERX (94 trang), dùng để đọc sâu thêm. Bấm tên chương để mở đúng trang trong trình đọc.
+768	[thu-vien.html]	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=1&amp;t=ERX%20Lecture%20Notes">Đọc từ đầu</a><a class="btn sm" download="" href="files/docs/ERX_Lecture_Notes.pdf">⤓ PDF</a>
+769	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=7&amp;t=%C4%90%E1%BB%8Dc%20h%C3%ACnh%20d%E1%BA%A1ng%20nhu%20c%E1%BA%A7u">Đọc hình dạng nhu cầu</a>
+770	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=18&amp;t=%C4%90o%20l%C6%B0%E1%BB%9Dng%20%C4%91%E1%BB%99%20ch%C3%ADnh%20x%C3%A1c">Đo lường độ chính xác</a>
+771	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=50&amp;t=T%E1%BB%AB%20forecast%20%C4%91%E1%BA%BFn%20quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20v%E1%BA%ADn%20h%C3%A0nh">Từ forecast đến quyết định vận hành</a>
+772	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=73&amp;t=Ki%E1%BB%83m%20tra%20qu%C3%A1%20kh%E1%BB%9Bp%20v%C3%A0%20%C3%B4n%20t%E1%BA%ADp">Kiểm tra quá khớp và ôn tập</a>
+773	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=81&amp;t=X%E1%BB%AD%20l%C3%BD%20d%E1%BB%AF%20li%E1%BB%87u%20kh%C3%B3%20trong%20th%E1%BB%B1c%20t%E1%BA%BF">Xử lý dữ liệu khó trong thực tế</a>
+774	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=85&amp;t=Tr%C3%ACnh%20b%C3%A0y%20k%E1%BA%BFt%20qu%E1%BA%A3%20forecast%20hi%E1%BB%87u%20qu%E1%BA%A3">Trình bày kết quả forecast hiệu quả</a>
+775	[thu-vien.html]	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=89&amp;t=Framework%20t%E1%BB%95ng%20h%E1%BB%A3p%20v%C3%A0%20b%E1%BA%A3ng%20c%C3%B4ng%20th%E1%BB%A9c">Framework tổng hợp và bảng công thức</a>
+776	[thu-vien.html]	9 tình huống tự luyện tập (không chấm điểm), mỗi case gắn với một buổi học.
+777	[thu-vien.html]	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Đọc trực tuyến</a><a class="btn sm" download="" href="files/docs/ERX_Case_Studies.pdf">⤓ PDF</a>
+778	[thu-vien.html]	Tên
+779	[thu-vien.html]	Dùng ở
+780	[thu-vien.html]	Bốn SKU và bốn quyết định khác nhau
+781	[thu-vien.html]	Dự báo chính xác hơn nhưng tốn tiền hơn
+782	[thu-vien.html]	Làm mượt nhu cầu và đặt chỗ xe trước cao điểm
+783	[thu-vien.html]	Buổi 4, 5
+784	[thu-vien.html]	Dự báo sửa chữa và số kỹ thuật viên cần chuẩn bị
+785	[thu-vien.html]	Khuyến mãi tăng doanh số nhưng có tăng lợi nhuận
+786	[thu-vien.html]	Cuộc họp S&amp;OP khi forecast đi vào kế hoạch sản xuất
+787	[thu-vien.html]	Buổi 8, 10
+788	[thu-vien.html]	Mô hình thắng vì dự báo giỏi hay vì nhìn trước đáp án
+789	[thu-vien.html]	Buổi 3, 7
+790	[thu-vien.html]	ERP báo nhu cầu giảm nhưng khách vẫn đang chờ hàng
+791	[thu-vien.html]	Nhà cung cấp giá cao hơn có thể là lựa chọn tốt hơn
+792	[thu-vien.html]	Manual Python gốc &amp; thư viện dpkit
+793	[thu-vien.html]	Manual Python gốc của ERX và thư viện dpkit (giống hệt Lab) cho người muốn tự động hóa.
+794	[thu-vien.html]	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Manual_Python.pdf&amp;t=Manual%20Python%20C%C6%A1%20B%E1%BA%A3n">Đọc Manual Python</a><a class="btn sm" download="" href="files/docs/ERX_Manual_Python.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/data/dpkit_python.zip">⤓ dpkit (Python)</a>
+795	[thu-vien.html]	Tài liệu khóa học
+796	[thu-vien.html]	Tài liệu
+797	[thu-vien.html]	Tải về
+798	[thu-vien.html]	<strong>Sổ tay khóa học</strong> — chuẩn đầu ra, đánh giá, học liệu
+799	[thu-vien.html]	<strong>Bài tập về nhà</strong> BT1–BT9 + tiêu chí chấm
+800	[thu-vien.html]	Slide 10 buổi
+801	[thu-vien.html]	Tải
+802	[thu-vien.html]	<strong>Buổi 1</strong>
+803	[thu-vien.html]	<a href="buoi-01.html">Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</a>
+804	[thu-vien.html]	<strong>Buổi 2</strong>
+805	[thu-vien.html]	<a href="buoi-02.html">Hiểu và làm sạch dữ liệu nhu cầu</a>
+806	[thu-vien.html]	<strong>Buổi 3</strong>
+807	[thu-vien.html]	<a href="buoi-03.html">Dự báo đầu tiên và đo sai số</a>
+808	[thu-vien.html]	<strong>Buổi 4</strong>
+809	[thu-vien.html]	<a href="buoi-04.html">Exponential Smoothing &amp; dự báo cuốn chiếu</a>
+810	[thu-vien.html]	<strong>Buổi 5</strong>
+811	[thu-vien.html]	<a href="buoi-05.html">Mùa vụ &amp; hiệu ứng Tết âm lịch</a>
+812	[thu-vien.html]	<strong>Buổi 6</strong>
+813	[thu-vien.html]	<a href="buoi-06.html">Hồi quy, giá và khuyến mãi</a>
+814	[thu-vien.html]	<strong>Buổi 7</strong>
+815	[thu-vien.html]	<a href="buoi-07.html">Chọn mô hình theo nhóm sản phẩm</a>
+816	[thu-vien.html]	<strong>Buổi 8</strong>
+817	[thu-vien.html]	<a href="buoi-08.html">Phối hợp phòng ban &amp; Demand Review</a>
+818	[thu-vien.html]	<strong>Buổi 9</strong>
+819	[thu-vien.html]	<a href="buoi-09.html">Từ dự báo đến tồn kho và S&amp;OP</a>
+820	[thu-vien.html]	<strong>Buổi 10</strong>
+821	[thu-vien.html]	<a href="buoi-10.html">Mô phỏng họp S&amp;OP &amp; bàn giao</a>
+822	[thu-vien.html]	File thực hành Excel
+823	[thu-vien.html]	Làm ở các ô màu vàng. Bản đáp án giảng viên phát sau mỗi buổi.
+824	[thu-vien.html]	<a download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">Tải</a>
+825	[thu-vien.html]	<a download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">Tải</a>
+826	[thu-vien.html]	<a download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">Tải</a>
+827	[thu-vien.html]	<a download="" href="files/excel/B04_SES_Holt_Student.xlsx">Tải</a>
+828	[thu-vien.html]	<a download="" href="files/excel/B05_MuaVu_Tet_Student.xlsx">Tải</a>
+829	[thu-vien.html]	<a download="" href="files/excel/B06_HoiQuy_KhuyenMai_Student.xlsx">Tải</a>
+830	[thu-vien.html]	<a download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">Tải</a>
+831	[thu-vien.html]	<a download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">Tải</a>
+832	[thu-vien.html]	<a download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">Tải</a>
+833	[thu-vien.html]	<a download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">Tải</a>
+834	[thu-vien.html]	<a download="" href="files/excel/Capstone_Template.xlsx">Tải</a>
+835	[thu-vien.html]	Dữ liệu case Mekong Bloom Foods
+836	[thu-vien.html]	13 bảng CSV (36 tháng 10/2023–09/2026, 46 chuỗi SKU × kênh). <a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Tải bộ dữ liệu (.zip)</a>
+837	[thu-vien.html]	Từ điển dữ liệu
+838	[thu-vien.html]	Bảng
+839	[thu-vien.html]	Trường
+840	[thu-vien.html]	Ý nghĩa
+841	[thu-vien.html]	Đơn vị
+842	[thu-vien.html]	Ghi chú
+843	[thu-vien.html]	Mã hàng (mã ERP)
+844	[thu-vien.html]	S06 và S06N là cùng một hàng kế hoạch (đổi mã)
+845	[thu-vien.html]	Mã hàng kế hoạch dùng để nối lịch sử
+846	[thu-vien.html]	Dùng cột này để ghép S06+S06N
+847	[thu-vien.html]	Đơn vị kế hoạch
+848	[thu-vien.html]	Mọi số lượng trong sales_history tính theo đơn vị này
+849	[thu-vien.html]	Số đơn vị bán lẻ/thùng
+850	[thu-vien.html]	gói/ly/chai/hộp
+851	[thu-vien.html]	Dùng để phát hiện lỗi đơn vị
+852	[thu-vien.html]	Giá bán NPP / giá vốn
+853	[thu-vien.html]	nghìn đồng/đơn vị kế hoạch
+854	[thu-vien.html]	Dùng cho quy đổi sản lượng → giá trị
+855	[thu-vien.html]	Hạn sử dụng
+856	[thu-vien.html]	ngày
+857	[thu-vien.html]	Thời gian bổ sung (sản xuất/nhập)
+858	[thu-vien.html]	tuần
+859	[thu-vien.html]	Dùng cho Safety Stock
+860	[thu-vien.html]	Lượng đặt/sản xuất tối thiểu
+861	[thu-vien.html]	đơn vị kế hoạch
+862	[thu-vien.html]	Tháng (YYYY-MM)
+863	[thu-vien.html]	36 tháng: 2023-10 → 2026-09
+864	[thu-vien.html]	Kênh
+865	[thu-vien.html]	GT = truyền thống (gồm HoReCa/B2B); MT = siêu thị, chuỗi
+866	[thu-vien.html]	Số lượng đặt hàng
+867	[thu-vien.html]	MT: PO của chuỗi, ghi đủ cả khi hết hàng. GT: NPP không ghi đơn bị từ chối
+868	[thu-vien.html]	Số lượng xuất kho
+869	[thu-vien.html]	Bị giới hạn bởi tồn kho; có đẩy hàng cuối quý ở GT
+870	[thu-vien.html]	Hàng trả về ghi nhận trong tháng
+871	[thu-vien.html]	Đây là số 'doanh số' trên báo cáo tài chính — KHÔNG phải nhu cầu

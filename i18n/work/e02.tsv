@@ -1,0 +1,144 @@
+312	2 days before Session 8
+313	1-page proposal + sheet Bai5
+314	Next
+315	The instructor approves your portfolio before Session 8
+316	Complete sheet Bai5_DeXuatCapstone: 6 series, ABC/XYZ, demand shape, data issues, ≥ 2 candidate methods
+317	A 3-week plan: what, when, using Excel/Lab/Python
+318	3 questions you need to ask Sales/Marketing/Supply (used in the Session 8 game)
+319	Learners using company data: submit an anonymised data description for approval
+320	ABC/XYZ and shapes correct; ≥ 2 candidate methods per series with reasons; data issues listed; a feasible 3-week plan; sharp questions for each department
+321	Complete proposal; sensible reasoning
+322	Candidate methods missing or a vague plan
+323	Not enough to start (gate: Revise)
+324	Lab · the Session 7 page lets you quickly check results before filling in Excel.
+325	The B07 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+326	After Session 8 · Cross-functional collaboration &amp; Demand Review
+327	Turn the statistical forecast into an evidence-based consensus number, as after a Demand Review meeting.
+328	2 days before Session 9
+329	Capstone_Template (sheets 04–05) + minutes
+330	Lab Session 10 lets you test-run the whole cycle
+331	Complete the 12-month statistical forecast (sheet 04) with the method chosen out of sample
+332	Add evidence-based adjustments (approved promotions, Tết, events) — one row per adjustment in sheet 05
+333	Write half a page of 'Demand Review minutes' for your portfolio: agreed number, assumptions, risks
+334	Compute FVA for your portfolio if you use the provided forecast_history data
+335	Full 12-month forecast; every adjustment has an assumption code, source and owner; minutes state the agreed number, assumptions and risks; uncertain orders are not added
+336	Complete; clear minutes
+337	Adjustments lack sources or the minutes are generic
+338	Gut-feel adjustments, not recorded
+339	Lab · the Session 8 page lets you quickly check results before filling in Excel.
+340	The B08 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+341	After Session 9 · From forecast to inventory and S&amp;OP
+342	Finish the capstone: inventory, handover and the S&amp;OP page.
+343	48 hours before Session 10 (final capstone)
+344	≈ 4–6 hours
+345	Workbook + report + slides
+346	Lab Session 10 test-runs the whole cycle
+347	Sheet 06: out-of-sample error σ, lead time, service level, SS and ROP for the 6 series
+348	Sheet 07: check the Production Planning handover file has all 72 rows of unconstrained numbers
+349	Sheet 08: a 1-page S&amp;OP summary — 12-month revenue, 3 risks/opportunities, decisions to be made
+350	Finish the 6–8 page report and the 8-minute slides for Session 10
+351	HW9 is the final capstone submission — graded on the 6 criteria in the Capstone Brief (section 5). Use sheet 09_TuKiemTra before submitting.
+352	Lab · the Session 9 page lets you quickly check results before filling in Excel.
+353	The B09 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+354	After the course · 30–60–90 day plan (not graded)
+355	An optional exercise to take the forecasting cycle back to your company; share it with the ERX alumni group after 90 days.
+356	30 days: measure current WMAPE, Bias and FVA for the 20 largest items (using the Lab or dpkit)
+357	60 days: standardise the data adjustment log and the assumption log; run one Demand Review cycle with an agenda
+358	90 days: an ABC/XYZ forecasting policy; safety stock from error σ; a 5-KPI report for S&amp;OP
+359	Share your results with the ERX alumni group after 90 days
+360	On this page
+361	@HW1 submitted
+362	@HW2 submitted
+363	@HW3 submitted
+364	@HW4 submitted
+365	@HW5 submitted
+366	@HW6 submitted
+367	@HW7 submitted
+368	@HW8 submitted
+369	@HW9 submitted
+370	Grading criteria · ERX Demand Planning
+371	Grading criteria
+372	Every assessment component directly measures the learning outcomes; small assignments build up into the final product.
+373	Grade structure
+374	Component
+375	Format
+376	8 assignments × 0–4 scale, equal weights (3.75% each). Each one is a capstone milestone. HW7 adds a Pass/Revise approval gate.
+377	A 5-question exit ticket at the end of each session (S1–S9) + contribution in breakout rooms, games and role-plays. Best 8 of 9 sessions count.
+378	The Capstone_Template workbook + a 6–8 page report (+ HW9 is the final version). Due 48 hours before Session 10.
+379	An 8-minute presentation + 4 minutes of Q&amp;A in front of a panel, including handling a surprise event card.
+380	<span class="small">Your estimated grade (from the progress tracker):</span><span class="big" data-grade-est="">—</span><span class="badge" data-grade-band="">—</span><a class="btn sm" href="tien-do.html#diem">Update scores</a>
+381	Classification
+382	Total score (out of 100)
+383	Distinction
+384	Merit
+385	Pass
+386	Fail
+387	A certificate of completion requires a total ≥ 50 <strong>and</strong> an individual capstone ≥ 40 <strong>and</strong> attendance at ≥ 8 of 10 sessions.
+388	Homework scores: the 0–4 scale converts to 100 as score/4 × 100.
+389	A failed capstone may be resubmitted once within 14 days; the maximum resubmission score is 50.
+390	Level 3 means “can handle familiar situations independently and explain why” — the course target for every skill.
+391	Homework HW1–HW8 (30%)
+392	3.75% each. The table below summarises levels 4 and 2; all 5 levels are on the <a href="bai-tap.html">Assignments page</a>. HW9 is the final capstone.
+393	Level 4 · Excellent
+394	Level 2 · Pass
+395	<a href="bai-tap.html#bt1"><strong>HW1</strong></a><br/><span class="small muted">The forecasting map of my portfolio</span>
+396	<a href="bai-tap.html#bt2"><strong>HW2</strong></a><br/><span class="small muted">Cleaning my portfolio</span>
+397	<a href="bai-tap.html#bt3"><strong>HW3</strong></a><br/><span class="small muted">Benchmarks for my portfolio</span>
+398	<a href="bai-tap.html#bt4"><strong>HW4</strong></a><br/><span class="small muted">Exponential smoothing for my portfolio</span>
+399	<a href="bai-tap.html#bt5"><strong>HW5</strong></a><br/><span class="small muted">Seasonality &amp; Tết in my portfolio</span>
+400	<a href="bai-tap.html#bt6"><strong>HW6</strong></a><br/><span class="small muted">Promotions in my portfolio</span>
+401	<a href="bai-tap.html#bt7"><strong>HW7</strong></a><br/><span class="small muted">Capstone proposal</span>
+402	<a href="bai-tap.html#bt8"><strong>HW8</strong></a><br/><span class="small muted">The consensus number for my portfolio</span>
+403	Individual capstone (45%)
+404	Each criterion is scored 0–4. Capstone score = Σ(weight × level)/4 × 100.
+405	Criterion
+406	1. Data &amp; cleaning
+407	Finds all issues in the portfolio, treats them by the right rules (real events kept, MT uses POs, GT prefers sell-out…), full log; reasoned comparison with demand_clean
+408	Finds and treats most issues correctly; clear log; one small gap
+409	Fixes the obvious errors; log present but lacks reasons; misses 1–2 issues
+410	Uses uncleaned data or overwrites raw numbers without a record
+411	2. Model evaluation &amp; selection
+412	≥ 3 methods per series including benchmarks; parameters chosen on train; correctly evaluated on 6 test months; uses WMAPE + Bias + MASE; choices justified by demand shape and portfolio policy; checks by lag
+413	Enough methods and correct out-of-sample evaluation; sensible model-selection reasoning
+414	Compares methods but lacks benchmarks or uses unsuitable metrics (e.g. MAPE for intermittent series)
+415	Chooses models on in-sample error, or uses test data to optimise
+416	3. Business information &amp; assumptions
+417	Tết 2027 handled correctly for Tết-sensitive items; approved promotions use model-based uplift (not Marketing's expectation); each adjustment has an assumption code, source and owner; risks stated
+418	Evidence-based adjustments with a log; one point not yet quantified
+419	Adjustments made but not quantified or missing sources
+420	Gut-feel adjustments, not recorded
+421	4. Inventory &amp; operations
+422	σ is out-of-sample error; SS and ROP in the right units; service level justified by ABC/XYZ and money; identifies in-month and shelf-life warnings relevant to the portfolio
+423	SS and ROP correct, with a justified service level
+424	SS computed but using demand σ or lead time in the wrong units
+425	Missing or fundamentally wrong
+426	5. Handover &amp; S&amp;OP
+427	Handover file has all 72 rows, unconstrained by capacity, consistent with sheets 04/06; the S&amp;OP page shows revenue, 3 quantified risks/opportunities and clear decisions to be made
+428	Correct handover; S&amp;OP page complete and mostly quantified
+429	Handover missing columns/rows or mixes demand with capacity; generic S&amp;OP
+430	No handover or S&amp;OP
+431	6. Report &amp; communication
+432	Inverted pyramid: conclusion + decision on page one; clear, correct charts; business language; deep reflection (what you would do differently, limitations); sources cited and AI use declared
+433	Clear structure, correct charts, includes reflection
+434	Readable but long-winded, conclusion at the end, hard-to-read charts
+435	No structure; does not answer the business question
+436	Group S&amp;OP presentation (15%)
+437	8-minute presentation + 4 minutes of Q&amp;A in front of a panel; a surprise event card is revealed when the group starts. Each criterion 0–4.
+438	Key message &amp; structure
+439	Quality of numbers &amp; assumptions
+440	Handling the surprise event
+441	Trade-offs &amp; recommended decision
+442	Answering the panel
+443	A 5-question exit ticket at the end of Sessions 1–9 together with contribution in breakout rooms, games and role-plays. Best 8 of 9 sessions count.
+444	Submission rules, integrity and AI
+445	Up to 24 hours late: minus 1 level. After 24 hours: 0 points but you still get feedback.
+446	Homework and the capstone are individual work; cite sources in Harvard style.
+447	Do not optimise parameters on test data or “peek” at future data — the “Model evaluation” criterion is capped at 1/4 if you do.
+448	You may use AI to ask about concepts, suggest formulas, write code or polish wording — <strong>declare it in one line</strong> at the end of the report and verify every number yourself.
+449	Do not put real, non-anonymised company data into public AI tools.
+450	Homework HW1–HW8
+451	Group presentation
+452	Rules
+453	Capstone project · 45% + 15%
+454	A monthly forecasting cycle for Mekong Bloom Foods
+455	From raw data to a demand plan handed over to Production Planning.

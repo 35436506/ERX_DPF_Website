@@ -1,0 +1,144 @@
+312	[bai-tap.html]	2 ngày trước Buổi 8
+313	[bai-tap.html]	1 trang đề xuất + sheet Bai5
+314	[bai-tap.html]	Sau đó
+315	[bai-tap.html]	Giảng viên duyệt portfolio trước Buổi 8
+316	[bai-tap.html]	Hoàn thiện sheet Bai5_DeXuatCapstone: 6 chuỗi, ABC/XYZ, hình dạng, vấn đề dữ liệu, ≥ 2 phương pháp ứng viên
+317	[bai-tap.html]	Kế hoạch 3 tuần: việc gì, khi nào, dùng Excel/Lab/Python
+318	[bai-tap.html]	3 câu hỏi bạn cần hỏi Sales/Marketing/Supply (sẽ dùng trong game Buổi 8)
+319	[bai-tap.html]	Học viên dùng dữ liệu công ty: nộp mô tả dữ liệu đã ẩn danh để giảng viên duyệt
+320	[bai-tap.html]	ABC/XYZ và hình dạng đúng; ≥ 2 phương pháp ứng viên/chuỗi có lý do; vấn đề dữ liệu được liệt kê; kế hoạch 3 tuần khả thi; câu hỏi cho các phòng ban sắc
+321	[bai-tap.html]	Đề xuất đủ phần; lý do hợp lý
+322	[bai-tap.html]	Thiếu phương pháp ứng viên hoặc kế hoạch mơ hồ
+323	[bai-tap.html]	Không đủ để bắt đầu (cổng: Cần sửa)
+324	[bai-tap.html]	Lab · trang Buổi 7 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+325	[bai-tap.html]	File B07 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+326	[bai-tap.html]	Cuối Buổi 8 · Phối hợp phòng ban &amp; Demand Review
+327	[bai-tap.html]	Biến dự báo thống kê thành số đồng thuận có căn cứ, như sau một cuộc họp Demand Review.
+328	[bai-tap.html]	2 ngày trước Buổi 9
+329	[bai-tap.html]	Capstone_Template (sheet 04–05) + biên bản
+330	[bai-tap.html]	Lab Buổi 10 cho chạy thử cả chu kỳ
+331	[bai-tap.html]	Hoàn thành dự báo thống kê 12 tháng (sheet 04) với phương pháp đã chọn ngoài mẫu
+332	[bai-tap.html]	Thêm điều chỉnh có căn cứ (KM đã duyệt, Tết, sự kiện) — mỗi điều chỉnh một dòng ở sheet 05
+333	[bai-tap.html]	Viết 'biên bản Demand Review' 1/2 trang cho portfolio: số chốt, giả định, rủi ro
+334	[bai-tap.html]	Tính FVA cho portfolio nếu dùng dữ liệu forecast_history có sẵn
+335	[bai-tap.html]	Dự báo 12 tháng đủ; mỗi điều chỉnh có mã giả định, nguồn, người chịu trách nhiệm; biên bản nêu số chốt, giả định, rủi ro; không cộng đơn chưa chắc chắn
+336	[bai-tap.html]	Đầy đủ; biên bản rõ
+337	[bai-tap.html]	Điều chỉnh thiếu nguồn hoặc biên bản chung chung
+338	[bai-tap.html]	Điều chỉnh cảm tính, không ghi lại
+339	[bai-tap.html]	Lab · trang Buổi 8 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+340	[bai-tap.html]	File B08 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+341	[bai-tap.html]	Cuối Buổi 9 · Từ dự báo đến tồn kho và S&amp;OP
+342	[bai-tap.html]	Hoàn thiện capstone: tồn kho, bàn giao và trang S&amp;OP.
+343	[bai-tap.html]	48 giờ trước Buổi 10 (bản cuối capstone)
+344	[bai-tap.html]	≈ 4–6 giờ
+345	[bai-tap.html]	Workbook + báo cáo + slide
+346	[bai-tap.html]	Lab Buổi 10 chạy thử cả chu kỳ
+347	[bai-tap.html]	Sheet 06: σ sai số ngoài mẫu, lead time, mức phục vụ, SS và ROP cho 6 chuỗi
+348	[bai-tap.html]	Sheet 07: kiểm tra file bàn giao Production Planning đủ 72 dòng, số chưa giới hạn
+349	[bai-tap.html]	Sheet 08: tóm tắt S&amp;OP 1 trang — doanh thu 12 tháng, 3 rủi ro/cơ hội, quyết định cần chốt
+350	[bai-tap.html]	Hoàn thiện báo cáo 6–8 trang và slide 8 phút cho Buổi 10
+351	[bai-tap.html]	BT9 là bản nộp cuối của capstone — chấm theo 6 tiêu chí trong Capstone Brief (mục 5). Dùng sheet 09_TuKiemTra trước khi nộp.
+352	[bai-tap.html]	Lab · trang Buổi 9 giúp kiểm tra nhanh kết quả trước khi điền Excel.
+353	[bai-tap.html]	File B09 Solution (phát sau buổi) là mẫu cách trình bày — không phải đáp án cho portfolio của bạn.
+354	[bai-tap.html]	Sau khóa học · Kế hoạch 30–60–90 ngày (không chấm điểm)
+355	[bai-tap.html]	Bài tập tự nguyện để mang chu kỳ dự báo về công ty bạn; chia sẻ với nhóm cựu học viên ERX sau 90 ngày.
+356	[bai-tap.html]	30 ngày: đo WMAPE, Bias và FVA hiện tại cho 20 mã lớn nhất (dùng Lab hoặc dpkit)
+357	[bai-tap.html]	60 ngày: chuẩn hóa nhật ký điều chỉnh dữ liệu và nhật ký giả định; chạy 1 chu kỳ Demand Review có agenda
+358	[bai-tap.html]	90 ngày: chính sách dự báo theo ABC/XYZ; Safety Stock từ σ sai số; báo cáo 5 KPI cho S&amp;OP
+359	[bai-tap.html]	Chia sẻ kết quả với nhóm cựu học viên ERX sau 90 ngày
+360	[bai-tap.html]	Trong trang này
+361	[bai-tap.html]	@Đã nộp BT1
+362	[bai-tap.html]	@Đã nộp BT2
+363	[bai-tap.html]	@Đã nộp BT3
+364	[bai-tap.html]	@Đã nộp BT4
+365	[bai-tap.html]	@Đã nộp BT5
+366	[bai-tap.html]	@Đã nộp BT6
+367	[bai-tap.html]	@Đã nộp BT7
+368	[bai-tap.html]	@Đã nộp BT8
+369	[bai-tap.html]	@Đã nộp BT9
+370	[tieu-chi-cham.html]	Tiêu chí chấm điểm · ERX Demand Planning
+371	[tieu-chi-cham.html]	Tiêu chí chấm điểm
+372	[tieu-chi-cham.html]	Mọi thành phần đánh giá đo trực tiếp chuẩn đầu ra; các bài nhỏ dồn dần vào sản phẩm cuối.
+373	[tieu-chi-cham.html]	Cơ cấu điểm
+374	[tieu-chi-cham.html]	Thành phần
+375	[tieu-chi-cham.html]	Hình thức
+376	[tieu-chi-cham.html]	8 bài × thang 0–4, trọng số bằng nhau (3,75% mỗi bài). Mỗi bài là một mốc của capstone. BT7 thêm cổng duyệt Đạt/Cần sửa.
+377	[tieu-chi-cham.html]	Exit ticket 5 câu cuối mỗi buổi (B1–B9) + đóng góp trong phòng nhóm, game và đóng vai. Lấy 8/9 buổi tốt nhất.
+378	[tieu-chi-cham.html]	Workbook Capstone_Template + báo cáo 6–8 trang (+ BT9 là bản hoàn thiện). Nộp 48 giờ trước Buổi 10.
+379	[tieu-chi-cham.html]	8 phút trình bày + 4 phút hỏi đáp trước hội đồng, gồm xử lý phiếu sự kiện bất ngờ.
+380	[tieu-chi-cham.html]	<span class="small">Điểm ước tính của bạn (từ bảng tiến độ):</span><span class="big" data-grade-est="">—</span><span class="badge" data-grade-band="">—</span><a class="btn sm" href="tien-do.html#diem">Cập nhật điểm</a>
+381	[tieu-chi-cham.html]	Xếp loại
+382	[tieu-chi-cham.html]	Điểm tổng (thang 100)
+383	[tieu-chi-cham.html]	Xuất sắc (Distinction)
+384	[tieu-chi-cham.html]	Khá (Merit)
+385	[tieu-chi-cham.html]	Đạt (Pass)
+386	[tieu-chi-cham.html]	Chưa đạt (Fail)
+387	[tieu-chi-cham.html]	Chứng nhận hoàn thành khi tổng điểm ≥ 50 <strong>và</strong> capstone cá nhân ≥ 40 <strong>và</strong> tham dự ≥ 8/10 buổi.
+388	[tieu-chi-cham.html]	Điểm bài tập: thang 0–4 quy về 100 theo công thức điểm/4 × 100.
+389	[tieu-chi-cham.html]	Capstone chưa đạt được nộp lại một lần trong 14 ngày; điểm nộp lại tối đa 50.
+390	[tieu-chi-cham.html]	Mức 3 tương ứng “tự làm được tình huống quen thuộc và giải thích được lý do” — mục tiêu của khóa học cho mọi kỹ năng.
+391	[tieu-chi-cham.html]	Bài tập BT1–BT8 (30%)
+392	[tieu-chi-cham.html]	Mỗi bài 3,75%. Bảng dưới tóm tắt mức 4 và mức 2; đủ 5 mức ở <a href="bai-tap.html">trang Bài tập</a>. BT9 là bản hoàn thiện capstone.
+393	[tieu-chi-cham.html]	Mức 4 · Xuất sắc
+394	[tieu-chi-cham.html]	Mức 2 · Đạt
+395	[tieu-chi-cham.html]	<a href="bai-tap.html#bt1"><strong>BT1</strong></a><br/><span class="small muted">Bản đồ dự báo của portfolio của tôi</span>
+396	[tieu-chi-cham.html]	<a href="bai-tap.html#bt2"><strong>BT2</strong></a><br/><span class="small muted">Làm sạch portfolio của tôi</span>
+397	[tieu-chi-cham.html]	<a href="bai-tap.html#bt3"><strong>BT3</strong></a><br/><span class="small muted">Mốc chuẩn cho portfolio của tôi</span>
+398	[tieu-chi-cham.html]	<a href="bai-tap.html#bt4"><strong>BT4</strong></a><br/><span class="small muted">San bằng mũ cho portfolio của tôi</span>
+399	[tieu-chi-cham.html]	<a href="bai-tap.html#bt5"><strong>BT5</strong></a><br/><span class="small muted">Mùa vụ &amp; Tết trong portfolio của tôi</span>
+400	[tieu-chi-cham.html]	<a href="bai-tap.html#bt6"><strong>BT6</strong></a><br/><span class="small muted">Khuyến mãi trong portfolio của tôi</span>
+401	[tieu-chi-cham.html]	<a href="bai-tap.html#bt7"><strong>BT7</strong></a><br/><span class="small muted">Đề xuất capstone (Capstone proposal)</span>
+402	[tieu-chi-cham.html]	<a href="bai-tap.html#bt8"><strong>BT8</strong></a><br/><span class="small muted">Số đồng thuận cho portfolio của tôi</span>
+403	[tieu-chi-cham.html]	Capstone cá nhân (45%)
+404	[tieu-chi-cham.html]	Mỗi tiêu chí chấm 0–4. Điểm capstone = Σ(trọng số × mức)/4 × 100.
+405	[tieu-chi-cham.html]	Tiêu chí
+406	[tieu-chi-cham.html]	1. Dữ liệu &amp; làm sạch
+407	[tieu-chi-cham.html]	Phát hiện đủ vấn đề trong portfolio, xử lý đúng nguyên tắc (sự kiện thật giữ lại, MT dùng PO, GT ưu tiên sell-out…), nhật ký đầy đủ; so sánh có lý do với demand_clean
+408	[tieu-chi-cham.html]	Phát hiện và xử lý đúng phần lớn vấn đề; nhật ký rõ; còn 1 thiếu sót nhỏ
+409	[tieu-chi-cham.html]	Xử lý được các lỗi rõ ràng; nhật ký có nhưng thiếu lý do; bỏ sót 1–2 vấn đề
+410	[tieu-chi-cham.html]	Dùng dữ liệu không làm sạch hoặc sửa đè số gốc không ghi lại
+411	[tieu-chi-cham.html]	2. Đánh giá &amp; chọn mô hình
+412	[tieu-chi-cham.html]	≥ 3 phương pháp/chuỗi gồm mốc; tham số chọn trên train; chấm đúng 6 tháng test; dùng WMAPE + Bias + MASE; lựa chọn hợp lý theo hình dạng nhu cầu và chính sách danh mục; có kiểm tra theo lag
+413	[tieu-chi-cham.html]	Đủ phương pháp và đánh giá ngoài mẫu đúng; lập luận chọn mô hình hợp lý
+414	[tieu-chi-cham.html]	Có so sánh nhưng thiếu mốc hoặc thước đo chưa phù hợp (ví dụ MAPE cho chuỗi gián đoạn)
+415	[tieu-chi-cham.html]	Chọn mô hình theo sai số trong mẫu, hoặc dùng dữ liệu test để tối ưu
+416	[tieu-chi-cham.html]	3. Thông tin kinh doanh &amp; giả định
+417	[tieu-chi-cham.html]	Tết 2027 xử lý đúng cho mã nhạy Tết; khuyến mãi đã duyệt có uplift từ mô hình (không lấy kỳ vọng Marketing); mỗi điều chỉnh có mã giả định, nguồn, người chịu trách nhiệm; nêu rủi ro
+418	[tieu-chi-cham.html]	Điều chỉnh có căn cứ và nhật ký; còn 1 điểm chưa định lượng
+419	[tieu-chi-cham.html]	Có điều chỉnh nhưng chưa định lượng hoặc thiếu nguồn
+420	[tieu-chi-cham.html]	Điều chỉnh theo cảm tính, không ghi lại
+421	[tieu-chi-cham.html]	4. Tồn kho &amp; vận hành
+422	[tieu-chi-cham.html]	σ là sai số ngoài mẫu; SS, ROP đúng đơn vị; mức phục vụ biện luận theo ABC/XYZ và tiền; nhận diện cảnh báo trong tháng/hạn dùng liên quan đến portfolio
+423	[tieu-chi-cham.html]	SS và ROP đúng, có biện luận mức phục vụ
+424	[tieu-chi-cham.html]	Tính được SS nhưng dùng σ nhu cầu hoặc lead time sai đơn vị
+425	[tieu-chi-cham.html]	Không có hoặc sai cơ bản
+426	[tieu-chi-cham.html]	5. Bàn giao &amp; S&amp;OP
+427	[tieu-chi-cham.html]	File bàn giao đủ 72 dòng, chưa giới hạn năng lực, khớp sheet 04/06; trang S&amp;OP có doanh thu, 3 rủi ro/cơ hội định lượng, quyết định cần chốt rõ ràng
+428	[tieu-chi-cham.html]	Bàn giao đúng; trang S&amp;OP đủ ý, định lượng được phần lớn
+429	[tieu-chi-cham.html]	Bàn giao thiếu cột/dòng hoặc trộn nhu cầu với năng lực; S&amp;OP chung chung
+430	[tieu-chi-cham.html]	Không có bàn giao hoặc S&amp;OP
+431	[tieu-chi-cham.html]	6. Báo cáo &amp; truyền đạt
+432	[tieu-chi-cham.html]	Kim tự tháp ngược: kết luận + quyết định ở trang đầu; biểu đồ rõ, đúng; ngôn ngữ kinh doanh; phần phản tư sâu (điều sẽ làm khác, giới hạn); trích nguồn và khai báo AI
+433	[tieu-chi-cham.html]	Cấu trúc rõ, biểu đồ đúng, có phản tư
+434	[tieu-chi-cham.html]	Đọc được nhưng dài dòng, kết luận nằm cuối, biểu đồ khó đọc
+435	[tieu-chi-cham.html]	Thiếu cấu trúc; không trả lời câu hỏi kinh doanh
+436	[tieu-chi-cham.html]	Trình bày S&amp;OP nhóm (15%)
+437	[tieu-chi-cham.html]	8 phút trình bày + 4 phút hỏi đáp trước hội đồng; một phiếu sự kiện bất ngờ được công bố khi nhóm bắt đầu. Mỗi tiêu chí 0–4.
+438	[tieu-chi-cham.html]	Thông điệp chính &amp; cấu trúc
+439	[tieu-chi-cham.html]	Chất lượng con số &amp; giả định
+440	[tieu-chi-cham.html]	Xử lý sự kiện bất ngờ
+441	[tieu-chi-cham.html]	Đánh đổi &amp; đề xuất quyết định
+442	[tieu-chi-cham.html]	Trả lời hội đồng
+443	[tieu-chi-cham.html]	Exit ticket 5 câu cuối Buổi 1–9 cùng đóng góp trong phòng nhóm, game và đóng vai. Lấy 8/9 buổi tốt nhất.
+444	[tieu-chi-cham.html]	Quy định nộp bài, liêm chính và AI
+445	[tieu-chi-cham.html]	Nộp muộn đến 24 giờ: trừ 1 mức. Sau 24 giờ: 0 điểm nhưng vẫn được nhận xét.
+446	[tieu-chi-cham.html]	Bài tập và capstone là bài cá nhân; trích nguồn kiểu Harvard.
+447	[tieu-chi-cham.html]	Không tối ưu tham số trên dữ liệu test, không “nhìn trước” dữ liệu tương lai — tiêu chí “Đánh giá mô hình” tối đa 1/4 nếu vi phạm.
+448	[tieu-chi-cham.html]	Được dùng AI để hỏi khái niệm, gợi ý công thức, viết code, chỉnh câu chữ — <strong>khai báo một dòng</strong> ở cuối báo cáo và tự kiểm chứng mọi con số.
+449	[tieu-chi-cham.html]	Không đưa dữ liệu thật chưa ẩn danh của công ty vào công cụ AI công cộng.
+450	[tieu-chi-cham.html]	Bài tập BT1–BT8
+451	[tieu-chi-cham.html]	Trình bày nhóm
+452	[tieu-chi-cham.html]	Quy định
+453	[capstone.html]	Dự án cuối khóa · 45% + 15%
+454	[capstone.html]	Chu kỳ dự báo tháng cho Mekong Bloom Foods
+455	[capstone.html]	Từ dữ liệu thô đến kế hoạch nhu cầu bàn giao cho Production Planning.

@@ -1,0 +1,105 @@
+1733	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=45&amp;t=5.6%20Continuous%20exogenous%20variables">5.6 Continuous exogenous variables</a>
+1734	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 5 · A promotion raises sales — but does it raise profit?</a>
+1735	Handbook sources: LN Ch.5; Case 5
+1736	Regression brings causes into the forecast — only with variables known in advance
+1737	Separate baseline and uplift; explain coefficients in business language
+1738	A promotion that lifts volume does not necessarily lift profit — always compute gross margin
+1739	← Session 5
+1740	Session 7 →
+1741	Session 6 progress
+1742	<input data-p="s.6.att" type="checkbox"/> Attended the session
+1743	<input data-p="s.6.slides" type="checkbox"/> Reviewed the slides
+1744	<input data-p="s.6.excel" type="checkbox"/> Completed the Excel practice
+1745	<input data-p="s.6.lab" type="checkbox"/> Tried the session's Lab page
+1746	<input data-p="s.6.hw" type="checkbox"/> Submitted Homework 6
+1747	HW6 score when available (0–4)
+1748	@Putting promotions into the forecast and challenging Marketing with numbers
+1749	Session 7 · Choosing models by product group · ERX Demand Planning
+1750	Session 7 / 10
+1751	<span class="badge">Stage 2 · Core techniques</span><span class="badge gray">Class date: <span data-date="7" data-long="1"></span></span><span class="badge blue">ILO5</span>
+1752	Learning outcomes: ILO5 (portfolio-level forecasting policy) · ILO3 (out-of-sample model selection)
+1753	Feedback on Homework 6 · question: 300 SKUs, 1 person — where do you start?
+1754	ABC · XYZ · deseasonalised CV · ADI/CV² · Croston/SBA/TSB · method matrix · hierarchy · best fit · (extension) SARIMA
+1755	Excel B07: ABC-XYZ for 24 SKUs · matrix · Croston for H02 · top-down vs bottom-up · capstone proposal
+1756	How APS software picks 'best fit' · MTS vs MTO · aggregate planning vs MPS
+1757	<a class="btn sm" download="" href="files/slides/B07_ChonMoHinh_DanhMuc.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">⤓ Session 7 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1758	Download <a download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">B07_DanhMuc_ChonMoHinh_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-7" href="lab.html">Forecasting Lab · Session 7</a> to visualise and quickly check your results.
+1759	<span class="badge">30 min</span><span class="badge gray">Groups · Excel + Lab</span>
+1760	Tasks 1–2 · ABC-XYZ and the matrix
+1761	12-month value, cumulative share, ABC (80/95 thresholds)
+1762	Raw CV → XYZ; compare with deseasonalised CV → XYZ (deseasonalised)
+1763	% zero months, ADI, CV²; group and recommended method (VLOOKUP into the matrix)
+1764	Lab: drag the X/Y thresholds — how does the matrix change? Which thresholds suit MBF?
+1765	<strong>Output:</strong> A 3×3 matrix matching the slides; the list of group A items and group CZ items.
+1766	<span class="badge">25 min</span><span class="badge gray">Groups, then individually</span>
+1767	Tasks 3–5 · Croston, hierarchy, capstone proposal
+1768	Croston &amp; SBA for H02 (α = 0.1); MAE over the last 18 months vs SES, Naive
+1769	Top-down vs bottom-up for the GT noodle group: WMAPE per item
+1770	Start the capstone proposal: 6 series, group, shape, ≥ 2 candidate methods per series
+1771	Ask the instructor questions about your portfolio before you leave
+1772	<strong>Output:</strong> A draft capstone proposal (sheet Bai5) — finishing it at home = Homework 7.
+1773	<strong>When the software says 'best fit'</strong> — The right questions for the software vendor — and for yourself.
+1774	Case · MTS or MTO for OEM seasoning powder (H03)?
+1775	H03 is sold in BATCHES of 500 kg to 2 OEM customers. Over 36 months: 75% of months have no order; when there is one, it is 4–12 batches.
+1776	Production lead time 6 weeks; imported materials 8 weeks; shelf life 360 days.
+1777	Sales wants '10 batches always in stock' so customers never wait. Finance complains H03 inventory ties up 400 million.
+1778	Croston/SBA forecasts ~2–3 batches/month.
+1779	Does a forecast of 2–3 batches/month help decide how much to hold?
+1780	Compare: MTS (hold stock), MTO (make to order, 6-week lead time), hybrid (hold materials, not finished goods)
+1781	Which information from the OEM customers helps more than any model?
+1782	Propose a policy for H03 in 3 sentences.
+1783	Why is K02 classed Z by raw CV but Y after deseasonalising?
+1784	What does ADI = 3 mean?
+1785	Croston forecasts 15 cans/month for H02. Does that mean holding 15 cans is enough?
+1786	When is top-down better than bottom-up?
+1787	One question you would ask when the software reports a 'best fit' model.
+1788	Homework 7
+1789	Homework 7 · Capstone project proposal
+1790	0–4 scale + a Pass/Revise approval gate
+1791	Due according to the class schedule: <strong data-due="7">2 days before the next session</strong> · <a href="bai-tap.html#bt7">Detailed grading criteria</a>
+1792	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=46&amp;t=Chapter%207%20%C2%B7%20Choosing%20models%20by%20product%20group">Chapter 7 · Choosing models by product group</a></strong> — main reading (Vietnamese)
+1793	<strong>Game · <a href="game-abc-xyz.html">ABC × XYZ challenge</a></strong> — 15 min, plays in the browser
+1794	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=76&amp;t=Chapter%2013%20%C2%B7%20Hierarchical%20forecasting%20and%20reconciliation">Chapter 13 · Hierarchical forecasting and reconciliation</a>
+1795	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=79&amp;t=Chapter%2014%20%C2%B7%20Machine%20learning%20for%20demand%20forecasting">Chapter 14 · Machine learning for demand forecasting</a>
+1796	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=108&amp;t=Chapter%2021%20%C2%B7%20Enterprise%20software%20and%20the%20future%20of%20Demand%20Planning">Chapter 21 · Enterprise software and the future of Demand Planning</a>
+1797	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=29&amp;t=NB08%20%C2%B7%20Portfolio%2C%20FVA%2C%20inventory">NB08 · Portfolio, FVA, inventory</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1798	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=63&amp;t=6.10%20The%20ABC%2FXYZ%20matrix">6.10 The ABC/XYZ matrix</a>
+1799	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=64&amp;t=6.12%20Croston%2FSBA%2FTSB">6.12 Croston/SBA/TSB</a>
+1800	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=34&amp;t=Ch.4%20ARIMA%20(extension)">Ch.4 ARIMA (extension)</a>
+1801	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=73&amp;t=Ch.7%20Overfitting">Ch.7 Overfitting</a>
+1802	Handbook sources: LN 6.10, 6.12, Ch.4, Ch.7; Syntetos &amp; Boylan (2005)
+1803	Segment to allocate time: automate AX, focus effort on exceptions
+1804	Intermittent items: Croston/SBA — and the real question is the inventory policy
+1805	Best fit must be chosen on out-of-sample error, at the right lag
+1806	← Session 6
+1807	Session 8 →
+1808	Session 7 progress
+1809	<input data-p="s.7.att" type="checkbox"/> Attended the session
+1810	<input data-p="s.7.slides" type="checkbox"/> Reviewed the slides
+1811	<input data-p="s.7.excel" type="checkbox"/> Completed the Excel practice
+1812	<input data-p="s.7.lab" type="checkbox"/> Tried the session's Lab page
+1813	<input data-p="s.7.hw" type="checkbox"/> Submitted Homework 7
+1814	HW7 score when available (0–4)
+1815	@ABC-XYZ, intermittent items, out-of-sample best fit — policies for the whole portfolio
+1816	Session 8 · Cross-functional collaboration &amp; Demand Review · ERX Demand Planning
+1817	Session 8 / 10
+1818	<span class="badge">Stage 3 · Process &amp; decisions</span><span class="badge gray">Class date: <span data-date="8" data-long="1"></span></span><span class="badge blue">ILO6</span>
+1819	Learning outcomes: ILO6 (Demand Review, FVA, challenging with evidence)
+1820	Feedback on the capstone proposals · question: who adjusts the numbers most?
+1821	<strong>Concepts (35')</strong>
+1822	Demand Review in the monthly cycle · stakeholder biases · FVA · Tracking Signal · adjustment rules
+1823	<strong>Practice (40')</strong>
+1824	Excel B08: FVA on 460 forecasts · by series · Tracking Signal
+1825	Read your role card
+1826	A 5-role meeting · 3 scenario cards · agree the consensus number + assumptions
+1827	Game debrief · exit ticket · homework 8
+1828	<a class="btn sm" download="" href="files/slides/B08_DemandReview_FVA.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">⤓ Session 8 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1829	Download <a download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">B08_DemandReview_FVA_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-8" href="lab.html">Forecasting Lab · Session 8</a> to visualise and quickly check your results.
+1830	<span class="badge">40 min</span><span class="badge gray">Groups · Excel + Lab</span>
+1831	Tasks 1–3 · FVA, by series, Tracking Signal
+1832	Data_FVA: |e| for 4 versions (Naive, Statistical, Sales, Consensus)
+1833	Bai1: overall WMAPE and Bias, and by months with/without promotions (SUMIFS); the FVA table
+1834	Bai2: WMAPE by series; share of series where Sales beats the statistical forecast
+1835	Bai3: Tracking Signal for N01 GT; the first month beyond −4
+1836	<strong>Output:</strong> A 'When… if… then… unless…' rule for adjustments at MBF, backed by numbers.
+1837	<strong>Game: a 60-minute Demand Review meeting</strong> — 5 roles · 3 scenario cards · one consensus number.

@@ -1,0 +1,153 @@
+872	Stock-out days in the month
+873	From warehouse reports
+874	Distributor-to-store sell-out (DMS)
+875	Only for N01, N02, S01 in GT
+876	Discount depth
+877	Uplift expected by Marketing
+878	Usually optimistic — test it with data
+879	Net price after promotion
+880	thousand VND
+881	Noodle price rise of 5% from Jan 2025
+882	Share of the 35 pre-Tết days falling in the month
+883	Explanatory variable for the moving-Tết effect
+884	Share of the 15 post-Tết days falling in the month
+885	% shelf life remaining
+886	MT acceptance threshold is usually ≥ 2/3 of shelf life
+887	Actual sales in the first 14 days of October 2026
+888	Compared with the monthly forecast × 14/31
+889	Production capacity
+890	cases/month
+891	Lag-1 forecast versions
+892	Used for FVA in Session 8
+893	References
+894	Required
+895	Hyndman, R.J. &amp; Athanasopoulos, G. (2021) Forecasting: Principles and Practice, 3rd ed. OTexts (FPP3, free online) — Ch.1, 3, 5, 8.
+896	The Science of Demand Planning course text (09_Lecture_Notes) — Chapters 1–10, one per session.
+897	Recommended
+898	ERX's original Lecture Notes, Case Studies (9 cases) and the Python basics text with notebooks (10_Python_Co_Ban) — further reading as in section 7.1.
+899	In depth
+900	Term
+901	Meaning in this course
+902	Unconstrained demand
+903	What customers want to buy if not limited by inventory or capacity
+904	General trade (distributors, grocery stores) / modern trade (supermarkets, chains)
+905	Company sales into distributors / distributor sales out to stores
+906	The data used to build the model / the data held back for out-of-sample evaluation (last 6 months)
+907	Σ|error| / Σ actual — the course's main metric
+908	Σ(forecast − actual) / Σ actual — positive means over-forecasting
+909	MAE of the model / in-sample MAE of Naive — &lt; 1 beats the benchmark
+910	The gap between when a forecast is frozen and the month being forecast
+911	Forecast Value Added — the error reduction contributed by a step in the process
+912	Σ error / MAD — beyond ±4 signals systematic bias
+913	z × out-of-sample error σ × √lead time
+914	First Expired, First Out — the lot that expires first ships first
+915	Sales &amp; Operations Planning — the monthly process that aligns one plan
+916	Python basics
+917	Automated reporting
+918	Original Lecture Notes
+919	Original Python manual &amp; dpkit
+920	MBF data
+921	Course handbook · ERX Demand Planning
+922	Course handbook · Module Handbook
+923	A 10-session programme balancing practice and academic rigour for Demand Planners.
+924	1. Course overview
+925	<strong>Science of Demand Planning</strong> is a 10-session × 3-hour course for working professionals, balancing the technical foundations of forecasting (to international academic standards) with the day-to-day practice of a Demand Planner in a Vietnamese FMCG/F&amp;B company. The whole course revolves around one fictional company — <strong>Mekong Bloom Foods (MBF)</strong> — with 36 months of data, built-in data 'ailments' and simulated meetings, so that every technique is tied to a decision.
+926	Module code
+927	Level
+928	Postgraduate professional / corporate training (equivalent to level 7 of the UK FHEQ, at an applied level)
+929	30 contact hours (10 sessions × 3 hours, online) + about 40 hours of homework and capstone + 20 hours of self-study = about 90 notional learning hours
+930	Online in a virtual classroom, one instructor; breakout groups of 3–5; Excel as the main tool, the Forecasting Lab (Streamlit) for visualisation, Python optional
+931	Audience
+932	Professionals with 1–5 years in Planning, Supply Chain, Sales Ops, Purchasing or Production; confident in Excel; no statistics or programming background needed
+933	Prerequisites
+934	Excel at the level of PivotTables, SUMIFS, INDEX/MATCH; able to enable Solver. A 10-minute Excel check is part of the pre-course survey
+935	Follow-on module
+936	Production Planning — receives the capacity-unconstrained demand plan that learners hand over in Session 10
+937	Module lead
+938	Thư Nguyễn (ERX) — MSc Logistics and Supply Chain Analytics, University of Southampton · info@erx.vn
+939	Contact
+940	1.1 Design philosophy
+941	<strong>Decision first, model second.</strong> Each session opens with a real decision (how much to produce, is the promotion worth it, how much safety stock) before the technique.
+942	<strong>By hand → interactive tool → formula.</strong> Learners work 2–3 rows by hand, drag the sliders in the Lab to see the behaviour, and only then generalise with formulas and Excel.
+943	<strong>Out-of-sample evidence.</strong> Every model choice is evaluated on data not used to build the model and compared with the Naive benchmark — a rule that runs through the whole course.
+944	<strong>One case, one flow.</strong> Homework HW1–HW9 are the milestones of the capstone project: by Session 10, learners already have a complete forecasting cycle.
+945	<strong>Distinguish demand, forecast, plan and target.</strong> Demand Planning owns unconstrained demand; capacity and trade-offs belong to Supply Review and S&amp;OP.
+946	2. Intended Learning Outcomes
+947	On completing the course, learners will be able to:
+948	Bloom level
+949	Main sessions
+950	Explain the role of forecasting in the planning system (S&amp;OP → MPS → MRP), distinguish demand, forecast, plan and target, and choose the right forecasting level for each decision.
+951	Understand
+952	Apply
+953	Analyse
+954	Create
+955	2.1 Mapping to the Demand Planner competency framework
+956	The eight learning outcomes are designed to cover all eight skills in the Demand Planner competency framework (Appendix A, objectives &amp; acceptance criteria document v5). Target after the course: learners reach <strong>level 3</strong> (handle familiar situations independently and explain why) in all eight skills.
+957	Skill (Appendix A)
+958	Related learning outcomes
+959	1. Process, SKU segmentation and roles
+960	2. Data and reconstructing true demand
+961	3. Spotting unusual signals &amp; layering business information
+962	4. Reviewing the forecast and managing exceptions
+963	5. Working with stakeholders
+964	6. Handling conflict
+965	7. KPIs, inventory and early warning
+966	8. S&amp;OP/IBP and reporting upward
+967	2.2 Learning outcomes × sessions matrix
+968	● = main focus of the session · ○ = reinforced
+969	3. Programme structure
+970	Ten sessions in four stages. Difficulty rises, peaking in Sessions 6–7; Stage 3 moves from technique to process and decisions; Session 10 is the integrating simulation.
+971	Techniques &amp; knowledge
+972	Company corner
+973	<strong>Why forecast demand &amp; forecasting hierarchy</strong>
+974	Forecast horizon – decision; SKU × channel × month hierarchy; CV; error amplification along the chain
+975	Who uses the forecast to decide what; forecast ≠ target
+976	<strong>Understanding and cleaning demand data</strong>
+977	Orders ≠ shipments ≠ demand; series decomposition; descriptive statistics; anomaly detection (IQR, robust z); restoring stock-outs; joining codes
+978	An SKU sold 0 for 3 months — stock-out, discontinued or code change?
+979	<strong>Your first forecast and measuring error</strong>
+980	At which level is the accuracy KPI measured, and who is accountable
+981	<strong>Exponential Smoothing &amp; rolling forecasts</strong>
+982	SES, Holt, damped Holt; Solver minimising SSE; rolling forecasts and error by lag
+983	'There's a big order next week, change November's number!' — when may you adjust
+984	<strong>Seasonality &amp; the Lunar New Year (Tết) effect</strong>
+985	Seasonal indices (ratio to 2×12 CMA); additive/multiplicative Holt-Winters; moving Tết (reallocating Dec–Feb)
+986	The company event calendar; peaks above capacity → pre-build
+987	<strong>Regression, price and promotions</strong>
+988	Regression with known-in-advance variables; baseline – uplift; cannibalisation; the post-promotion month; gross margin and break-even uplift; new products
+989	The promotion form: Marketing sends it to Demand Planning
+990	<strong>Choosing models by product group</strong>
+991	ABC/XYZ; SBC (ADI, CV²); Croston/SBA/TSB; in-/out-of-sample best fit; top-down/bottom-up; ARIMA extension
+992	A forecasting policy for 46 series — which can run automatically, which need people
+993	<strong>Cross-functional collaboration &amp; Demand Review</strong>
+994	Demand Review in the monthly cycle; stakeholder biases; FVA; Tracking Signal; adjustment rules; assumption log
+995	A 60-minute Demand Review meeting game — 5 roles, 3 scenario cards
+996	<strong>From forecast to inventory and S&amp;OP</strong>
+997	Safety stock from out-of-sample error σ; the service-level curve; run-rate early warning; FEFO &amp; shelf life; capacity; volume → value; 5 KPIs
+998	Executive S&amp;OP meeting: November packet-noodle capacity shortfall
+999	<strong>S&amp;OP meeting simulation &amp; handover</strong>
+1000	Integrating the full cycle; S&amp;OP presentation; handling surprise events; handover to Production Planning
+1001	Simulated S&amp;OP meeting in front of a panel; MBF's 'future' answers revealed
+1002	3.1 The rhythm of a session (3 hours)
+1003	Time
+1004	Warm-up
+1005	Feedback on the previous homework · a question/puzzle that opens the problem
+1006	Concepts (≈ 40')
+1007	By hand → interactive Lab → formula; every concept tied to MBF numbers
+1008	Practice (≈ 55')
+1009	Excel in breakout rooms; a core task + an extension for fast finishers
+1010	Break
+1011	Company corner (≈ 35')
+1012	Cases, role-plays, simulated meetings — where technique meets people and process
+1013	Wrap-up
+1014	Key points · 5-question exit ticket · homework assigned (capstone milestone)
+1015	Sessions 8 and 10 have their own rhythm (60-minute Demand Review game; 95-minute group presentations).
+1016	3.2 Detailed objectives for each session
+1017	Session 1 · Why forecast demand &amp; forecasting hierarchy — From a forecast number to each department's decisions
+1018	Explain which decisions forecasting serves at each horizon (week, month, year)
+1019	Clearly distinguish demand, forecast, plan and target, and why mixing them up causes harm
+1020	Place forecasting in the planning chain: Forecast → S&amp;OP → MPS → MRP, and the planning time fences
+1021	Compute the coefficient of variation CV at 4 levels and choose the right forecasting level for each decision
+1022	Recognise the bullwhip effect when each department forecasts on its own
+1023	Map departments – decisions – horizons for your own company
+1024	Learning outcomes: ILO1 (role of forecasting in the planning system) · foundation for ILO7 (link to S&amp;OP and Production Planning) · Excel: B01_PhanCap_CV · Reading: LN Ch.1 (1.1–1.6); Case 1; FPP3 Ch.1

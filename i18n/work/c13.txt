@@ -1,0 +1,105 @@
+1733	[buoi-06.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=45&amp;t=5.6%20Bi%E1%BA%BFn%20ngo%E1%BA%A1i%20sinh%20li%C3%AAn%20t%E1%BB%A5c">5.6 Biến ngoại sinh liên tục</a>
+1734	[buoi-06.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 5 · Khuyến mãi tăng doanh số nhưng có tăng lợi nhuận</a>
+1735	[buoi-06.html]	Nguồn trong sổ tay: LN Ch.5; Case 5
+1736	[buoi-06.html]	Hồi quy đưa nguyên nhân vào dự báo — chỉ với biến biết trước được
+1737	[buoi-06.html]	Tách baseline và uplift; nói hệ số bằng ngôn ngữ kinh doanh
+1738	[buoi-06.html]	KM tăng sản lượng chưa chắc tăng lãi — luôn tính lãi gộp
+1739	[buoi-06.html]	← Buổi 5
+1740	[buoi-06.html]	Buổi 7 →
+1741	[buoi-06.html]	Tiến độ Buổi 6
+1742	[buoi-06.html]	<input data-p="s.6.att" type="checkbox"/> Đã tham dự buổi học
+1743	[buoi-06.html]	<input data-p="s.6.slides" type="checkbox"/> Đã xem lại slide
+1744	[buoi-06.html]	<input data-p="s.6.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1745	[buoi-06.html]	<input data-p="s.6.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1746	[buoi-06.html]	<input data-p="s.6.hw" type="checkbox"/> Đã nộp Bài tập 6
+1747	[buoi-06.html]	Điểm BT6 khi có kết quả (0–4)
+1748	[buoi-06.html]	@Đưa khuyến mãi vào dự báo và phản biện Marketing bằng số
+1749	[buoi-07.html]	Buổi 7 · Chọn mô hình theo nhóm sản phẩm · ERX Demand Planning
+1750	[buoi-07.html]	Buổi 7 / 10
+1751	[buoi-07.html]	<span class="badge">Chặng 2 · Kỹ thuật cốt lõi</span><span class="badge gray">Ngày học: <span data-date="7" data-long="1"></span></span><span class="badge blue">ILO5</span>
+1752	[buoi-07.html]	Chuẩn đầu ra: ILO5 (chính sách dự báo cấp danh mục) · ILO3 (chọn mô hình ngoài mẫu)
+1753	[buoi-07.html]	Nhận xét Bài tập 6 · câu hỏi: 300 SKU, 1 người — bắt đầu từ đâu?
+1754	[buoi-07.html]	ABC · XYZ · CV đã khử mùa vụ · ADI/CV² · Croston/SBA/TSB · ma trận phương pháp · phân cấp · best-fit · (mở rộng) SARIMA
+1755	[buoi-07.html]	Excel B07: ABC-XYZ 24 SKU · ma trận · Croston H02 · top-down vs bottom-up · đề xuất capstone
+1756	[buoi-07.html]	Phần mềm APS chọn 'best-fit' thế nào · MTS vs MTO · kế hoạch tổng hợp vs MPS
+1757	[buoi-07.html]	<a class="btn sm" download="" href="files/slides/B07_ChonMoHinh_DanhMuc.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">⤓ Excel Buổi 7</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1758	[buoi-07.html]	Tải <a download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">B07_DanhMuc_ChonMoHinh_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-7" href="lab.html">Forecasting Lab · Buổi 7</a> để xem trực quan và kiểm tra nhanh kết quả.
+1759	[buoi-07.html]	<span class="badge">30 phút</span><span class="badge gray">Nhóm · Excel + Lab</span>
+1760	[buoi-07.html]	Bài 1–2 · ABC-XYZ và ma trận
+1761	[buoi-07.html]	Giá trị 12 tháng, tỷ trọng lũy kế, ABC (ngưỡng 80/95)
+1762	[buoi-07.html]	CV thô → XYZ; so với CV đã khử mùa vụ → XYZ (khử MV)
+1763	[buoi-07.html]	% tháng = 0, ADI, CV²; nhóm và phương pháp đề xuất (VLOOKUP ma trận)
+1764	[buoi-07.html]	Lab: kéo ngưỡng X/Y — ma trận thay đổi thế nào? Ngưỡng nào hợp với MBF?
+1765	[buoi-07.html]	<strong>Sản phẩm cần có:</strong> Ma trận 3×3 khớp slide; danh sách mã nhóm A và nhóm CZ.
+1766	[buoi-07.html]	<span class="badge">25 phút</span><span class="badge gray">Nhóm, rồi cá nhân</span>
+1767	[buoi-07.html]	Bài 3–5 · Croston, phân cấp, đề xuất capstone
+1768	[buoi-07.html]	Croston &amp; SBA cho H02 (α = 0,1); MAE 18 tháng cuối vs SES, Naive
+1769	[buoi-07.html]	Top-down vs bottom-up cho nhóm mì GT: WMAPE từng mã
+1770	[buoi-07.html]	Bắt đầu đề xuất capstone: 6 chuỗi, nhóm, hình dạng, ≥ 2 phương pháp ứng viên mỗi chuỗi
+1771	[buoi-07.html]	Đặt câu hỏi cho giảng viên về portfolio trước khi về
+1772	[buoi-07.html]	<strong>Sản phẩm cần có:</strong> Đề xuất capstone bản nháp (sheet Bai5) — hoàn thiện ở nhà = Bài tập 7.
+1773	[buoi-07.html]	<strong>Khi phần mềm nói 'best-fit'</strong> — Câu hỏi đúng cho nhà cung cấp phần mềm — và cho chính mình.
+1774	[buoi-07.html]	Tình huống · MTS hay MTO cho bột gia vị OEM (H03)?
+1775	[buoi-07.html]	H03 bán theo LÔ 500 kg cho 2 khách OEM. 36 tháng: 75% tháng không có đơn; khi có thì 4–12 lô.
+1776	[buoi-07.html]	Lead time sản xuất 6 tuần; nguyên liệu nhập khẩu 8 tuần; hạn dùng 360 ngày.
+1777	[buoi-07.html]	Sales muốn 'luôn có sẵn 10 lô' để khách không chờ. Tài chính than tồn kho H03 chiếm 400 triệu.
+1778	[buoi-07.html]	Croston/SBA dự báo ~2–3 lô/tháng.
+1779	[buoi-07.html]	Dự báo 2–3 lô/tháng có giúp quyết định giữ bao nhiêu không?
+1780	[buoi-07.html]	So sánh: MTS (giữ tồn), MTO (sản xuất theo đơn, lead time 6 tuần), lai (giữ nguyên liệu, không giữ thành phẩm)
+1781	[buoi-07.html]	Thông tin nào từ khách OEM giúp nhiều hơn mọi mô hình?
+1782	[buoi-07.html]	Đề xuất chính sách cho H03 trong 3 câu.
+1783	[buoi-07.html]	Vì sao K02 bị xếp nhóm Z theo CV thô nhưng Y sau khử mùa vụ?
+1784	[buoi-07.html]	ADI = 3 nghĩa là gì?
+1785	[buoi-07.html]	Croston dự báo 15 can/tháng cho H02. Có nghĩa giữ 15 can là đủ không?
+1786	[buoi-07.html]	Khi nào top-down tốt hơn bottom-up?
+1787	[buoi-07.html]	Một câu hỏi bạn sẽ hỏi khi phần mềm báo mô hình 'best-fit'.
+1788	[buoi-07.html]	Bài tập về nhà 7
+1789	[buoi-07.html]	Bài tập về nhà 7 · Đề xuất dự án cuối khóa
+1790	[buoi-07.html]	Thang 0–4 + cổng duyệt Đạt/Cần sửa
+1791	[buoi-07.html]	Hạn nộp theo lịch lớp: <strong data-due="7">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt7">Tiêu chí chấm chi tiết</a>
+1792	[buoi-07.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=46&amp;t=Ch%C6%B0%C6%A1ng%207%20%C2%B7%20Ch%E1%BB%8Dn%20m%C3%B4%20h%C3%ACnh%20theo%20nh%C3%B3m%20s%E1%BA%A3n%20ph%E1%BA%A9m">Chương 7 · Chọn mô hình theo nhóm sản phẩm</a></strong> — đọc chính
+1793	[buoi-07.html]	<strong>Trò chơi · <a href="game-abc-xyz.html">Thử thách ABC × XYZ</a></strong> — 15 phút, chơi trên trình duyệt
+1794	[buoi-07.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=76&amp;t=Ch%C6%B0%C6%A1ng%2013%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20ph%C3%A2n%20c%E1%BA%A5p%20v%C3%A0%20h%C3%B2a%20h%E1%BB%A3p">Chương 13 · Dự báo phân cấp và hòa hợp</a>
+1795	[buoi-07.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=79&amp;t=Ch%C6%B0%C6%A1ng%2014%20%C2%B7%20H%E1%BB%8Dc%20m%C3%A1y%20%28machine%20learning%29%20cho%20d%E1%BB%B1%20b%C3%A1o%20nhu%20c%E1%BA%A7u">Chương 14 · Học máy (machine learning) cho dự báo nhu cầu</a>
+1796	[buoi-07.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=108&amp;t=Ch%C6%B0%C6%A1ng%2021%20%C2%B7%20Ph%E1%BA%A7n%20m%E1%BB%81m%20doanh%20nghi%E1%BB%87p%20v%C3%A0%20xu%20h%C6%B0%E1%BB%9Bng%20t%C6%B0%C6%A1ng%20lai%20c%E1%BB%A7a%20Demand%20Planning">Chương 21 · Phần mềm doanh nghiệp và xu hướng tương lai của Demand Planning</a>
+1797	[buoi-07.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=29&amp;t=NB08%20%C2%B7%20Danh%20m%E1%BB%A5c%2C%20FVA%2C%20t%E1%BB%93n%20kho">NB08 · Danh mục, FVA, tồn kho</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1798	[buoi-07.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=63&amp;t=6.10%20Ma%20tr%E1%BA%ADn%20ABC%2FXYZ">6.10 Ma trận ABC/XYZ</a>
+1799	[buoi-07.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=64&amp;t=6.12%20Croston%2FSBA%2FTSB">6.12 Croston/SBA/TSB</a>
+1800	[buoi-07.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=34&amp;t=Ch.4%20ARIMA%20%28m%E1%BB%9F%20r%E1%BB%99ng%29">Ch.4 ARIMA (mở rộng)</a>
+1801	[buoi-07.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=73&amp;t=Ch.7%20Qu%C3%A1%20kh%E1%BB%9Bp">Ch.7 Quá khớp</a>
+1802	[buoi-07.html]	Nguồn trong sổ tay: LN 6.10, 6.12, Ch.4, Ch.7; Syntetos &amp; Boylan (2005)
+1803	[buoi-07.html]	Phân nhóm để phân bổ thời gian: tự động hóa AX, dồn công sức cho ngoại lệ
+1804	[buoi-07.html]	Mã rời rạc: Croston/SBA — và câu hỏi thật là chính sách tồn kho
+1805	[buoi-07.html]	Best-fit phải chọn bằng sai số ngoài mẫu, ở đúng lag
+1806	[buoi-07.html]	← Buổi 6
+1807	[buoi-07.html]	Buổi 8 →
+1808	[buoi-07.html]	Tiến độ Buổi 7
+1809	[buoi-07.html]	<input data-p="s.7.att" type="checkbox"/> Đã tham dự buổi học
+1810	[buoi-07.html]	<input data-p="s.7.slides" type="checkbox"/> Đã xem lại slide
+1811	[buoi-07.html]	<input data-p="s.7.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1812	[buoi-07.html]	<input data-p="s.7.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1813	[buoi-07.html]	<input data-p="s.7.hw" type="checkbox"/> Đã nộp Bài tập 7
+1814	[buoi-07.html]	Điểm BT7 khi có kết quả (0–4)
+1815	[buoi-07.html]	@ABC-XYZ, hàng rời rạc, best-fit ngoài mẫu — chính sách cho cả danh mục
+1816	[buoi-08.html]	Buổi 8 · Phối hợp phòng ban &amp; Demand Review · ERX Demand Planning
+1817	[buoi-08.html]	Buổi 8 / 10
+1818	[buoi-08.html]	<span class="badge">Chặng 3 · Quy trình &amp; quyết định</span><span class="badge gray">Ngày học: <span data-date="8" data-long="1"></span></span><span class="badge blue">ILO6</span>
+1819	[buoi-08.html]	Chuẩn đầu ra: ILO6 (Demand Review, FVA, phản biện bằng bằng chứng)
+1820	[buoi-08.html]	Nhận xét đề xuất capstone · câu hỏi: ai chỉnh số nhiều nhất?
+1821	[buoi-08.html]	<strong>Kiến thức (35')</strong>
+1822	[buoi-08.html]	Demand Review trong chu kỳ tháng · thiên lệch các bên · FVA · Tracking Signal · quy tắc chỉnh số
+1823	[buoi-08.html]	<strong>Thực hành (40')</strong>
+1824	[buoi-08.html]	Excel B08: FVA trên 460 dự báo · theo chuỗi · Tracking Signal
+1825	[buoi-08.html]	Đọc phiếu vai trò của mình
+1826	[buoi-08.html]	Họp 5 vai · 3 phiếu tình huống · chốt số đồng thuận + giả định
+1827	[buoi-08.html]	Rút kinh nghiệm game · exit ticket · bài tập về nhà 8
+1828	[buoi-08.html]	<a class="btn sm" download="" href="files/slides/B08_DemandReview_FVA.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">⤓ Excel Buổi 8</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1829	[buoi-08.html]	Tải <a download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">B08_DemandReview_FVA_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-8" href="lab.html">Forecasting Lab · Buổi 8</a> để xem trực quan và kiểm tra nhanh kết quả.
+1830	[buoi-08.html]	<span class="badge">40 phút</span><span class="badge gray">Nhóm · Excel + Lab</span>
+1831	[buoi-08.html]	Bài 1–3 · FVA, theo chuỗi, Tracking Signal
+1832	[buoi-08.html]	Data_FVA: |e| cho 4 phiên bản (Naive, Thống kê, Sales, Đồng thuận)
+1833	[buoi-08.html]	Bai1: WMAPE, Bias toàn bộ và theo tháng có/không KM (SUMIFS); bảng FVA
+1834	[buoi-08.html]	Bai2: WMAPE theo chuỗi; tỷ lệ chuỗi Sales tốt hơn thống kê
+1835	[buoi-08.html]	Bai3: Tracking Signal N01 GT; tháng đầu tiên vượt −4
+1836	[buoi-08.html]	<strong>Sản phẩm cần có:</strong> Một quy tắc 'Khi… nếu… thì… trừ khi…' cho việc chỉnh số ở MBF, có số liệu đi kèm.
+1837	[buoi-08.html]	<strong>Game: họp Demand Review 60 phút</strong> — 5 vai · 3 phiếu tình huống · một con số đồng thuận.

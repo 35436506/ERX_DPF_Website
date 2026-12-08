@@ -1,0 +1,118 @@
+1302	[tro-choi.html]	Beer Game dựa trên trò chơi phân phối bia của MIT (Sterman, 1989); chính sách đặt hàng của các khâu máy dùng mô hình neo – điều chỉnh của Sterman. Các trò chơi khác dùng dữ liệu case Mekong Bloom Foods hoặc dữ liệu mô phỏng.
+1303	[tro-choi.html]	@Trò chơi mô phỏng Demand Planning: Beer Game, Pegels, FVA, ABC-XYZ, tồn kho, Newsvendor
+1304	[tro-choi.html]	@chi phí chuỗi thấp nhất
+1305	[tro-choi.html]	@điểm cao nhất
+1306	[tro-choi.html]	@WMAPE thấp nhất
+1307	[tro-choi.html]	@chi phí thấp nhất đạt 98%
+1308	[tro-choi.html]	@chất lượng quyết định cao nhất
+1309	[lab.html]	Phòng thực hành dự báo tương tác
+1310	[lab.html]	Kéo thanh trượt, đổi mô hình, xem sai số thay đổi ngay — cùng dữ liệu và công thức với file Excel. Tải CSV của bạn ở trang Buổi 10.
+1311	[lab.html]	<a class="btn sm primary" data-lab="" href="#">Mở Lab trong tab mới ↗</a>
+1312	[lab.html]	Trang chủ Lab
+1313	[lab.html]	Đang kết nối Lab…
+1314	[lab.html]	Nếu khung trên vẫn trống: Lab (ứng dụng Streamlit) chưa được bật cho website này. Giảng viên cần deploy Lab và điền <code>LAB_URL</code> trong <code>config.js</code> — xem hướng dẫn deploy đi kèm bộ tài liệu. Lần mở đầu tiên sau thời gian không dùng, Lab có thể mất 30–60 giây để khởi động.
+1315	[lab.html]	Mẹo: dữ liệu bạn tải lên Lab chỉ xử lý trong phiên làm việc, không được lưu lại. Không tải dữ liệu thật chưa ẩn danh của công ty.
+1316	[xem.html]	Trình đọc tài liệu · ERX Demand Planning
+1317	[xem.html]	Trình đọc tài liệu
+1318	[xem.html]	<a class="btn sm" href="thu-vien.html">← Thư viện</a><a class="btn sm" download="" href="#" id="doc-dl">⤓ Tải PDF</a>
+1319	[xem.html]	Đang tải…
+1320	[xem.html]	⛶ Toàn màn hình
+1321	[xem.html]	@Trang trước
+1322	[404.html]	Không tìm thấy trang · ERX Demand Planning
+1323	[404.html]	Không tìm thấy trang
+1324	[404.html]	Trang bạn tìm không tồn tại hoặc đã được đổi tên.
+1325	[404.html]	<a class="btn primary" href="index.html">Về trang chủ</a>
+1326	[buoi-01.html]	Buổi 1 · Dự báo nhu cầu để làm gì &amp; phân cấp dự báo · ERX Demand Planning
+1327	[buoi-01.html]	Buổi 1 / 10
+1328	[buoi-01.html]	<span class="badge">Chặng 1 · Nền tảng</span><span class="badge gray">Ngày học: <span data-date="1" data-long="1"></span></span><span class="badge blue">ILO1</span>
+1329	[buoi-01.html]	Học xong buổi này, bạn làm được
+1330	[buoi-01.html]	Chuẩn đầu ra: ILO1 (vai trò của dự báo trong hệ thống kế hoạch) · nền cho ILO7 (nối với S&amp;OP và Production Planning)
+1331	[buoi-01.html]	Lịch trình 3 giờ
+1332	[buoi-01.html]	<strong>Khởi động</strong>
+1333	[buoi-01.html]	Trò chơi Forecast Challenge trên Lab: đoán 3 tháng tới bằng mắt
+1334	[buoi-01.html]	<strong>Kiến thức (40')</strong>
+1335	[buoi-01.html]	Dự báo để làm gì · 4 khái niệm · tầm thời gian · chuỗi kế hoạch · phân cấp &amp; CV · Bullwhip
+1336	[buoi-01.html]	<strong>Thực hành (55')</strong>
+1337	[buoi-01.html]	Excel B01: CV ở 4 cấp bằng PivotTable/SUMIFS · bản đồ phòng ban · (mở rộng) Bullwhip
+1338	[buoi-01.html]	<strong>Nghỉ giải lao</strong>
+1339	[buoi-01.html]	Tắt camera, đứng dậy, uống nước
+1340	[buoi-01.html]	<strong>Góc công ty (35')</strong>
+1341	[buoi-01.html]	Ai dùng con số dự báo ở MBF? · Tình huống 'mục tiêu 50.000 thùng' · đóng vai 3 bên
+1342	[buoi-01.html]	<strong>Tổng kết</strong>
+1343	[buoi-01.html]	Ý chính · exit ticket · bài tập về nhà
+1344	[buoi-01.html]	Slide bài giảng
+1345	[buoi-01.html]	Bấm vào nửa phải/trái slide hoặc dùng phím ← → để chuyển; phím F để xem toàn màn hình.
+1346	[buoi-01.html]	Đang chuẩn bị trình xem…
+1347	[buoi-01.html]	Đến <input class="pg" min="1" style="width:64px;padding:6px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)" type="number" value="1"/>
+1348	[buoi-01.html]	⤓ Tải PDF
+1349	[buoi-01.html]	<a class="btn sm" download="" href="files/slides/B01_DuBao_DeLamGi_PhanCap.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">⤓ Excel Buổi 1</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1350	[buoi-01.html]	Thực hành
+1351	[buoi-01.html]	Chuẩn bị
+1352	[buoi-01.html]	Tải <a download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">B01_PhanCap_CV_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-1" href="lab.html">Forecasting Lab · Buổi 1</a> để xem trực quan và kiểm tra nhanh kết quả.
+1353	[buoi-01.html]	<span class="badge">10 phút</span><span class="badge gray">Cá nhân, trên Forecasting Lab → Buổi 1 → tab 'Trò chơi Forecast Challenge'</span>
+1354	[buoi-01.html]	Khởi động · Forecast Challenge
+1355	[buoi-01.html]	File: Forecasting Lab · Buổi 1
+1356	[buoi-01.html]	Nhìn 24 tháng lịch sử của một chuỗi ẩn danh
+1357	[buoi-01.html]	Nhập dự đoán cho 3 tháng tiếp theo và bấm 'Nộp dự đoán'
+1358	[buoi-01.html]	So WMAPE của bạn với cách Naive (lấy số tháng cuối)
+1359	[buoi-01.html]	Chơi 2 vòng, gõ vào chat: 'Thắng/Thua Naive mấy điểm %'
+1360	[buoi-01.html]	<strong>Sản phẩm cần có:</strong> Mỗi người 1 dòng trên chat: kết quả 2 vòng + 1 câu 'tôi đã dựa vào điều gì để đoán'.
+1361	[buoi-01.html]	<span class="badge">30 phút</span><span class="badge gray">Nhóm 4–5 người · Excel desktop</span>
+1362	[buoi-01.html]	Bài 1 · CV ở 4 cấp dự báo
+1363	[buoi-01.html]	Tạo PivotTable từ sheet Data: Rows = item, Columns = month, Values = Sum of shipments — quan sát trước khi tính
+1364	[buoi-01.html]	Ở sheet Bai1_CV_3cap: điền Trung bình (AVERAGE), Độ lệch chuẩn (STDEV) và CV cho cả 4 khối
+1365	[buoi-01.html]	Điền bảng Tổng hợp: CV trung vị và trung bình mỗi cấp; xem biểu đồ tự cập nhật
+1366	[buoi-01.html]	Tìm 3 chuỗi SKU × kênh có CV cao nhất — đoán nguyên nhân (mùa vụ? rời rạc? dữ liệu lỗi?)
+1367	[buoi-01.html]	<strong>Sản phẩm cần có:</strong> Bảng tổng hợp 4 cấp + 3 chuỗi CV cao nhất kèm giả thuyết nguyên nhân (ghi vào chat nhóm).
+1368	[buoi-01.html]	<span class="badge">25 phút</span><span class="badge gray">Nhóm · Excel, rồi chia sẻ 1 nhóm</span>
+1369	[buoi-01.html]	Bài 2 · Bản đồ phòng ban &amp; mở rộng Bullwhip
+1370	[buoi-01.html]	Hoàn thành bản đồ cho 6 phòng ban của MBF: quyết định, tầm, cấp chi tiết, tần suất
+1371	[buoi-01.html]	Với mỗi phòng ban: chi phí khi dự báo CAO hơn thực tế và khi THẤP hơn — cột nào đắt hơn?
+1372	[buoi-01.html]	Đánh dấu 2 phòng ban mà bạn nghĩ hay 'chỉnh số' nhất, và theo hướng nào
+1373	[buoi-01.html]	Nhóm làm nhanh: sheet MoRong_Bullwhip — tính phương sai, tỷ lệ Bullwhip, chi phí tăng ca
+1374	[buoi-01.html]	<strong>Sản phẩm cần có:</strong> Bản đồ 6 dòng; một câu kết luận: 'Ở MBF, dự báo thấp đắt hơn/rẻ hơn dự báo cao vì…'.
+1375	[buoi-01.html]	<strong>Con số dự báo đi qua những ai?</strong> — Thực tế phối hợp ở doanh nghiệp Việt Nam — FMCG nội địa, B2B/OEM và xuất khẩu.
+1376	[buoi-01.html]	Tình huống · 'Mục tiêu tháng 11 là 50.000 thùng'
+1377	[buoi-01.html]	Họp đầu tháng 10/2026. Giám đốc Sales kênh GT: 'Tháng 11 kênh GT phải đạt 50.000 thùng N01, đó là chỉ tiêu công ty giao. Forecast cứ để 50.000.'
+1378	[buoi-01.html]	Dự báo thống kê của bạn: ~44.000 thùng (sai số điển hình ±4.500).
+1379	[buoi-01.html]	Nhà máy: tháng 11 dây chuyền mì gói bảo trì 6 ngày, năng lực giảm còn ~82.000 thùng cho cả nhóm mì gói.
+1380	[buoi-01.html]	Tài chính: ngân sách Q4 đang tính theo chỉ tiêu Sales.
+1381	[buoi-01.html]	Câu hỏi thảo luận
+1382	[buoi-01.html]	Con số 50.000 là nhu cầu, dự báo, kế hoạch hay mục tiêu? Bạn trả lời giám đốc Sales thế nào trong 2 câu?
+1383	[buoi-01.html]	Nếu sản xuất theo 50.000 mà thực tế bán 44.000: hậu quả gì với hàng mì hạn 180 ngày?
+1384	[buoi-01.html]	Bạn sẽ ghi vào biên bản họp những con số nào (và gọi tên chúng là gì)?
+1385	[buoi-01.html]	Khi nào thì nên đưa phần chênh 6.000 thùng lên cuộc họp S&amp;OP cấp lãnh đạo?
+1386	[buoi-01.html]	Nhóm 3 người, mỗi người một vai. Mục tiêu: rời cuộc họp với MỘT con số dự báo và một danh sách giả định.
+1387	[buoi-01.html]	Câu thoại mở
+1388	[buoi-01.html]	<strong>Giám đốc Sales GT</strong>
+1389	[buoi-01.html]	Không muốn bị coi là 'không tin vào chỉ tiêu'; sợ thiếu hàng mùa cao điểm
+1390	[buoi-01.html]	<em>“Năm ngoái tháng 11 thiếu hàng, mất cả trăm triệu. Năm nay phải có dư.”</em>
+1391	[buoi-01.html]	Bảo vệ con số không thiên lệch, tách mục tiêu khỏi dự báo, ghi giả định
+1392	[buoi-01.html]	<em>“Em đồng ý mục tiêu là 50.000. Mình cùng xem phần 6.000 sẽ đến từ đâu nhé.”</em>
+1393	[buoi-01.html]	<strong>Trưởng Tài chính</strong>
+1394	[buoi-01.html]	Muốn số khớp ngân sách Q4, lo vốn lưu động
+1395	[buoi-01.html]	<em>“Nếu forecast thấp hơn ngân sách thì tôi báo cáo HĐQT thế nào?”</em>
+1396	[buoi-01.html]	Exit ticket · tự kiểm tra
+1397	[buoi-01.html]	Trả lời trong 2–3 phút cuối buổi. Đáp án được giảng viên chữa tại lớp — ghi lại số câu bạn trả lời đúng.
+1398	[buoi-01.html]	Phân biệt dự báo và mục tiêu trong một câu.
+1399	[buoi-01.html]	Vì sao CV của toàn công ty nhỏ hơn CV của từng SKU × kênh?
+1400	[buoi-01.html]	Kế hoạch năng lực dây chuyền nên dựa trên dự báo ở cấp nào? Vì sao không dùng cấp SKU × kênh?
+1401	[buoi-01.html]	Tỷ lệ Bullwhip = 9 có nghĩa là gì?
+1402	[buoi-01.html]	Kể một nguồn gốc Bullwhip có trong dữ liệu MBF.
+1403	[buoi-01.html]	Số câu tôi trả lời đúng (0–5)
+1404	[buoi-01.html]	Bài tập về nhà 1
+1405	[buoi-01.html]	Bài tập về nhà 1 · Mốc 1 của dự án cuối khóa
+1406	[buoi-01.html]	Thang 0–4, nhận xét ở Buổi 2
+1407	[buoi-01.html]	Hạn nộp theo lịch lớp: <strong data-due="1">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt1">Tiêu chí chấm chi tiết</a>
+1408	[buoi-01.html]	<a class="btn sm primary" data-lms="" href="#">Nộp bài</a><a class="btn sm" href="capstone.html">Liên hệ với capstone</a>
+1409	[buoi-01.html]	Đọc thêm
+1410	[buoi-01.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=9&amp;t=Ch%C6%B0%C6%A1ng%201%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20nhu%20c%E1%BA%A7u%20%C4%91%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%26%20ph%C3%A2n%20c%E1%BA%A5p%20d%E1%BB%B1%20b%C3%A1o">Chương 1 · Dự báo nhu cầu để làm gì &amp; phân cấp dự báo</a></strong> — đọc chính
+1411	[buoi-01.html]	<strong>Trò chơi · <a href="game-beer-game.html">Beer Game · Hiệu ứng roi da</a></strong> — 20–30 phút, chơi trên trình duyệt
+1412	[buoi-01.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=99&amp;t=Ch%C6%B0%C6%A1ng%2020%20%C2%B7%20Case%20studies%20doanh%20nghi%E1%BB%87p%3A%20h%E1%BB%8Dc%20t%E1%BB%AB%20th%C3%A0nh%20c%C3%B4ng%20v%C3%A0%20th%E1%BA%A5t%20b%E1%BA%A1i">Chương 20 · Case studies doanh nghiệp: học từ thành công và thất bại</a>
+1413	[buoi-01.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=10&amp;t=NB02%20%C2%B7%20pandas%20%26%20d%E1%BB%AF%20li%E1%BB%87u%20MBF">NB02 · pandas &amp; dữ liệu MBF</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1414	[buoi-01.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=7&amp;t=Ch.1%20%C4%90%E1%BB%8Dc%20h%C3%ACnh%20d%E1%BA%A1ng%20nhu%20c%E1%BA%A7u">Ch.1 Đọc hình dạng nhu cầu</a>
+1415	[buoi-01.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=57&amp;t=6.6%20Hi%E1%BB%87u%20%E1%BB%A9ng%20Bullwhip">6.6 Hiệu ứng Bullwhip</a>
+1416	[buoi-01.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 1 · Bốn SKU và bốn quyết định khác nhau</a>
+1417	[buoi-01.html]	Nguồn trong sổ tay: LN Ch.1 (1.1–1.6); Case 1; FPP3 Ch.1
+1418	[buoi-01.html]	Ý chính cần nhớ
+1419	[buoi-01.html]	Dự báo ≠ mục tiêu ≠ kế hoạch — gọi đúng tên từng con số

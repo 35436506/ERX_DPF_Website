@@ -1,0 +1,159 @@
+1143	[so-tay.html]	Không được phép
+1144	[so-tay.html]	Hỏi giải thích khái niệm; gợi ý công thức Excel; viết/sửa code Python; chỉnh câu chữ báo cáo
+1145	[so-tay.html]	Ghi một dòng ở cuối báo cáo: công cụ nào, dùng cho việc gì. Bạn chịu trách nhiệm kiểm chứng mọi con số (xem Manual Python, phần 'Vibe Coding an toàn')
+1146	[so-tay.html]	Đưa dữ liệu thật của công ty (chưa ẩn danh) vào công cụ AI công cộng; nộp số liệu mà bạn không tái tạo được trong workbook
+1147	[so-tay.html]	6.3 Dữ liệu công ty (phương án B của capstone)
+1148	[so-tay.html]	Học viên muốn dùng dữ liệu công ty mình cho capstone phải ẩn danh theo quy tắc dưới đây và được giảng viên duyệt ở BT7:
+1149	[so-tay.html]	<strong>Nên làm:</strong> đổi tên sản phẩm, khách hàng, kênh, địa điểm thành mã; nhân toàn bộ số lượng và giá trị với <strong>một hệ số cố định do bạn giữ kín</strong>; làm tròn nhất quán.
+1150	[so-tay.html]	<strong>Tránh:</strong> sửa từng giá trị riêng lẻ; làm mượt hoặc xóa đột biến, đứt hàng, khuyến mãi mà không ghi lại; trộn nhiều nguồn/giai đoạn; làm đứt quan hệ giữa các bảng; dịch ngày (làm lệch Tết).
+1151	[so-tay.html]	<strong>Bắt buộc kèm theo:</strong> từ điển dữ liệu, ghi chú sự kiện, nhật ký điều chỉnh và xác nhận của quản lý trực tiếp rằng dữ liệu được phép dùng cho mục đích học tập.
+1152	[so-tay.html]	Dữ liệu chỉ lưu trên thư mục lớp học được cấp quyền; giảng viên xóa sau khi có kết quả cuối khóa.
+1153	[so-tay.html]	7. Học liệu và công cụ
+1154	[so-tay.html]	Học liệu
+1155	[so-tay.html]	Dùng khi nào
+1156	[so-tay.html]	<strong>Giáo trình khóa học (09_Lecture_Notes)</strong>
+1157	[so-tay.html]	10 chương ứng với 10 buổi, case MBF, công thức, ví dụ, Excel, câu hỏi ôn tập có đáp án
+1158	[so-tay.html]	Đọc trước/sau mỗi buổi — tài liệu đọc chính
+1159	[so-tay.html]	<strong>Python cơ bản (10_Python_Co_Ban)</strong>
+1160	[so-tay.html]	Giáo trình + 9 notebook Jupyter (bản học viên và lời giải) trên dữ liệu MBF
+1161	[so-tay.html]	Tùy chọn — học song song từ trước Buổi 1
+1162	[so-tay.html]	10 bộ PowerPoint, kèm lời giảng trong phần ghi chú
+1163	[so-tay.html]	Trong buổi; xem lại sau buổi
+1164	[so-tay.html]	File thực hành Excel (03_Excel_Exercises)
+1165	[so-tay.html]	10 file Student (ô vàng để làm) + Solution (giảng viên phát sau buổi)
+1166	[so-tay.html]	Phần thực hành; bài mở rộng
+1167	[so-tay.html]	Ứng dụng web Streamlit: 10 trang theo buổi + tải dữ liệu của bạn
+1168	[so-tay.html]	Trực quan hóa trong buổi; tự học; capstone
+1169	[so-tay.html]	Thư viện và script tái tạo mọi con số trong slide và đáp án
+1170	[so-tay.html]	Tùy chọn — cho học viên muốn tự động hóa
+1171	[so-tay.html]	Dữ liệu MBF (06_Data)
+1172	[so-tay.html]	13 bảng CSV + từ điển dữ liệu
+1173	[so-tay.html]	Mọi buổi
+1174	[so-tay.html]	Bài tập &amp; capstone (04_Homework, 05_Capstone)
+1175	[so-tay.html]	Đề bài, rubric, Capstone_Template.xlsx
+1176	[so-tay.html]	Sau mỗi buổi
+1177	[so-tay.html]	Lecture Notes gốc, Case Studies, Manual Python (ERX)
+1178	[so-tay.html]	Giáo trình nền của ERX
+1179	[so-tay.html]	Đọc mở rộng theo bảng 7.1
+1180	[so-tay.html]	7.1 Ánh xạ tài liệu vào buổi học
+1181	[so-tay.html]	Mỗi buổi n đọc <strong>Chương n</strong> của giáo trình khóa học (09_Lecture_Notes). Notebook Python: NB00–NB01 trước Buổi 1; NB02–NB04 cho Buổi 1–2; NB05 Buổi 3; NB06 Buổi 4; NB07 Buổi 5–6; NB08 Buổi 7–9. Bảng dưới ánh xạ thêm các tài liệu ERX hiện có để đọc mở rộng.
+1182	[so-tay.html]	Ch.1 (1.1–1.7) Đọc hình dạng nhu cầu; 6.6 Bullwhip
+1183	[so-tay.html]	Case 1 · Bốn SKU và bốn quyết định
+1184	[so-tay.html]	Mục 1–3 (Python là gì, đọc code)
+1185	[so-tay.html]	Ch.8 Xử lý dữ liệu khó; 1.2 Phân rã
+1186	[so-tay.html]	Case 8 · ERP báo nhu cầu giảm nhưng khách vẫn chờ hàng
+1187	[so-tay.html]	Mục 4–5 (đọc code thật, vòng lặp)
+1188	[so-tay.html]	Ch.2 Đo lường độ chính xác; 7.4 Train/Test
+1189	[so-tay.html]	Case 2 · Chính xác hơn nhưng tốn tiền hơn; Case 7 · Nhìn trước đáp án
+1190	[so-tay.html]	Case 3 · Làm mượt nhu cầu
+1191	[so-tay.html]	Phần kiểm chứng kết quả
+1192	[so-tay.html]	3.7 Holt-Winters; 1.2–1.3 mùa vụ, ACF
+1193	[so-tay.html]	Case 3 phần C
+1194	[so-tay.html]	Ch.5 Regression; 5.6 biến ngoại sinh liên tục
+1195	[so-tay.html]	Case 5 · Khuyến mãi có tăng lợi nhuận?
+1196	[so-tay.html]	6.10 ABC/XYZ; 6.12 Croston; Ch.4 ARIMA (mở rộng); Ch.7 Quá khớp
+1197	[so-tay.html]	Chạy dpkit cho nhiều SKU
+1198	[so-tay.html]	6.5 Tracking Signal; 6.9 S&amp;OP; 6.15 Bản đồ liên phòng ban
+1199	[so-tay.html]	Case 6 · Họp S&amp;OP khi forecast vào kế hoạch sản xuất
+1200	[so-tay.html]	6.1–6.3 Safety Stock, chi phí vốn, vòng quay; 6.13 Mười chỉ số
+1201	[so-tay.html]	Case 4 · Dự báo sửa chữa; Case 9 · Nhà cung cấp giá cao
+1202	[so-tay.html]	Ch.9 Trình bày kết quả; Ch.10 Framework sáu bước
+1203	[so-tay.html]	Case 6 (tổng hợp)
+1204	[so-tay.html]	7.2 Danh mục tài liệu tham khảo
+1205	[so-tay.html]	7.3 Yêu cầu kỹ thuật
+1206	[so-tay.html]	Microsoft Excel 365 hoặc 2019+ trên máy tính (đã bật Solver Add-in). Excel trên web không chạy Solver.
+1207	[so-tay.html]	Trình duyệt Chrome/Edge để mở Forecasting Lab; webcam và micro cho phòng nhóm.
+1208	[so-tay.html]	Tùy chọn: Python 3.11+ với pandas, statsmodels, scipy (xem 07_Python_Code/README.md).
+1209	[so-tay.html]	8. Khảo sát đầu khóa và điều chỉnh theo loại hình công ty
+1210	[so-tay.html]	Một tuần trước Buổi 1, học viên điền khảo sát 15 phút. Kết quả giúp giảng viên chia nhóm (trộn ngành, trộn kinh nghiệm) và chọn ví dụ 'Góc công ty'.
+1211	[so-tay.html]	Ngành và loại hình công ty; vai trò hiện tại; số năm kinh nghiệm.
+1212	[so-tay.html]	Công ty bạn dự báo ở cấp nào (SKU, nhóm hàng, kênh, khách hàng) và theo tần suất nào?
+1213	[so-tay.html]	Công cụ đang dùng (Excel, ERP/APS nào, Python/R)?
+1214	[so-tay.html]	Bạn có đo độ chính xác dự báo không? Bằng chỉ số nào?
+1215	[so-tay.html]	Một quyết định gần đây bị ảnh hưởng bởi dự báo sai — chuyện gì đã xảy ra?
+1216	[so-tay.html]	Bài kiểm tra Excel 10 phút: SUMIFS, INDEX/MATCH, PivotTable, Solver.
+1217	[so-tay.html]	Bạn muốn dùng dữ liệu công ty cho capstone không (phương án B)?
+1218	[so-tay.html]	8.1 Nhấn mạnh theo loại hình công ty
+1219	[so-tay.html]	Bảng dưới đây (điều chỉnh từ phụ lục 'Tra cứu loại hình công ty' cho đúng cấu trúc 10 buổi hiện tại) giúp giảng viên chọn phần nhấn mạnh và cách 'dịch' case MBF:
+1220	[so-tay.html]	Loại hình
+1221	[so-tay.html]	Đặc điểm nhu cầu
+1222	[so-tay.html]	Dịch case MBF
+1223	[so-tay.html]	Buổi nên nhấn mạnh
+1224	[so-tay.html]	Sản xuất B2B / theo đơn
+1225	[so-tay.html]	Ổn định hoặc xu hướng, ít mùa vụ; đơn lớn theo lô
+1226	[so-tay.html]	Dùng nhóm H (HoReCa/B2B) làm ví dụ chính
+1227	[so-tay.html]	B4 (Holt), B7 (Croston, ARIMA mở rộng), B8 (đơn lớn chưa PO)
+1228	[so-tay.html]	Phân phối / bán buôn
+1229	[so-tay.html]	Xu hướng mở rộng kênh + mùa vụ ngành hàng
+1230	[so-tay.html]	Dùng trực tiếp
+1231	[so-tay.html]	Toàn khóa; B2 (đẩy hàng cuối kỳ, sell-out)
+1232	[so-tay.html]	Bán lẻ chuỗi
+1233	[so-tay.html]	Mùa vụ lễ Tết, rất nhạy giá &amp; khuyến mãi
+1234	[so-tay.html]	Nhìn từ phía kênh MT
+1235	[so-tay.html]	B5 (Tết), B6 (khuyến mãi, ăn lạm)
+1236	[so-tay.html]	Mùa vụ nhân, khuyến mãi dày
+1237	[so-tay.html]	Case mặc định
+1238	[so-tay.html]	B5 (cộng vs nhân), B6, B9 (hạn dùng)
+1239	[so-tay.html]	Mùa vụ thời tiết, hạn dùng ngắn
+1240	[so-tay.html]	Nhóm đồ uống B
+1241	[so-tay.html]	Dược phẩm / y tế
+1242	[so-tay.html]	Ổn định nhưng chi phí sai số rất cao
+1243	[so-tay.html]	Nhấn mức phục vụ và khoảng tin cậy
+1244	[so-tay.html]	B3 (sai số), B8 (Tracking Signal), B9 (đường cong phục vụ)
+1245	[so-tay.html]	Phụ tùng / dịch vụ kỹ thuật
+1246	[so-tay.html]	Gián đoạn, nhiều kỳ bằng 0
+1247	[so-tay.html]	Nhóm H và K04
+1248	[so-tay.html]	B7 (Croston/SBA/TSB) — dành thêm thời gian hỏi đáp
+1249	[so-tay.html]	Thời trang
+1250	[so-tay.html]	Vòng đời ngắn, SKU mới không lịch sử
+1251	[so-tay.html]	N05 (sản phẩm mới)
+1252	[so-tay.html]	B6 (dự báo sản phẩm mới), B7
+1253	[so-tay.html]	Thương mại điện tử
+1254	[so-tay.html]	Rất nhiều SKU, flash sale, đơn hủy/hoàn
+1255	[so-tay.html]	Nhấn Lab và Python cho nhiều SKU
+1256	[so-tay.html]	B2 (dữ liệu bẩn), B6, B7 (tự động hóa)
+1257	[so-tay.html]	Dịch vụ / logistics
+1258	[so-tay.html]	'Nhu cầu' là lượt, giờ công, chuyến
+1259	[so-tay.html]	Đổi 'SKU' thành tuyến/dịch vụ
+1260	[so-tay.html]	Toàn khóa — chỉ đổi thuật ngữ (nhắc ở B1)
+1261	[so-tay.html]	Khi một công ty có nhiều dòng sản phẩm, quay lại Buổi 1 để phân loại bằng chính các chỉ số (CV, tỷ lệ kỳ bằng 0, xu hướng) thay vì dựa vào tên ngành.
+1262	[so-tay.html]	9. Liên kết với học phần Production Planning
+1263	[so-tay.html]	Sản phẩm của Buổi 10 là đầu vào của học phần Production Planning. Ranh giới trách nhiệm được thống nhất như sau:
+1264	[so-tay.html]	Hạng mục
+1265	[so-tay.html]	Demand Planning (khóa này)
+1266	[so-tay.html]	Production Planning (học phần sau)
+1267	[so-tay.html]	Con số sở hữu
+1268	[so-tay.html]	Nhu cầu đồng thuận CHƯA giới hạn năng lực
+1269	[so-tay.html]	Kế hoạch sản xuất ĐÃ giới hạn (MPS)
+1270	[so-tay.html]	Bàn giao
+1271	[so-tay.html]	File 07_BanGiao_PP: 6 chuỗi × 12 tháng, σ sai số, Safety Stock, giả định, rủi ro
+1272	[so-tay.html]	Nhận file, kiểm tra năng lực thô (RCCP), lập MPS/MRP
+1273	[so-tay.html]	Khi thiếu năng lực
+1274	[so-tay.html]	Đưa khoảng chênh + phương án lên S&amp;OP; không sửa số nhu cầu
+1275	[so-tay.html]	Đề xuất sản xuất trước, tăng ca, ưu tiên
+1276	[so-tay.html]	Phản hồi
+1277	[so-tay.html]	Nhận sai số thực tế để cải thiện tháng sau
+1278	[so-tay.html]	Báo ràng buộc mới (bảo trì, NVL)
+1279	[so-tay.html]	Phụ lục A. Thuật ngữ chính
+1280	[tro-choi.html]	Trò chơi mô phỏng · ERX Demand Planning
+1281	[tro-choi.html]	Trò chơi mô phỏng
+1282	[tro-choi.html]	Học Demand Planning qua trò chơi
+1283	[tro-choi.html]	Sáu trò chơi chạy trên trình duyệt, mỗi trò gắn với một buổi học và một chương giáo trình. Không cần cài đặt, không cần tài khoản.
+1284	[tro-choi.html]	<a class="badge" href="buoi-01.html">Buổi 1</a><a class="badge" href="buoi-08.html">Buổi 8</a><span class="badge gray">20–30 phút</span>
+1285	[tro-choi.html]	Trò chơi phân phối bia kinh điển của MIT: bạn điều hành một khâu trong chuỗi 4 khâu, chỉ thấy đơn của khâu sau. Trải nghiệm Bullwhip, rồi chơi lại khi được chia sẻ dữ liệu bán ra.
+1286	[tro-choi.html]	Chơi ngay
+1287	[tro-choi.html]	<a class="badge" href="buoi-05.html">Buổi 5</a><a class="badge" href="buoi-07.html">Buổi 7</a><span class="badge gray">10 phút</span>
+1288	[tro-choi.html]	Mười chuỗi ngẫu nhiên: nhìn đường xu hướng (ngang · thẳng · cong) và biên độ mùa vụ (không đổi · loe rộng) để chọn đúng ô trong ma trận Pegels và họ phương pháp dự báo.
+1289	[tro-choi.html]	<a class="badge" href="buoi-03.html">Buổi 3</a><a class="badge" href="buoi-04.html">Buổi 4</a><a class="badge" href="buoi-06.html">Buổi 6</a><a class="badge" href="buoi-08.html">Buổi 8</a><span class="badge gray">15 phút / chuỗi</span>
+1290	[tro-choi.html]	Dự báo 12 tháng liên tiếp cho các chuỗi thật của MBF (ổn định, mùa hè, xu hướng, Tết, khuyến mãi). Sai số của bạn được so với Naive, Seasonal Naive và SES — phán đoán của bạn có tạo giá trị (FVA)?
+1291	[tro-choi.html]	<a class="badge" href="buoi-07.html">Buổi 7</a><span class="badge gray">15 phút</span>
+1292	[tro-choi.html]	Xếp 23 mã MBF vào nhóm ABC theo giá trị, XYZ theo độ biến động (cẩn thận bẫy CV thô của hàng mùa vụ), rồi chọn chính sách dự báo – tồn kho cho từng ô.
+1293	[tro-choi.html]	<a class="badge" href="buoi-09.html">Buổi 9</a><span class="badge gray">15–20 phút</span>
+1294	[tro-choi.html]	Chọn điểm đặt hàng và lượng đặt (hoặc chu kỳ và mức tối đa) cho 52 tuần nhu cầu ngẫu nhiên. Đạt fill rate ≥ 98% với chi phí thấp nhất — rồi bật lead time dao động để thấy cái giá của bất định.
+1295	[tro-choi.html]	<a class="badge" href="buoi-09.html">Buổi 9</a><span class="badge gray">10 phút</span>
+1296	[tro-choi.html]	Tám sản phẩm quà Tết, mỗi sản phẩm chỉ sản xuất một lần. Dùng tỷ lệ tới hạn để quyết định làm nhiều hay ít hơn dự báo trung bình — và tách bạch quyết định tốt với kết quả may mắn.
+1297	[tro-choi.html]	Gợi ý tổ chức trong giờ học trực tuyến
+1298	[tro-choi.html]	Trước
+1299	[tro-choi.html]	Giảng viên gửi đường link trò chơi trong khung chat; học viên mở trên máy tính (điện thoại cũng chơi được).
+1300	[tro-choi.html]	Chơi theo nhóm ở phòng nhóm (breakout room) 10–20 phút. Mỗi nhóm chụp màn hình kết quả cuối và dán vào chat.
+1301	[tro-choi.html]	Thảo luận theo câu hỏi cuối trò chơi, nối với khái niệm trong slide. Ai có kỷ lục tốt nhất chia sẻ cách làm.

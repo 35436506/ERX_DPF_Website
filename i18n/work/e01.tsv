@@ -1,0 +1,166 @@
+146	HW7 · Capstone proposal
+147	<span data-due="7">2 days before Session 8</span>
+148	<a href="buoi-08.html"><strong>Cross-functional collaboration &amp; Demand Review</strong></a><br/><span class="small muted">FVA, Tracking Signal and a 60-minute Demand Review meeting game</span>
+149	Process &amp; decisions
+150	HW8 · The consensus number for my portfolio
+151	<span data-due="8">2 days before Session 9</span>
+152	<a href="buoi-09.html"><strong>From forecast to inventory and S&amp;OP</strong></a><br/><span class="small muted">Safety stock, early warning, shelf life, capacity and 5 KPIs</span>
+153	HW9 · Inventory, handover and the S&amp;OP page
+154	<span data-due="9">48 hours before Session 10 (final capstone)</span>
+155	<a href="buoi-10.html"><strong>S&amp;OP meeting simulation &amp; handover</strong></a><br/><span class="small muted">Capstone presentations, surprise events and revealing MBF's 'future' answers</span>
+156	Synthesis
+157	Capstone presentation
+158	The rhythm of a session
+159	Warm-up 10' → Concepts ~40' → Excel practice ~55' → Break 10' → Company corner ~35' → Wrap-up &amp; exit ticket 30'. Session 8 has a 60-minute Demand Review meeting game; Session 10 is the group presentation to the panel.
+160	Homework · ERX Demand Planning
+161	Nine milestones to the capstone project
+162	Each assignment works on your own portfolio and gradually fills in Capstone_Template.xlsx.
+163	<a class="btn sm" download="" href="files/docs/ERX_DPF_Homework_Pack.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Homework_Pack.docx">⤓ Word</a><a class="btn sm" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template</a><a class="btn sm primary" data-lms="" href="#">Submit</a>
+164	Overview &amp; deadlines
+165	Assignment
+166	Content (capstone milestone)
+167	Submitted
+168	The forecasting map of my portfolio
+169	Session 1
+170	Cleaning my portfolio
+171	Session 2
+172	Benchmarks for my portfolio
+173	Session 3
+174	Exponential smoothing for my portfolio
+175	Session 4
+176	Seasonality &amp; Tết in my portfolio
+177	Session 5
+178	Promotions in my portfolio
+179	Session 6
+180	Capstone proposal
+181	Session 7
+182	The consensus number for my portfolio
+183	Session 8
+184	Inventory, handover and the S&amp;OP page
+185	Session 9
+186	How the homework works
+187	Each assignment is <strong>a milestone of the capstone project</strong>: you work on your own portfolio (P1–P6 or approved company data) and gradually fill in Capstone_Template.xlsx. By Session 10 you will have most of a complete forecasting cycle.
+188	Weight
+189	HW1–HW8: 30% of the course grade (3.75% each). HW9 is the final capstone, graded with the capstone rubric (45%).
+190	Submission
+191	On the LMS, before 23:59 on the due date (usually 2 days before the next session) so the instructor can give feedback in class.
+192	Grading
+193	A shared 0–4 scale (below) plus a specific description for each assignment. General feedback at the start of the next session, individual feedback on the LMS within 5 working days.
+194	Late
+195	Up to 24 hours: minus 1 level. After 24 hours: 0 points but you still get feedback.
+196	Tools
+197	Excel is required; Forecasting Lab and Python may be used to check or speed up — the final numbers live in the workbook.
+198	Shared 0–4 scale
+199	Level
+200	Description
+201	4 · Excellent
+202	Correct and complete; can explain why; handles unclear points and validates the result (e.g. against benchmarks, out-of-sample checks). Could serve as a model answer.
+203	3 · Good
+204	Correct in familiar situations and can explain the reasoning; small gaps that do not change the conclusion.
+205	2 · Pass
+206	Main parts done by following the guidance; some errors or loose reasoning but the conclusion is still usable.
+207	1 · Weak
+208	Submitted but mostly incorrect, incomplete or unexplained; the conclusion is not usable.
+209	0 · Not submitted
+210	Not submitted, wrong assignment submitted, or a breach of academic integrity / data confidentiality.
+211	After Session 1 · Why forecast demand &amp; forecasting hierarchy
+212	Objective
+213	Understand your portfolio before forecasting: the shape of demand, variability at different levels and who uses which number.
+214	Learning outcomes
+215	23:59, 2 days before Session 2
+216	Time needed
+217	≈ 2 hours
+218	1 Excel file + 1 paragraph (LMS)
+219	1/8 of 30% (HW1–HW8)
+220	Tasks
+221	Take your assigned portfolio (P1–P6, 6 SKU × channel series) — or register to use anonymised company data
+222	Plot the 6 series (Lab pages for Sessions 1–2 or Excel); compute CV at series level and SKU level
+223	Build the department – decision map for these 6 series (use the Bai2_BanDo template)
+224	Write 150–200 words: 3 things that look 'odd' in the data and which questions you would ask whom
+225	Description for this assignment
+226	CV correct at both levels, explains why the higher level is more stable; a specific department – decision map for the 6 series; 3 sharp 'odd' points with questions sent to the right people
+227	CV correct; sensible map; comments have ideas but lack depth
+228	Small errors in CV; generic map
+229	CV or map missing; comments not tied to the data
+230	Not submitted or wrong assignment
+231	Tips
+232	Lab · the Session 1 page lets you quickly check results before filling in Excel.
+233	The B01 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+234	After Session 2 · Understanding and cleaning demand data
+235	Turn sales data into trustworthy demand data with an audit log.
+236	2 days before Session 3
+237	Capstone_Template (sheet 02) + 1 rule
+238	Link
+239	The 'Data' criterion of the capstone rubric
+240	Use sales_history (the RAW data) for the 6 series of your portfolio — not the class's cleaned version
+241	Detect and treat every anomaly; log it in sheet 02 of Capstone_Template.xlsx
+242	Compare your result with demand_clean.csv: where does it differ, and why?
+243	Write 1 rule 'When… if… then… unless…' drawn from your portfolio
+244	All issues found; treated by the right rule for each channel; log has every column; comparison with demand_clean explained; the rule is usable
+245	Most issues found and treated correctly; clear log
+246	Clear treatment but misses 1–2 issues; log lacks reasons
+247	Overwrites the raw numbers or has no log
+248	Lab · the Session 2 page lets you quickly check results before filling in Excel.
+249	The B02 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+250	After Session 3 · Your first forecast and measuring error
+251	Set the benchmarks every later model must beat; evaluate properly out of sample.
+252	2 days before Session 4
+253	Capstone_Template (sheet 03) + a 5-line report
+254	The 'Model evaluation' criterion of the capstone
+255	For the 6 series of your portfolio: Naive, Seasonal Naive, MA(3) over the 6 test months
+256	A table of 6 metrics; choose a suitable benchmark for each series and explain it with the demand shape
+257	Fill in sheet 03 of Capstone_Template (first 3 rows of each series)
+258	A 5-line report for your portfolio
+259	3 benchmarks × 6 series correct; 6 metrics correct; benchmark chosen by demand shape; spots unsuitable metrics (e.g. MAPE on series with zero months); sharp 5-line report
+260	Correct calculations; sensible choices
+261	An error in 1 metric or train data mixed into the evaluation
+262	No train/test split
+263	Lab · the Session 3 page lets you quickly check results before filling in Excel.
+264	The B03 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+265	After Session 4 · Exponential Smoothing &amp; rolling forecasts
+266	Try exponential smoothing and evaluate by forecast lag.
+267	2 days before Session 5
+268	Lab Session 4 has a 'Rolling by lag' tab
+269	SES, Holt and damped Holt for the non-seasonal series of your portfolio (Excel or Lab)
+270	Parameters chosen on train; evaluated on test; compared with the HW3 benchmarks
+271	Rolling: lag-1 and lag-3 WMAPE for at least 2 series
+272	Update sheet 03 of Capstone_Template
+273	Parameters optimised on train with Solver; compared with benchmarks on test; lag-1/lag-3 rolling correct; explains why error grows with lag
+274	Main parts correct; rolling done but not explained
+275	Parameters set by hand or rolling missing
+276	Optimised on test or wrong formulas
+277	Lab · the Session 4 page lets you quickly check results before filling in Excel.
+278	The B04 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+279	After Session 5 · Seasonality &amp; the Lunar New Year (Tết) effect
+280	Model seasonality and the moving Tết month for your portfolio.
+281	2 days before Session 6
+282	≈ 2–2.5 hours
+283	Lab Session 5 · 'Tết shifts month' tab
+284	Seasonal indices for the seasonal series of your portfolio (remove events first)
+285	Holt-Winters (additive/multiplicative) — chosen on test; compared with Seasonal Naive
+286	For Tết-sensitive items: forecast Dec 2026–Feb 2027 by the Tết calendar; record assumptions in sheet 05
+287	Preliminary 12-month forecast in sheet 04 of Capstone_Template
+288	Seasonal indices computed after removing events; additive/multiplicative chosen on test; Tết 2027 reallocated across Dec–Feb with stated assumptions; sensible preliminary 12-month forecast
+289	Main parts correct; Tết treated but assumptions incomplete
+290	Seasonality correct but copies the same month last year for Tết
+291	Seasonality not treated
+292	Lab · the Session 5 page lets you quickly check results before filling in Excel.
+293	The B05 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+294	After Session 6 · Regression, price and promotions
+295	Separate baseline from uplift; test Marketing's expectations with data and money.
+296	2 days before Session 7
+297	Capstone_Template + a 5-line recommendation
+298	Series without promotions?
+299	Use K01 MT as the substitute exercise
+300	The promoted MT series of your portfolio: regression with at least 3 known-in-advance variables
+301	Estimate uplift for the approved promotions in Oct–Dec 2026; compare with Marketing's expectations
+302	Gross margin with/without the promotion for one event; a 5-line recommendation
+303	Record promotion adjustments and assumptions in sheets 04–05 of Capstone_Template
+304	Regression with ≥ 3 known-in-advance variables, coefficients interpreted; uplift vs Marketing's expectation; gross margin with/without promotion including the month after; clear recommendation
+305	Model and P&amp;L correct; generic recommendation
+306	Regression done but uses variables not known in advance, or P&amp;L incomplete
+307	Takes Marketing's expectation without checking it
+308	Lab · the Session 6 page lets you quickly check results before filling in Excel.
+309	The B06 Solution file (released after class) shows how to present — it is not the answer for your portfolio.
+310	After Session 7 · Choosing models by product group
+311	Fix the scope and method of your capstone — proposed like a real project.

@@ -1,0 +1,164 @@
+456	<a class="btn sm primary" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template.xlsx</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Capstone_Brief.pdf">⤓ Brief (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Capstone_Brief.docx">⤓ Word</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a><a class="btn sm" data-lab="buoi-10" href="lab.html">Lab · test-run the cycle</a><a class="btn sm" data-lms="" href="#">Submit</a>
+457	1. Context
+458	It is early October 2026. You are the <strong>Demand Planner</strong> at Mekong Bloom Foods (MBF), responsible for a portfolio of 6 SKU × channel series. Data is locked up to the end of September 2026. Over the next three weeks you must run a full monthly forecasting cycle, take the results to the S&amp;OP meeting, and hand over the October 2026–September 2027 demand plan to Production Planning.
+459	The business questions you must answer
+460	What is the unconstrained demand of the 6 series over the next 12 months — and how far can it be trusted?
+461	Which business information (Tết 2027, approved promotions, events) should be layered onto the statistical forecast, and on what evidence?
+462	How much safety stock is needed at which service level, and how much inventory capital does that tie up?
+463	What are the three biggest risks/opportunities, and which decisions do you need leadership to make in the S&amp;OP meeting?
+464	2. Learning outcomes assessed
+465	Code
+466	Prepare demand data: detect errors and noise (stock-outs, end-of-period loading, returns, code changes, unit errors), restore unconstrained demand and keep an auditable adjustment log.
+467	Build baseline forecasts (Naive, MA, SES, Holt) and evaluate them out of sample with suitable metrics (WMAPE, Bias, MASE), including by forecast lag.
+468	Model seasonality, the Tết calendar effect, price and promotions; separate baseline from uplift and assess the financial return of promotions.
+469	Design portfolio-level forecasting policies (ABC/XYZ, intermittent demand, aggregate levels) and select models on out-of-sample evidence.
+470	Run a Demand Review: bring in information from every department, measure FVA and Tracking Signal, set adjustment rules and challenge with evidence.
+471	Turn the forecast into operational decisions: safety stock from out-of-sample error, in-month early warning, shelf-life risk, capacity checks and value conversion for S&amp;OP.
+472	Complete a full monthly forecasting cycle, present an S&amp;OP recommendation with trade-offs and hand over the unconstrained demand plan to Production Planning.
+473	3.1 Option A — portfolio assigned by the instructor (default)
+474	The instructor assigns one portfolio P1–P6 in Session 1 (balancing difficulty across learners). P0 is the instructor's worked example, released to the class in Session 10.
+475	Series
+476	Points to watch
+477	End-of-quarter loading; DMS sell-out available; stock-out Jan 2025
+478	Upward trend; 15-day stock-out Mar 2026 (POs still recorded)
+479	Strong Tết; real event Jun 2024; end-of-quarter loading
+480	Summer seasonality; stock-out May 2025
+481	Promotion (Nov 2026 approved); Tết
+482	Intermittent B2B (Croston/SBA/TSB)
+483	End-of-quarter loading; DMS sell-out available
+484	Upward trend; ×24 unit error in Aug 2024
+485	Stable seasoning
+486	Seasonal; stock-out Jun 2026
+487	Tết gifts — short season
+488	Intermittent B2B
+489	Cannibalised by N02 when N02 is on promotion
+490	Trend
+491	12-day stock-out Nov 2024 (GT orders not recorded)
+492	Seasonal
+493	Near-expiry lots (FEFO)
+494	Intermittent
+495	Heavy promotions; cannibalises N01
+496	Tết; stock-out Jan 2026
+497	Code change S06 → S06N in Feb 2025 — history must be joined
+498	Strong summer seasonality (multiplicative); near-expiry lots
+499	B2B/OEM in batches
+500	Seasoning
+501	Stable, low volume
+502	Confectionery
+503	Tết gift returns Mar 2024, Mar 2025
+504	New product from Sep 2025; channel fill in the first 2 months
+505	Missing data Jul 2025
+506	3.2 Option B — your own company's data
+507	Register in HW1; submit an anonymised data description in <strong>HW7</strong> for the instructor's approval (Pass/Revise gate).
+508	Minimum requirements: 6 series, ≥ 24 months of monthly history, at least 1 seasonal or promoted series; cost/selling price available (may be scaled).
+509	Anonymise as in section 6.3 of the course handbook: encode names, multiply by a fixed secret factor, round consistently; do not edit individual values; do not shift dates.
+510	Include confirmation from your line manager that the data may be used for learning.
+511	Same rubric as Option A; criterion 1 is graded on the real difficulty of the data you bring.
+512	4. Deliverables
+513	Deliverable
+514	Requirements
+515	All sheets 01–09 (see 4.1); every number in the report must trace back to the workbook
+516	Graded with the report
+517	Individual report, 6–8 pages
+518	Structure in 4.2; A4, 11-pt font, appendices excluded
+519	45% (individual capstone)
+520	8-minute group slides
+521	Combine the group's portfolios; up to 6 slides; presented in Session 10
+522	15% (group presentation)
+523	<strong>Deadline:</strong> 48 hours before Session 10, on the LMS. File names: <code>HoTen_Portfolio_Capstone.xlsx</code> / <code>.pdf</code>.
+524	4.1 Workbook — sheets
+525	Content
+526	Milestone (homework)
+527	Choose 6 series (drop-down list) → 36 months of demand appear automatically
+528	Data adjustment log (working from the raw sales_history earns extra credit)
+529	≥ 3 methods per series (including Naive/Seasonal Naive); WMAPE, Bias, MASE on the 6 test months; chosen method + reasons
+530	Statistical forecast Oct 2026–Sep 2027 + adjustments with assumption codes = consensus number
+531	Assumption log: one row per adjustment, with source/evidence
+532	Out-of-sample error σ, lead time, service level, safety stock, ROP
+533	Production Planning handover file (pulled from 04 and 06) + risk notes
+534	Volume → value; 3 risks/opportunities; decisions to be made
+535	Self-check before submitting
+536	Before the deadline
+537	4.2 Suggested report structure
+538	Section
+539	Length
+540	1. Executive summary
+541	Conclusion, the key money figures, decisions to be made
+542	2. Portfolio &amp; data
+543	Demand shapes, ABC/XYZ, data issues and how they were treated
+544	3. Methods &amp; evaluation
+545	Candidates, out-of-sample results vs benchmarks, choice and reasons
+546	4. Demand plan &amp; assumptions
+547	12-month consensus number, adjustments (Tết, promotions, events), confidence
+548	5. Inventory &amp; operational risk
+549	Safety stock, service level, capital; warnings; shelf life; capacity
+550	6. S&amp;OP recommendation
+551	3 risks/opportunities, options, trade-offs, decision
+552	7. Reflection
+553	What you would do differently; limits of the analysis; lessons to apply at work
+554	Appendix
+555	Detailed tables, extra charts, AI-use declaration
+556	No limit
+557	5. Individual capstone criteria (45%)
+558	Each criterion is scored on a 0–4 scale (levels 4, 3, 2, 1 described below; 0 = missing). Capstone score = Σ(weight × level)/4 × 100.
+559	Reference thresholds: a capstone ≥ 70 corresponds to Distinction; &lt; 40 does not qualify for the certificate even if the total is ≥ 50.
+560	6. Group S&amp;OP presentation (15%)
+561	Groups of 3–5 combine their portfolios into one S&amp;OP pack: total 12-month revenue, shared risks, decisions to be made.
+562	8-minute presentation + 4 minutes of Q&amp;A in front of a panel (CEO, CFO, Sales Director, Production Director, Production Planning).
+563	When the group starts presenting, the panel reveals <strong>one surprise event card</strong>; the group uses the last 5 minutes to quantify it and make a recommendation.
+564	Card
+565	Event
+566	A · Competitor price cut
+567	A competitor cuts the price of packet noodles by 15% in the MT channel from 15 Nov 2026 for 6 weeks.
+568	B · Material shortage
+569	The PET preform supplier announces a 30% cut in deliveries for December 2026.
+570	C · Large export order
+571	An OEM customer asks for a quote for 40 batches of H03 for delivery in Feb 2027 (normally 2–3 batches/month).
+572	D · Weather
+573	A long, early heatwave is forecast from March 2027.
+574	Presentation criteria
+575	7. Timeline and milestones
+576	Week
+577	Milestone
+578	Main work
+579	Sessions 1–3
+580	Receive portfolio; explore; clean; benchmarks
+581	Sessions 4–6
+582	SES/Holt; seasonality &amp; Tết; promotions
+583	HW7 · Proposal
+584	Portfolio policy; method choice; 3-week plan; Option B approval
+585	Consensus number + Demand Review minutes
+586	Inventory, handover, S&amp;OP page; finish the report
+587	48 hours before Session 10
+588	Final submission
+589	Workbook + report + group slides
+590	Session 10
+591	Presentation
+592	Simulated S&amp;OP meeting; MBF's 'future' answers revealed
+593	8. Frequently asked questions
+594	Question
+595	Answer
+596	May I use the Lab or Python?
+597	Yes. But the final numbers must live in the workbook and be reproducible.
+598	Is accuracy against the 'future' graded?
+599	No. In Session 10 the instructor reveals actual demand so the whole class learns from the error — the quality of your method and reasoning is what is graded.
+600	Do I have to use demand_clean?
+601	Not required. Cleaning from sales_history yourself scores higher on criterion 1.
+602	My series has no promotions?
+603	Say so in the report; criterion 3 is then graded on Tết, events and other business information.
+604	May the report be in English?
+605	Yes, Vietnamese or English.
+606	Self-check before submitting · <span data-capcount=""></span>
+607	<input data-p="cap.c1" type="checkbox"/> Data: every adjustment is in the log, raw numbers are not overwritten
+608	<input data-p="cap.c2" type="checkbox"/> Each series has ≥ 3 methods, including Naive/Seasonal Naive benchmarks, evaluated on the 6 test months
+609	<input data-p="cap.c3" type="checkbox"/> No parameters optimised on test data; no unknown future variables used
+610	<input data-p="cap.c4" type="checkbox"/> Tết 2027 considered for Tết-sensitive items; approved promotions have assumptions
+611	<input data-p="cap.c5" type="checkbox"/> Every non-zero adjustment has an assumption code and a source
+612	<input data-p="cap.c6" type="checkbox"/> σ is the out-of-sample error (not the standard deviation of demand); SS and ROP in the right units
+613	<input data-p="cap.c7" type="checkbox"/> Handover file has all 72 rows (6 series × 12 months), unconstrained by capacity
+614	<input data-p="cap.c8" type="checkbox"/> S&amp;OP summary: money values, 3 risks/opportunities, decisions to be made
+615	<input data-p="cap.c9" type="checkbox"/> 6–8 page report in inverted-pyramid style; group slides ≤ 8 minutes
+616	Progress · ERX Demand Planning
+617	Progress tracker
+618	Your learning progress
+619	Tick off what you have done and record your scores as they come in. Data is stored only in this browser — use the Export button to back up or move to another device.

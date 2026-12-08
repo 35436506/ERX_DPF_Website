@@ -1,0 +1,122 @@
+750	Python basics for Demand Planners
+751	Optional — a 10-chapter text with 9 Jupyter notebooks that run straight away on MBF data (student and solution versions). Works on Google Colab, no installation needed.
+752	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=1&amp;t=Python%20basics%20(Vietnamese)">Read the text (Vietnamese)</a><a class="btn sm" download="" href="files/data/Python_Co_Ban_Notebooks.zip">⤓ Notebooks + data (.zip)</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Python_Co_Ban.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Python_Co_Ban.docx">⤓ Word</a>
+753	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=4&amp;t=Setup%20and%20using%20notebooks">Setup and using notebooks</a>
+754	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=6&amp;t=Python%20basics%20through%20Demand%20Planning%20examples">Python basics through Demand Planning examples</a>
+755	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=10&amp;t=pandas%3A%20reading%2C%20filtering%20and%20aggregating%20MBF%20data">pandas: reading, filtering and aggregating MBF data</a>
+756	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=15&amp;t=Plotting%20demand%20with%20matplotlib">Plotting demand with matplotlib</a>
+757	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=18&amp;t=Cleaning%20demand%20data">Cleaning demand data</a>
+758	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=21&amp;t=Benchmark%20forecasts%20and%20measuring%20error">Benchmark forecasts and measuring error</a>
+759	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=24&amp;t=SES%2C%20Holt%20and%20rolling%20forecasts">SES, Holt and rolling forecasts</a>
+760	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=26&amp;t=Seasonality%2C%20T%E1%BA%BFt%20and%20promotion%20regression">Seasonality, Tết and promotion regression</a>
+761	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=29&amp;t=Portfolio%2C%20FVA%20and%20safety%20stock">Portfolio, FVA and safety stock</a>
+762	<a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=32&amp;t=Using%20AI%20to%20help%20write%20code%20%E2%80%94%20safely%20and%20verified">Using AI to help write code — safely and verified</a>
+763	Automated reporting toolkit (Chapter 22)
+764	An Excel workbook that computes forecast KPIs (WMAPE, Bias, FVA, Tracking Signal), 3 VBA modules (data load, exceptions, commentary, AI, PDF export), a Power BI kit (star-schema data, Power Query, DAX, theme, Copilot prompts) and a Python script — all for the same September 2026 data.
+765	<a class="btn sm primary" download="" href="files/data/ERX_Automation_Kit.zip">⤓ Download the toolkit (.zip)</a><a class="btn sm" href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=112&amp;t=Chapter%2022%20%C2%B7%20Automated%20forecast%20reporting%20with%20Excel%20VBA%2C%20Power%20BI%20and%20AI">Read Chapter 22</a>
+766	ERX's original Lecture Notes (further reading)
+767	ERX's foundation text (94 pages, Vietnamese) for deeper reading. Click a chapter title to open it at the right page in the reader.
+768	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=1&amp;t=ERX%20Lecture%20Notes">Read from the start</a><a class="btn sm" download="" href="files/docs/ERX_Lecture_Notes.pdf">⤓ PDF</a>
+769	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=7&amp;t=Reading%20demand%20shapes">Reading demand shapes</a>
+770	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=18&amp;t=Measuring%20accuracy">Measuring accuracy</a>
+771	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=50&amp;t=From%20forecast%20to%20operational%20decisions">From forecast to operational decisions</a>
+772	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=73&amp;t=Overfitting%20checks%20and%20review">Overfitting checks and review</a>
+773	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=81&amp;t=Handling%20difficult%20real-world%20data">Handling difficult real-world data</a>
+774	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=85&amp;t=Presenting%20forecast%20results%20effectively">Presenting forecast results effectively</a>
+775	<a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=89&amp;t=Summary%20framework%20and%20formula%20sheet">Summary framework and formula sheet</a>
+776	9 practice cases (not graded), each linked to a session. Vietnamese.
+777	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Read online</a><a class="btn sm" download="" href="files/docs/ERX_Case_Studies.pdf">⤓ PDF</a>
+778	Title
+779	Used in
+780	Four SKUs and four different decisions
+781	A more accurate forecast that costs more
+782	Smoothing demand and booking trucks before the peak
+783	Sessions 4, 5
+784	Forecasting repairs and how many technicians to prepare
+785	A promotion raises sales — but does it raise profit?
+786	The S&amp;OP meeting when the forecast enters the production plan
+787	Sessions 8, 10
+788	Did the model win by forecasting well or by peeking at the answers?
+789	Sessions 3, 7
+790	The ERP says demand is falling but customers are still waiting for goods
+791	A more expensive supplier can be the better choice
+792	Original Python manual &amp; the dpkit library
+793	ERX's original Python manual and the dpkit library (identical to the Lab) for those who want to automate.
+794	<a class="btn sm primary" href="xem.html?f=files/docs/ERX_Manual_Python.pdf&amp;t=Python%20Manual">Read the Python manual</a><a class="btn sm" download="" href="files/docs/ERX_Manual_Python.pdf">⤓ PDF</a><a class="btn sm" download="" href="files/data/dpkit_python.zip">⤓ dpkit (Python)</a>
+795	Course documents
+796	Document
+797	Download
+798	<strong>Course handbook</strong> — learning outcomes, assessment, materials
+799	<strong>Homework</strong> HW1–HW9 + grading criteria
+800	Slides for the 10 sessions
+801	Download
+802	<strong>Session 1</strong>
+803	<a href="buoi-01.html">Why forecast demand &amp; forecasting hierarchy</a>
+804	<strong>Session 2</strong>
+805	<a href="buoi-02.html">Understanding and cleaning demand data</a>
+806	<strong>Session 3</strong>
+807	<a href="buoi-03.html">Your first forecast and measuring error</a>
+808	<strong>Session 4</strong>
+809	<a href="buoi-04.html">Exponential Smoothing &amp; rolling forecasts</a>
+810	<strong>Session 5</strong>
+811	<a href="buoi-05.html">Seasonality &amp; the Lunar New Year (Tết) effect</a>
+812	<strong>Session 6</strong>
+813	<a href="buoi-06.html">Regression, price and promotions</a>
+814	<strong>Session 7</strong>
+815	<a href="buoi-07.html">Choosing models by product group</a>
+816	<strong>Session 8</strong>
+817	<a href="buoi-08.html">Cross-functional collaboration &amp; Demand Review</a>
+818	<strong>Session 9</strong>
+819	<a href="buoi-09.html">From forecast to inventory and S&amp;OP</a>
+820	<strong>Session 10</strong>
+821	<a href="buoi-10.html">S&amp;OP meeting simulation &amp; handover</a>
+822	Excel practice files
+823	Work in the yellow cells. The instructor releases the answer version after each session.
+824	<a download="" href="files/excel/B01_PhanCap_CV_Student.xlsx">Download</a>
+825	<a download="" href="files/excel/B02_LamSach_DuLieu_Student.xlsx">Download</a>
+826	<a download="" href="files/excel/B03_DuBao_SaiSo_Student.xlsx">Download</a>
+827	<a download="" href="files/excel/B04_SES_Holt_Student.xlsx">Download</a>
+828	<a download="" href="files/excel/B05_MuaVu_Tet_Student.xlsx">Download</a>
+829	<a download="" href="files/excel/B06_HoiQuy_KhuyenMai_Student.xlsx">Download</a>
+830	<a download="" href="files/excel/B07_DanhMuc_ChonMoHinh_Student.xlsx">Download</a>
+831	<a download="" href="files/excel/B08_DemandReview_FVA_Student.xlsx">Download</a>
+832	<a download="" href="files/excel/B09_TonKho_SOP_Student.xlsx">Download</a>
+833	<a download="" href="files/excel/B10_MoPhong_SOP_Student.xlsx">Download</a>
+834	<a download="" href="files/excel/Capstone_Template.xlsx">Download</a>
+835	Mekong Bloom Foods case data
+836	13 CSV tables (36 months Oct 2023–Sep 2026, 46 SKU × channel series). <a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Download the dataset (.zip)</a>
+837	Data dictionary
+838	Table
+839	Field
+840	Meaning
+841	Unit
+842	Notes
+843	Item code (ERP code)
+844	S06 and S06N are the same planning item (code change)
+845	Planning item code used to join history
+846	Use this column to join S06+S06N
+847	Planning unit
+848	All quantities in sales_history are in this unit
+849	Retail units per case
+850	packs/cups/bottles/boxes
+851	Used to detect unit errors
+852	Distributor selling price / unit cost
+853	thousand VND per planning unit
+854	Used to convert volume → value
+855	Shelf life
+856	days
+857	Replenishment lead time (production/import)
+858	weeks
+859	Used for safety stock
+860	Minimum order/production quantity
+861	planning units
+862	Month (YYYY-MM)
+863	36 months: 2023-10 → 2026-09
+864	Channel
+865	GT = general trade (including HoReCa/B2B); MT = supermarkets, chains
+866	Order quantity
+867	MT: the chains' POs, recorded in full even during stock-outs. GT: distributors do not record rejected orders
+868	Shipped quantity
+869	Limited by inventory; end-of-quarter loading in GT
+870	Returns recorded in the month
+871	This is the 'sales' figure in the financial reports — NOT demand

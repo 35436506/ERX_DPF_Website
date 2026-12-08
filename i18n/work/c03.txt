@@ -1,0 +1,164 @@
+456	[capstone.html]	<a class="btn sm primary" download="" href="files/excel/Capstone_Template.xlsx">⤓ Capstone_Template.xlsx</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Capstone_Brief.pdf">⤓ Đề bài PDF</a><a class="btn sm" download="" href="files/docs/ERX_DPF_Capstone_Brief.docx">⤓ Word</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a><a class="btn sm" data-lab="buoi-10" href="lab.html">Lab · chạy thử chu kỳ</a><a class="btn sm" data-lms="" href="#">Nộp bài</a>
+457	[capstone.html]	1. Bối cảnh
+458	[capstone.html]	Hôm nay là đầu tháng 10/2026. Bạn là <strong>Demand Planner</strong> của Mekong Bloom Foods (MBF), phụ trách một danh mục gồm 6 chuỗi SKU × kênh. Dữ liệu đã khóa đến hết 09/2026. Trong ba tuần tới, bạn phải chạy trọn một chu kỳ dự báo tháng, mang kết quả vào cuộc họp S&amp;OP, và bàn giao kế hoạch nhu cầu 10/2026–09/2027 cho bộ phận Production Planning.
+459	[capstone.html]	Câu hỏi kinh doanh bạn phải trả lời
+460	[capstone.html]	Nhu cầu chưa giới hạn của 6 chuỗi trong 12 tháng tới là bao nhiêu — và tin được đến mức nào?
+461	[capstone.html]	Những thông tin kinh doanh nào (Tết 2027, khuyến mãi đã duyệt, sự kiện) cần đắp lên dự báo thống kê, với bằng chứng gì?
+462	[capstone.html]	Cần bao nhiêu tồn kho an toàn ở mức phục vụ nào, và vốn tồn kho tương ứng là bao nhiêu?
+463	[capstone.html]	Ba rủi ro/cơ hội lớn nhất và quyết định bạn cần lãnh đạo chốt trong cuộc họp S&amp;OP là gì?
+464	[capstone.html]	2. Chuẩn đầu ra được đánh giá
+465	[capstone.html]	Mã
+466	[capstone.html]	Chuẩn bị dữ liệu nhu cầu: phát hiện lỗi và nhiễu (đứt hàng, đẩy hàng cuối kỳ, trả hàng, đổi mã, lỗi đơn vị), phục hồi nhu cầu chưa bị giới hạn và lưu nhật ký điều chỉnh có thể kiểm toán.
+467	[capstone.html]	Xây dựng dự báo nền (Naive, MA, SES, Holt) và đánh giá ngoài mẫu bằng thước đo phù hợp (WMAPE, Bias, MASE), kể cả theo độ trễ dự báo.
+468	[capstone.html]	Mô hình hóa mùa vụ, hiệu ứng lịch Tết, giá và khuyến mãi; tách baseline – uplift và đánh giá hiệu quả tài chính của khuyến mãi.
+469	[capstone.html]	Thiết kế chính sách dự báo cấp danh mục (ABC/XYZ, nhu cầu gián đoạn, cấp tổng hợp) và chọn mô hình bằng bằng chứng ngoài mẫu.
+470	[capstone.html]	Vận hành Demand Review: lồng ghép thông tin các phòng ban, đo FVA và Tracking Signal, đặt quy tắc điều chỉnh và phản biện bằng bằng chứng.
+471	[capstone.html]	Chuyển dự báo thành quyết định vận hành: Safety Stock từ sai số ngoài mẫu, cảnh báo sớm trong tháng, rủi ro hạn dùng, đối chiếu năng lực và quy đổi giá trị cho S&amp;OP.
+472	[capstone.html]	Thực hiện trọn một chu kỳ dự báo tháng, trình bày khuyến nghị S&amp;OP có đánh đổi và bàn giao kế hoạch nhu cầu chưa giới hạn cho Production Planning.
+473	[capstone.html]	3.1 Phương án A — portfolio do giảng viên giao (mặc định)
+474	[capstone.html]	Giảng viên giao một portfolio P1–P6 ở Buổi 1 (cân bằng độ khó giữa các học viên). P0 là bài mẫu của giảng viên, mở cho lớp ở Buổi 10.
+475	[capstone.html]	Chuỗi
+476	[capstone.html]	Điểm cần chú ý
+477	[capstone.html]	Đẩy hàng cuối quý; có sell-out DMS; hết hàng 01/2025
+478	[capstone.html]	Xu hướng tăng; hết hàng 15 ngày 03/2026 (PO vẫn ghi)
+479	[capstone.html]	Tết mạnh; sự kiện thật 06/2024; đẩy hàng cuối quý
+480	[capstone.html]	Mùa vụ hè; hết hàng 05/2025
+481	[capstone.html]	Khuyến mãi (11/2026 đã duyệt); Tết
+482	[capstone.html]	B2B gián đoạn (Croston/SBA/TSB)
+483	[capstone.html]	Đẩy hàng cuối quý; có sell-out DMS
+484	[capstone.html]	Xu hướng tăng; lỗi đơn vị ×24 tháng 08/2024
+485	[capstone.html]	Gia vị ổn định
+486	[capstone.html]	Mùa vụ; hết hàng 06/2026
+487	[capstone.html]	Quà Tết — mùa vụ ngắn
+488	[capstone.html]	B2B gián đoạn
+489	[capstone.html]	Bị N02 ăn lạm khi N02 khuyến mãi
+490	[capstone.html]	Xu hướng
+491	[capstone.html]	Hết hàng 12 ngày 11/2024 (đơn GT không ghi)
+492	[capstone.html]	Mùa vụ
+493	[capstone.html]	Có lô cận date (FEFO)
+494	[capstone.html]	Gián đoạn
+495	[capstone.html]	Khuyến mãi dày; ăn lạm sang N01
+496	[capstone.html]	Tết; hết hàng 01/2026
+497	[capstone.html]	Đổi mã S06 → S06N 02/2025 — phải nối lịch sử
+498	[capstone.html]	Mùa vụ hè mạnh (nhân); lô cận date
+499	[capstone.html]	B2B/OEM theo lô
+500	[capstone.html]	Gia vị
+501	[capstone.html]	Ổn định, khối lượng nhỏ
+502	[capstone.html]	Bánh kẹo
+503	[capstone.html]	Trả hàng quà Tết 03/2024, 03/2025
+504	[capstone.html]	Sản phẩm mới từ 09/2025; lấp đầy kênh 2 tháng đầu
+505	[capstone.html]	Thiếu dữ liệu 07/2025
+506	[capstone.html]	3.2 Phương án B — dữ liệu công ty của bạn
+507	[capstone.html]	Đăng ký ở BT1; nộp mô tả dữ liệu đã ẩn danh ở <strong>BT7</strong> để giảng viên duyệt (cổng Đạt/Cần sửa).
+508	[capstone.html]	Yêu cầu tối thiểu: 6 chuỗi, ≥ 24 tháng lịch sử theo tháng, có ít nhất 1 chuỗi mùa vụ hoặc khuyến mãi; có giá vốn/giá bán (có thể đã nhân hệ số).
+509	[capstone.html]	Ẩn danh theo mục 6.3 của Sổ tay khóa học: mã hóa tên, nhân hệ số cố định giữ kín, làm tròn nhất quán; không sửa từng giá trị; không dịch ngày.
+510	[capstone.html]	Kèm xác nhận của quản lý trực tiếp rằng dữ liệu được phép dùng cho mục đích học tập.
+511	[capstone.html]	Rubric giống phương án A; tiêu chí 1 được chấm theo mức độ khó thực tế của dữ liệu bạn mang đến.
+512	[capstone.html]	4. Sản phẩm phải nộp
+513	[capstone.html]	Sản phẩm
+514	[capstone.html]	Yêu cầu
+515	[capstone.html]	Đủ sheet 01–09 (xem 4.1); mọi số trong báo cáo phải truy được về workbook
+516	[capstone.html]	Chấm cùng báo cáo
+517	[capstone.html]	Báo cáo cá nhân 6–8 trang
+518	[capstone.html]	Cấu trúc ở 4.2; A4, cỡ chữ 11, không tính phụ lục
+519	[capstone.html]	45% (capstone cá nhân)
+520	[capstone.html]	Slide nhóm 8 phút
+521	[capstone.html]	Gộp portfolio của nhóm; tối đa 6 slide; trình bày ở Buổi 10
+522	[capstone.html]	15% (trình bày nhóm)
+523	[capstone.html]	<strong>Hạn nộp:</strong> 48 giờ trước Buổi 10, nộp trên LMS. Tên file: <code>HoTen_Portfolio_Capstone.xlsx</code> / <code>.pdf</code>.
+524	[capstone.html]	4.1 Workbook — các sheet
+525	[capstone.html]	Nội dung
+526	[capstone.html]	Mốc (bài tập)
+527	[capstone.html]	Chọn 6 chuỗi (danh sách thả xuống) → 36 tháng nhu cầu tự hiện
+528	[capstone.html]	Nhật ký điều chỉnh dữ liệu (dùng dữ liệu gốc sales_history được cộng điểm)
+529	[capstone.html]	≥ 3 phương pháp/chuỗi (gồm Naive/Seasonal Naive); WMAPE, Bias, MASE trên 6 tháng test; phương pháp chọn + lý do
+530	[capstone.html]	Dự báo thống kê 10/2026–09/2027 + điều chỉnh có mã giả định = số đồng thuận
+531	[capstone.html]	Nhật ký giả định: mỗi điều chỉnh một dòng, có nguồn/bằng chứng
+532	[capstone.html]	σ sai số ngoài mẫu, lead time, mức phục vụ, Safety Stock, ROP
+533	[capstone.html]	File bàn giao Production Planning (tự lấy từ 04 và 06) + ghi chú rủi ro
+534	[capstone.html]	Sản lượng → giá trị; 3 rủi ro/cơ hội; quyết định cần chốt
+535	[capstone.html]	Tự kiểm tra trước khi nộp
+536	[capstone.html]	Trước hạn
+537	[capstone.html]	4.2 Cấu trúc báo cáo gợi ý
+538	[capstone.html]	Phần
+539	[capstone.html]	Độ dài
+540	[capstone.html]	1. Tóm tắt điều hành
+541	[capstone.html]	Kết luận, con số tiền chính, quyết định cần chốt
+542	[capstone.html]	2. Portfolio &amp; dữ liệu
+543	[capstone.html]	Hình dạng nhu cầu, ABC/XYZ, vấn đề dữ liệu và cách xử lý
+544	[capstone.html]	3. Phương pháp &amp; đánh giá
+545	[capstone.html]	Ứng viên, kết quả ngoài mẫu so với mốc, lựa chọn và lý do
+546	[capstone.html]	4. Kế hoạch nhu cầu &amp; giả định
+547	[capstone.html]	Số đồng thuận 12 tháng, điều chỉnh (Tết, KM, sự kiện), độ tin cậy
+548	[capstone.html]	5. Tồn kho &amp; rủi ro vận hành
+549	[capstone.html]	Safety Stock, mức phục vụ, vốn; cảnh báo; hạn dùng; năng lực
+550	[capstone.html]	6. Khuyến nghị S&amp;OP
+551	[capstone.html]	3 rủi ro/cơ hội, phương án, đánh đổi, quyết định
+552	[capstone.html]	7. Phản tư
+553	[capstone.html]	Điều bạn sẽ làm khác; giới hạn của phân tích; bài học áp dụng tại công ty
+554	[capstone.html]	Phụ lục
+555	[capstone.html]	Bảng chi tiết, biểu đồ bổ sung, khai báo dùng AI
+556	[capstone.html]	Không giới hạn
+557	[capstone.html]	5. Tiêu chí chấm capstone cá nhân (45%)
+558	[capstone.html]	Mỗi tiêu chí chấm theo thang 0–4 (mô tả mức 4, 3, 2, 1 dưới đây; 0 = không có). Điểm capstone = Σ(trọng số × mức)/4 × 100.
+559	[capstone.html]	Ngưỡng tham chiếu: capstone ≥ 70 tương ứng Distinction; &lt; 40 không đủ điều kiện nhận chứng nhận dù tổng điểm ≥ 50.
+560	[capstone.html]	6. Trình bày S&amp;OP nhóm (15%)
+561	[capstone.html]	Nhóm 3–5 người gộp portfolio thành một gói S&amp;OP: tổng doanh thu 12 tháng, rủi ro chung, quyết định cần chốt.
+562	[capstone.html]	8 phút trình bày + 4 phút hỏi đáp trước hội đồng (CEO, CFO, Giám đốc Kinh doanh, Giám đốc Sản xuất, Production Planning).
+563	[capstone.html]	Khi nhóm bắt đầu trình bày, hội đồng công bố <strong>một phiếu sự kiện bất ngờ</strong>; nhóm dành 5 phút cuối để lượng hóa và đề xuất.
+564	[capstone.html]	Phiếu
+565	[capstone.html]	Sự kiện
+566	[capstone.html]	A · Đối thủ giảm giá
+567	[capstone.html]	Đối thủ giảm 15% giá mì gói ở kênh MT từ 15/11/2026 trong 6 tuần.
+568	[capstone.html]	B · Đứt nguyên liệu
+569	[capstone.html]	Nhà cung cấp phôi chai PET báo giảm 30% lượng giao tháng 12/2026.
+570	[capstone.html]	C · Đơn xuất khẩu lớn
+571	[capstone.html]	Khách OEM xin báo giá 40 lô H03 giao 02/2027 (bình thường 2–3 lô/tháng).
+572	[capstone.html]	D · Thời tiết
+573	[capstone.html]	Dự báo nắng nóng kéo dài sớm từ 03/2027.
+574	[capstone.html]	Tiêu chí trình bày
+575	[capstone.html]	7. Lịch trình và các mốc
+576	[capstone.html]	Tuần
+577	[capstone.html]	Mốc
+578	[capstone.html]	Việc chính
+579	[capstone.html]	Buổi 1–3
+580	[capstone.html]	Nhận portfolio; khám phá; làm sạch; mốc chuẩn
+581	[capstone.html]	Buổi 4–6
+582	[capstone.html]	SES/Holt; mùa vụ &amp; Tết; khuyến mãi
+583	[capstone.html]	BT7 · Đề xuất
+584	[capstone.html]	Chính sách danh mục; chọn phương pháp; kế hoạch 3 tuần; duyệt phương án B
+585	[capstone.html]	Số đồng thuận + biên bản Demand Review
+586	[capstone.html]	Tồn kho, bàn giao, trang S&amp;OP; hoàn thiện báo cáo
+587	[capstone.html]	48 giờ trước Buổi 10
+588	[capstone.html]	Nộp bản cuối
+589	[capstone.html]	Workbook + báo cáo + slide nhóm
+590	[capstone.html]	Buổi 10
+591	[capstone.html]	Trình bày
+592	[capstone.html]	Họp S&amp;OP mô phỏng; mở đáp án 'tương lai' của MBF
+593	[capstone.html]	8. Câu hỏi thường gặp
+594	[capstone.html]	Câu hỏi
+595	[capstone.html]	Trả lời
+596	[capstone.html]	Có được dùng Lab hoặc Python không?
+597	[capstone.html]	Có. Nhưng con số cuối phải nằm trong workbook và tái tạo được.
+598	[capstone.html]	Độ chính xác so với 'tương lai' có được tính điểm không?
+599	[capstone.html]	Không. Ở Buổi 10 giảng viên mở nhu cầu thật để cả lớp học từ sai số — chất lượng phương pháp và lập luận mới được chấm.
+600	[capstone.html]	Có phải dùng demand_clean không?
+601	[capstone.html]	Không bắt buộc. Tự làm sạch từ sales_history được đánh giá cao hơn ở tiêu chí 1.
+602	[capstone.html]	Chuỗi của tôi không có khuyến mãi?
+603	[capstone.html]	Ghi rõ trong báo cáo; tiêu chí 3 chấm trên Tết, sự kiện và các thông tin kinh doanh khác.
+604	[capstone.html]	Báo cáo có thể bằng tiếng Anh?
+605	[capstone.html]	Có, tiếng Việt hoặc tiếng Anh.
+606	[capstone.html]	Tự kiểm tra trước khi nộp · <span data-capcount=""></span>
+607	[capstone.html]	<input data-p="cap.c1" type="checkbox"/> Dữ liệu: mọi điều chỉnh có trong nhật ký, không sửa đè số gốc
+608	[capstone.html]	<input data-p="cap.c2" type="checkbox"/> Mỗi chuỗi có ≥ 3 phương pháp, có mốc Naive/Seasonal Naive, chấm trên 6 tháng test
+609	[capstone.html]	<input data-p="cap.c3" type="checkbox"/> Không tối ưu tham số trên dữ liệu test; không dùng biến tương lai chưa biết
+610	[capstone.html]	<input data-p="cap.c4" type="checkbox"/> Tết 2027 đã được xem xét cho mã nhạy Tết; khuyến mãi đã duyệt có giả định
+611	[capstone.html]	<input data-p="cap.c5" type="checkbox"/> Mọi điều chỉnh ≠ 0 có mã giả định và nguồn
+612	[capstone.html]	<input data-p="cap.c6" type="checkbox"/> σ là sai số ngoài mẫu (không phải độ lệch chuẩn nhu cầu); SS và ROP đúng đơn vị
+613	[capstone.html]	<input data-p="cap.c7" type="checkbox"/> File bàn giao đủ 72 dòng (6 chuỗi × 12 tháng), số chưa giới hạn năng lực
+614	[capstone.html]	<input data-p="cap.c8" type="checkbox"/> Tóm tắt S&amp;OP: có giá trị tiền, 3 rủi ro/cơ hội, quyết định cần chốt
+615	[capstone.html]	<input data-p="cap.c9" type="checkbox"/> Báo cáo 6–8 trang theo kim tự tháp ngược; slide nhóm ≤ 8 phút
+616	[tien-do.html]	Tiến độ · ERX Demand Planning
+617	[tien-do.html]	Theo dõi tiến độ
+618	[tien-do.html]	Tiến độ học tập của bạn
+619	[tien-do.html]	Đánh dấu việc đã làm và ghi điểm khi nhận kết quả. Dữ liệu chỉ lưu trên trình duyệt này — dùng nút Xuất để sao lưu hoặc chuyển sang máy khác.

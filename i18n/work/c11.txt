@@ -1,0 +1,104 @@
+1528	[buoi-03.html]	KPI này khuyến khích hành vi gì? Hành vi nào có hại?
+1529	[buoi-03.html]	Đề xuất một bộ KPI thay thế (tối đa 3 chỉ số), có cấp đo, lag và mốc so sánh
+1530	[buoi-03.html]	Mã rời rạc nên được đánh giá thế nào?
+1531	[buoi-03.html]	Bạn trình bày đề xuất với giám đốc trong 60 giây thế nào?
+1532	[buoi-03.html]	Vì sao không được chọn tham số mô hình bằng dữ liệu test?
+1533	[buoi-03.html]	ME = −500 thùng theo quy ước của khóa: dự báo đang cao hay thấp?
+1534	[buoi-03.html]	Khi nào WMAPE tốt hơn MAPE để báo cáo?
+1535	[buoi-03.html]	MASE = 0,7 nghĩa là gì?
+1536	[buoi-03.html]	Vì sao một dự báo kém chính xác hơn lại có thể rẻ hơn?
+1537	[buoi-03.html]	Bài tập về nhà 3
+1538	[buoi-03.html]	Bài tập về nhà 3 · Mốc 3 của dự án cuối khóa
+1539	[buoi-03.html]	Hạn nộp theo lịch lớp: <strong data-due="3">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt3">Tiêu chí chấm chi tiết</a>
+1540	[buoi-03.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=23&amp;t=Ch%C6%B0%C6%A1ng%203%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20%C4%91%E1%BA%A7u%20ti%C3%AAn%20v%C3%A0%20%C4%91o%20sai%20s%E1%BB%91">Chương 3 · Dự báo đầu tiên và đo sai số</a></strong> — đọc chính
+1541	[buoi-03.html]	<strong>Trò chơi · <a href="game-du-bao.html">Người vs máy · Thử thách dự báo</a></strong> — 15 phút / chuỗi, chơi trên trình duyệt
+1542	[buoi-03.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=68&amp;t=Ch%C6%B0%C6%A1ng%2011%20%C2%B7%20D%E1%BB%B1%20b%C3%A1o%20x%C3%A1c%20su%E1%BA%A5t%2C%20kho%E1%BA%A3ng%20d%E1%BB%B1%20b%C3%A1o%20v%C3%A0%20quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh">Chương 11 · Dự báo xác suất, khoảng dự báo và quyết định</a>
+1543	[buoi-03.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=21&amp;t=NB05%20%C2%B7%20M%E1%BB%91c%20%26%20sai%20s%E1%BB%91">NB05 · Mốc &amp; sai số</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1544	[buoi-03.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=18&amp;t=Ch.2%20%C4%90o%20l%C6%B0%E1%BB%9Dng%20%C4%91%E1%BB%99%20ch%C3%ADnh%20x%C3%A1c">Ch.2 Đo lường độ chính xác</a>
+1545	[buoi-03.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=74&amp;t=7.4%20Train%2FTest%20split">7.4 Train/Test split</a>
+1546	[buoi-03.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 2 · Dự báo chính xác hơn nhưng tốn tiền hơn</a>
+1547	[buoi-03.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 7 · Mô hình thắng vì dự báo giỏi hay vì nhìn trước đáp án</a>
+1548	[buoi-03.html]	Nguồn trong sổ tay: LN Ch.2, 7.4; Case 2, Case 7
+1549	[buoi-03.html]	Luôn có mốc: Naive cho chuỗi ổn định, Seasonal Naive cho chuỗi mùa vụ
+1550	[buoi-03.html]	Cắt train/test trước; chấm ngoài mẫu; báo cáo WMAPE + Bias
+1551	[buoi-03.html]	Dự báo trung thực — đệm an toàn là quyết định tồn kho, không phải việc của dự báo
+1552	[buoi-03.html]	← Buổi 2
+1553	[buoi-03.html]	Buổi 4 →
+1554	[buoi-03.html]	Tiến độ Buổi 3
+1555	[buoi-03.html]	<input data-p="s.3.att" type="checkbox"/> Đã tham dự buổi học
+1556	[buoi-03.html]	<input data-p="s.3.slides" type="checkbox"/> Đã xem lại slide
+1557	[buoi-03.html]	<input data-p="s.3.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1558	[buoi-03.html]	<input data-p="s.3.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1559	[buoi-03.html]	<input data-p="s.3.hw" type="checkbox"/> Đã nộp Bài tập 3
+1560	[buoi-03.html]	Điểm BT3 khi có kết quả (0–4)
+1561	[buoi-03.html]	@Ba phương pháp mốc, sáu thước đo, và luật vàng train/test
+1562	[buoi-04.html]	Buổi 4 · Exponential Smoothing &amp; dự báo cuốn chiếu · ERX Demand Planning
+1563	[buoi-04.html]	Buổi 4 / 10
+1564	[buoi-04.html]	<span class="badge">Chặng 2 · Kỹ thuật cốt lõi</span><span class="badge gray">Ngày học: <span data-date="4" data-long="1"></span></span><span class="badge blue">ILO3</span>
+1565	[buoi-04.html]	Chuẩn đầu ra: ILO3 (dự báo nền, đánh giá ngoài mẫu) · ILO6 (quy tắc điều chỉnh trong quy trình)
+1566	[buoi-04.html]	Nhận xét Bài tập 3 · ôn nhanh: mốc nào cho hình dạng nào?
+1567	[buoi-04.html]	Ý tưởng san bằng mũ · SES tính tay · α · Holt &amp; tắt dần · Solver · cuốn chiếu &amp; lag
+1568	[buoi-04.html]	Excel B04: SES/Holt cho N01, N03, N04 · Solver · cuốn chiếu lag-1/lag-3 · bảng so sánh
+1569	[buoi-04.html]	Dự báo cuốn chiếu trong tháng · tình huống 'Sales muốn sửa số khi nhà máy đã chốt lịch' · đóng vai
+1570	[buoi-04.html]	<a class="btn sm" download="" href="files/slides/B04_ExponentialSmoothing_CuonChieu.pdf">⤓ Slide (PDF)</a><a class="btn sm" download="" href="files/excel/B04_SES_Holt_Student.xlsx">⤓ Excel Buổi 4</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ Dữ liệu MBF</a>
+1571	[buoi-04.html]	Tải <a download="" href="files/excel/B04_SES_Holt_Student.xlsx">B04_SES_Holt_Student.xlsx</a> — làm ở các ô màu vàng. Mở <a data-lab="buoi-4" href="lab.html">Forecasting Lab · Buổi 4</a> để xem trực quan và kiểm tra nhanh kết quả.
+1572	[buoi-04.html]	<span class="badge">40 phút</span><span class="badge gray">Nhóm · mỗi người một mã, rồi so sánh</span>
+1573	[buoi-04.html]	Bài 1 · SES &amp; Holt cho N01, N03, N04
+1574	[buoi-04.html]	Điền công thức L, F, e, e² cho SES; L, T, F cho Holt (train) và dự báo test (cố định tại cuối train)
+1575	[buoi-04.html]	Chạy Solver: cực tiểu SSE train cho α (SES) và α, β (Holt)
+1576	[buoi-04.html]	Đọc WMAPE và Bias% test; so với Naive
+1577	[buoi-04.html]	Ghi lại α tối ưu — lớn hay nhỏ? nói gì về chuỗi?
+1578	[buoi-04.html]	<strong>Sản phẩm cần có:</strong> Ba bộ tham số tối ưu + WMAPE test; khớp với Lab trong phạm vi ±0,2 điểm %.
+1579	[buoi-04.html]	<span class="badge">15 phút</span><span class="badge gray">Nhóm</span>
+1580	[buoi-04.html]	Bài 2–3 · Cuốn chiếu lag-1/lag-3 &amp; bảng so sánh
+1581	[buoi-04.html]	N03: lag-1 = L tháng trước; lag-3 = L của 3 tháng trước
+1582	[buoi-04.html]	WMAPE và Bias% của lag-1, lag-3 trên 6 tháng test
+1583	[buoi-04.html]	Bảng so sánh Naive/SES/Holt cho 3 mã; phương pháp đề xuất
+1584	[buoi-04.html]	<strong>Sản phẩm cần có:</strong> Một câu: 'Nếu nhà máy khóa lịch trước 3 tháng, KPI của N03 là … chứ không phải …'.
+1585	[buoi-04.html]	<strong>Khi Sales muốn sửa số trong vùng đóng băng</strong> — Quy tắc thay đổi kế hoạch — ai được đổi, đổi bao nhiêu, ai trả chi phí.
+1586	[buoi-04.html]	Tình huống · 'Tuần sau có đơn lớn, sửa số tháng 11 đi!'
+1587	[buoi-04.html]	Ngày 20/10/2026. Lịch sản xuất tháng 11 của dây chuyền mì gói đã chốt (vùng đóng băng), bao bì đã về.
+1588	[buoi-04.html]	Sales GT gọi: 'Một NPP miền Tây vừa báo lấy thêm 6.000 thùng N01 cho chương trình riêng, tăng forecast tháng 11 lên đi.'
+1589	[buoi-04.html]	Nhà máy: tháng 11 đã bảo trì 6 ngày, chạy đủ công suất; thêm 6.000 thùng = tăng ca + đổi lịch N02.
+1590	[buoi-04.html]	Lịch sử: NPP này năm ngoái báo 'đơn lớn' 3 lần, thành đơn thật 1 lần.
+1591	[buoi-04.html]	Thông tin này thuộc loại nào: dữ kiện, nhận định, hay giả định? Cần bằng chứng gì để nâng cấp?
+1592	[buoi-04.html]	Ba phương án và đánh đổi (dịch vụ, chi phí, tồn kho mì 180 ngày)
+1593	[buoi-04.html]	Ai có quyền quyết định thay đổi trong vùng đóng băng? Quy trình nên thế nào?
+1594	[buoi-04.html]	Bạn ghi gì vào nhật ký giả định?
+1595	[buoi-04.html]	Nhóm 3 người. Kết thúc: một quyết định + điều kiện + người chịu trách nhiệm.
+1596	[buoi-04.html]	Có hàng cho NPP lớn, không mất đơn về tay đối thủ
+1597	[buoi-04.html]	<em>“Đối thủ đang chào giá tốt hơn, mình không có hàng là mất khách luôn.”</em>
+1598	[buoi-04.html]	<strong>Trưởng ca sản xuất</strong>
+1599	[buoi-04.html]	Giữ lịch ổn định, tránh tăng ca và đổi khuôn tốn kém
+1600	[buoi-04.html]	<em>“Đổi lịch tuần trước khi chạy là mất nửa ca chuyển đổi, ai chịu?”</em>
+1601	[buoi-04.html]	Quyết định dựa trên bằng chứng, ghi giả định, bảo vệ quy trình
+1602	[buoi-04.html]	<em>“Mình thống nhất điều kiện: có PO trước ngày 25 thì kích hoạt tăng ca nhé.”</em>
+1603	[buoi-04.html]	Chuỗi B01 (trà xanh, mùa hè) nên dùng mốc nào? Vì sao Naive sai tới 34%?
+1604	[buoi-04.html]	MA(3) dự báo tháng 4/2026 của S01 quá cao — lý do?
+1605	[buoi-04.html]	Một mô hình có WMAPE trong mẫu 6% nhưng ngoài mẫu 15%. Bạn kết luận gì?
+1606	[buoi-04.html]	Bài tập về nhà 4
+1607	[buoi-04.html]	Bài tập về nhà 4 · Mốc 4 của dự án cuối khóa
+1608	[buoi-04.html]	Hạn nộp theo lịch lớp: <strong data-due="4">2 ngày trước buổi kế tiếp</strong> · <a href="bai-tap.html#bt4">Tiêu chí chấm chi tiết</a>
+1609	[buoi-04.html]	<strong>Giáo trình khóa học · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=28&amp;t=Ch%C6%B0%C6%A1ng%204%20%C2%B7%20Exponential%20Smoothing%20%26%20d%E1%BB%B1%20b%C3%A1o%20cu%E1%BB%91n%20chi%E1%BA%BFu">Chương 4 · Exponential Smoothing &amp; dự báo cuốn chiếu</a></strong> — đọc chính
+1610	[buoi-04.html]	Giáo trình · đọc thêm · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=72&amp;t=Ch%C6%B0%C6%A1ng%2012%20%C2%B7%20M%C3%B4%20h%C3%ACnh%20kh%C3%B4ng%20gian%20tr%E1%BA%A1ng%20th%C3%A1i%20ETS%20v%C3%A0%20ARIMA%2FSARIMA">Chương 12 · Mô hình không gian trạng thái ETS và ARIMA/SARIMA</a>
+1611	[buoi-04.html]	Python (tùy chọn) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=24&amp;t=NB06%20%C2%B7%20SES%2C%20Holt%2C%20cu%E1%BB%91n%20chi%E1%BA%BFu">NB06 · SES, Holt, cuốn chiếu</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">tải notebook</a>
+1612	[buoi-04.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=23&amp;t=Ch.3%20Moving%20Average%20%26%20Exponential%20Smoothing">Ch.3 Moving Average &amp; Exponential Smoothing</a>
+1613	[buoi-04.html]	Lecture Notes gốc (mở rộng) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=28&amp;t=3.6%20Holt">3.6 Holt</a>
+1614	[buoi-04.html]	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 3 · Làm mượt nhu cầu và đặt chỗ xe trước cao điểm</a>
+1615	[buoi-04.html]	Nguồn trong sổ tay: LN Ch.3 (3.1–3.6); Case 3; FPP3 Ch.8
+1616	[buoi-04.html]	San bằng mũ: sửa dự báo theo một phần sai số — α chọn bằng dữ liệu
+1617	[buoi-04.html]	Holt cho xu hướng; tắt dần thường an toàn hơn — nhưng chỉ dùng khi thắng mốc
+1618	[buoi-04.html]	Đo KPI ở đúng lag của quyết định; lưu mọi phiên bản dự báo
+1619	[buoi-04.html]	← Buổi 3
+1620	[buoi-04.html]	Buổi 5 →
+1621	[buoi-04.html]	Tiến độ Buổi 4
+1622	[buoi-04.html]	<input data-p="s.4.att" type="checkbox"/> Đã tham dự buổi học
+1623	[buoi-04.html]	<input data-p="s.4.slides" type="checkbox"/> Đã xem lại slide
+1624	[buoi-04.html]	<input data-p="s.4.excel" type="checkbox"/> Hoàn thành bài thực hành Excel
+1625	[buoi-04.html]	<input data-p="s.4.lab" type="checkbox"/> Đã thử trang Lab của buổi
+1626	[buoi-04.html]	<input data-p="s.4.hw" type="checkbox"/> Đã nộp Bài tập 4
+1627	[buoi-04.html]	Điểm BT4 khi có kết quả (0–4)
+1628	[buoi-04.html]	@SES, Holt, Solver — và vì sao KPI phải đo ở đúng độ trễ
+1629	[buoi-05.html]	Buổi 5 · Mùa vụ &amp; hiệu ứng Tết âm lịch · ERX Demand Planning
+1630	[buoi-05.html]	Buổi 5 / 10
+1631	[buoi-05.html]	<span class="badge">Chặng 2 · Kỹ thuật cốt lõi</span><span class="badge gray">Ngày học: <span data-date="5" data-long="1"></span></span><span class="badge blue">ILO4</span>

@@ -1,0 +1,104 @@
+1528	What behaviour does this KPI encourage? Which behaviour is harmful?
+1529	Propose an alternative KPI set (at most 3 metrics), with measurement level, lag and benchmark
+1530	How should intermittent items be evaluated?
+1531	How would you present your proposal to the director in 60 seconds?
+1532	Why must model parameters never be chosen on test data?
+1533	ME = −500 cases under the course convention: is the forecast too high or too low?
+1534	When is WMAPE better than MAPE for reporting?
+1535	What does MASE = 0.7 mean?
+1536	Why can a less accurate forecast be cheaper?
+1537	Homework 3
+1538	Homework 3 · Capstone milestone 3
+1539	Due according to the class schedule: <strong data-due="3">2 days before the next session</strong> · <a href="bai-tap.html#bt3">Detailed grading criteria</a>
+1540	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=23&amp;t=Chapter%203%20%C2%B7%20Your%20first%20forecast%20and%20measuring%20error">Chapter 3 · Your first forecast and measuring error</a></strong> — main reading (Vietnamese)
+1541	<strong>Game · <a href="game-du-bao.html">Human vs machine · Forecasting challenge</a></strong> — 15 min / series, plays in the browser
+1542	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=68&amp;t=Chapter%2011%20%C2%B7%20Probabilistic%20forecasts%2C%20prediction%20intervals%20and%20decisions">Chapter 11 · Probabilistic forecasts, prediction intervals and decisions</a>
+1543	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=21&amp;t=NB05%20%C2%B7%20Benchmarks%20%26%20error">NB05 · Benchmarks &amp; error</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1544	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=18&amp;t=Ch.2%20Measuring%20accuracy">Ch.2 Measuring accuracy</a>
+1545	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=74&amp;t=7.4%20Train%2FTest%20split">7.4 Train/Test split</a>
+1546	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 2 · A more accurate forecast that costs more</a>
+1547	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 7 · Did the model win by forecasting well or by peeking at the answers?</a>
+1548	Handbook sources: LN Ch.2, 7.4; Case 2, Case 7
+1549	Always have a benchmark: Naive for stable series, Seasonal Naive for seasonal series
+1550	Split train/test first; evaluate out of sample; report WMAPE + Bias
+1551	An honest forecast — a safety buffer is an inventory decision, not the forecast's job
+1552	← Session 2
+1553	Session 4 →
+1554	Session 3 progress
+1555	<input data-p="s.3.att" type="checkbox"/> Attended the session
+1556	<input data-p="s.3.slides" type="checkbox"/> Reviewed the slides
+1557	<input data-p="s.3.excel" type="checkbox"/> Completed the Excel practice
+1558	<input data-p="s.3.lab" type="checkbox"/> Tried the session's Lab page
+1559	<input data-p="s.3.hw" type="checkbox"/> Submitted Homework 3
+1560	HW3 score when available (0–4)
+1561	@Three benchmark methods, six metrics and the golden train/test rule
+1562	Session 4 · Exponential Smoothing &amp; rolling forecasts · ERX Demand Planning
+1563	Session 4 / 10
+1564	<span class="badge">Stage 2 · Core techniques</span><span class="badge gray">Class date: <span data-date="4" data-long="1"></span></span><span class="badge blue">ILO3</span>
+1565	Learning outcomes: ILO3 (baseline forecasts, out-of-sample evaluation) · ILO6 (adjustment rules in the process)
+1566	Feedback on Homework 3 · quick review: which benchmark for which shape?
+1567	The idea of exponential smoothing · SES by hand · α · Holt &amp; damping · Solver · rolling &amp; lag
+1568	Excel B04: SES/Holt for N01, N03, N04 · Solver · lag-1/lag-3 rolling · comparison table
+1569	Rolling forecasts within the month · the 'Sales wants to change the number after the factory has frozen the schedule' case · role-play
+1570	<a class="btn sm" download="" href="files/slides/B04_ExponentialSmoothing_CuonChieu.pdf">⤓ Slides (PDF, Vietnamese)</a><a class="btn sm" download="" href="files/excel/B04_SES_Holt_Student.xlsx">⤓ Session 4 Excel</a><a class="btn sm" download="" href="files/data/MBF_DuLieu_Case.zip">⤓ MBF data</a>
+1571	Download <a download="" href="files/excel/B04_SES_Holt_Student.xlsx">B04_SES_Holt_Student.xlsx</a> — work in the yellow cells. Open <a data-lab="buoi-4" href="lab.html">Forecasting Lab · Session 4</a> to visualise and quickly check your results.
+1572	<span class="badge">40 min</span><span class="badge gray">Groups · one item per person, then compare</span>
+1573	Task 1 · SES &amp; Holt for N01, N03, N04
+1574	Fill in the formulas L, F, e, e² for SES; L, T, F for Holt (train) and the test forecast (fixed at the end of train)
+1575	Run Solver: minimise train SSE for α (SES) and α, β (Holt)
+1576	Read the test WMAPE and Bias%; compare with Naive
+1577	Note the optimal α — large or small? What does it say about the series?
+1578	<strong>Output:</strong> Three sets of optimal parameters + test WMAPE; matching the Lab within ±0.2 % points.
+1579	<span class="badge">15 min</span><span class="badge gray">Groups</span>
+1580	Tasks 2–3 · Lag-1/lag-3 rolling &amp; comparison table
+1581	N03: lag-1 = last month's L; lag-3 = the L from 3 months earlier
+1582	WMAPE and Bias% of lag-1, lag-3 over the 6 test months
+1583	A Naive/SES/Holt comparison table for the 3 items; recommended method
+1584	<strong>Output:</strong> One sentence: 'If the factory freezes the schedule 3 months ahead, N03's KPI is … not …'.
+1585	<strong>When Sales wants to change the number inside the frozen zone</strong> — Plan change rules — who may change, by how much, who pays the cost.
+1586	Case · 'There's a big order next week, change November's number!'
+1587	20 October 2026. November's schedule for the packet-noodle line is frozen and the packaging has arrived.
+1588	GT Sales calls: 'A Mekong Delta distributor has just said they'll take an extra 6,000 cases of N01 for their own programme — raise November's forecast.'
+1589	Factory: November already includes 6 days of maintenance and runs at full capacity; another 6,000 cases = overtime + rescheduling N02.
+1590	History: last year this distributor announced a 'big order' 3 times; only 1 became a real order.
+1591	What kind of information is this: fact, opinion or assumption? What evidence would upgrade it?
+1592	Three options and their trade-offs (service, cost, 180-day noodle inventory)
+1593	Who has the authority to approve changes inside the frozen zone? What should the process be?
+1594	What do you record in the assumption log?
+1595	Groups of 3. Finish with: one decision + conditions + an owner.
+1596	Have stock for the big distributor, don't lose the order to a competitor
+1597	<em>“The competitor is offering a better price — if we don't have stock we lose the customer for good.”</em>
+1598	<strong>Production shift leader</strong>
+1599	Keep the schedule stable, avoid costly overtime and changeovers
+1600	<em>“Changing the schedule the week before the run costs half a shift in changeover — who pays for that?”</em>
+1601	Decide on evidence, record assumptions, protect the process
+1602	<em>“Let's agree on a condition: if a PO arrives before the 25th, we trigger overtime.”</em>
+1603	Which benchmark should series B01 (green tea, summer) use? Why is Naive off by 34%?
+1604	MA(3)'s April 2026 forecast for S01 is far too high — why?
+1605	A model has an in-sample WMAPE of 6% but 15% out of sample. What do you conclude?
+1606	Homework 4
+1607	Homework 4 · Capstone milestone 4
+1608	Due according to the class schedule: <strong data-due="4">2 days before the next session</strong> · <a href="bai-tap.html#bt4">Detailed grading criteria</a>
+1609	<strong>Course text · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=28&amp;t=Chapter%204%20%C2%B7%20Exponential%20Smoothing%20%26%20rolling%20forecasts">Chapter 4 · Exponential Smoothing &amp; rolling forecasts</a></strong> — main reading (Vietnamese)
+1610	Course text · further reading · <a href="xem.html?f=files/docs/ERX_DPF_Lecture_Notes.pdf&amp;p=72&amp;t=Chapter%2012%20%C2%B7%20ETS%20state%20space%20models%20and%20ARIMA%2FSARIMA">Chapter 12 · ETS state space models and ARIMA/SARIMA</a>
+1611	Python (optional) · <a href="xem.html?f=files/docs/ERX_DPF_Python_Co_Ban.pdf&amp;p=24&amp;t=NB06%20%C2%B7%20SES%2C%20Holt%2C%20rolling">NB06 · SES, Holt, rolling</a> · <a download="" href="files/data/Python_Co_Ban_Notebooks.zip">download notebooks</a>
+1612	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=23&amp;t=Ch.3%20Moving%20Average%20%26%20Exponential%20Smoothing">Ch.3 Moving Average &amp; Exponential Smoothing</a>
+1613	Original Lecture Notes (extension) · <a href="xem.html?f=files/docs/ERX_Lecture_Notes.pdf&amp;p=28&amp;t=3.6%20Holt">3.6 Holt</a>
+1614	Case Studies · <a href="xem.html?f=files/docs/ERX_Case_Studies.pdf&amp;t=Case%20Studies">Case 3 · Smoothing demand and booking trucks before the peak</a>
+1615	Handbook sources: LN Ch.3 (3.1–3.6); Case 3; FPP3 Ch.8
+1616	Exponential smoothing: correct the forecast by a share of the error — α is chosen from the data
+1617	Holt for trends; damping is usually safer — but use it only when it beats the benchmark
+1618	Measure KPIs at the decision's lag; keep every forecast version
+1619	← Session 3
+1620	Session 5 →
+1621	Session 4 progress
+1622	<input data-p="s.4.att" type="checkbox"/> Attended the session
+1623	<input data-p="s.4.slides" type="checkbox"/> Reviewed the slides
+1624	<input data-p="s.4.excel" type="checkbox"/> Completed the Excel practice
+1625	<input data-p="s.4.lab" type="checkbox"/> Tried the session's Lab page
+1626	<input data-p="s.4.hw" type="checkbox"/> Submitted Homework 4
+1627	HW4 score when available (0–4)
+1628	@SES, Holt, Solver — and why KPIs must be measured at the right lag
+1629	Session 5 · Seasonality &amp; the Lunar New Year (Tết) effect · ERX Demand Planning
+1630	Session 5 / 10
+1631	<span class="badge">Stage 2 · Core techniques</span><span class="badge gray">Class date: <span data-date="5" data-long="1"></span></span><span class="badge blue">ILO4</span>
