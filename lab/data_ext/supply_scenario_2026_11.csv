@@ -1,0 +1,9 @@
+﻿sku,channel,note,unconstrained_demand,net_price_k,cost_k,priority_class,penalty_pct
+N01,GT,Kênh truyền thống,46000,118,84,B,0
+N01,MT,Siêu thị (hợp đồng có phạt giao thiếu 5%),13500,118,84,A,5
+N02,GT,Kênh truyền thống,18500,122,87,B,0
+N02,MT,Siêu thị – khuyến mãi đã in tờ rơi,9800,104,87,A,5
+N04,GT,Kênh truyền thống,10200,165,118,B,0
+N04,MT,Siêu thị,4300,165,118,B,5
+N05,GT,Sản phẩm mới – đang phủ điểm bán,7400,175,120,A,0
+N05,MT,Sản phẩm mới,2600,175,120,B,5

@@ -1,0 +1,5 @@
+﻿parameter,value
+regular_capacity,89800
+overtime_capacity,7800
+overtime_cost_k_per_carton,9
+opening_stock_total,6500
