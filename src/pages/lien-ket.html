@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liên kết module · ERX Demand Planning</title>
+<meta name="description" content="Science of Demand Planning">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>try{var t=localStorage.getItem("erx_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+</head>
+<body>
+<a class="sr-only" href="#main" style="position:absolute;left:-9999px">Bỏ qua điều hướng</a>
+<header class="site-header"><div class="container bar">
+  <a class="brand" href="index.html"><img class="logo-l" src="assets/img/ERX_Logo_color.png" alt="ERX" width="78" height="26"><img class="logo-d" src="assets/img/ERX_Logo_white.png" alt="ERX" width="78" height="26"><span class="sep"></span><span class="course-name">Demand Planning &amp; Forecasting</span></a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu" aria-expanded="false">☰ Menu</button>
+  <nav class="nav" id="nav"><a href="lich-hoc.html">Lịch học</a><a href="bai-tap.html">Bài tập</a><a href="tieu-chi-cham.html">Tiêu chí chấm</a><a href="capstone.html">Capstone</a><a href="tien-do.html">Tiến độ</a><a href="tro-choi.html">Trò chơi</a><a href="thu-vien.html">Thư viện</a><a href="so-tay.html">Sổ tay</a><a class="cta" href="lab.html">Forecasting Lab</a><button class="theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></nav>
+</div></header>
+<div id="main"><section class="page-head"><div class="container"><div class="kicker">Liên kết module</div><h1>Demand Planning nối với Production Planning thế nào</h1><p class=lead>Mỗi module ERX là một mắt xích của cùng một chuỗi kế hoạch. Module này công bố nhu cầu, nhận lại kế hoạch cung ứng, và đưa khoảng trống vào cuộc họp S&amp;OP.</p><div class="chips" style="margin-top:14px"><a class="btn sm primary" data-lab="lien-ket-pp" href="lab.html">Chạy thử vòng bàn giao trong Lab</a><a class="btn sm" id="api-docs" href="../api/docs" target="_blank" rel="noopener">Tài liệu API tương tác ↗</a><a class="btn sm" id="api-contract" href="../api/v1/contract" target="_blank" rel="noopener">Hợp đồng dữ liệu (JSON) ↗</a></div></div></section><main><div class="container">
+<h2 class="anchor" id="vong-lap">Vòng bàn giao bốn bước</h2>
+<div class="grid c4"><div class="card"><div class="kicker">Bước 1 · Demand Planning</div><h3 style="margin:4px 0 6px">Công bố nhu cầu chưa giới hạn</h3><p style="margin:0">Nhu cầu đồng thuận 12 tháng theo mã × kênh, kèm σ sai số dự báo và Safety Stock.</p></div><div class="card"><div class="kicker">Bước 2 · Production Planning</div><h3 style="margin:4px 0 6px">Kiểm tra công suất, lập MPS</h3><p style="margin:0">Đọc nhu cầu và dữ liệu gốc (quy cách, hạn dùng, MOQ, dây chuyền), so với công suất.</p></div><div class="card"><div class="kicker">Bước 3 · Production Planning</div><h3 style="margin:4px 0 6px">Gửi lại kế hoạch đã giới hạn</h3><p style="margin:0">Sản lượng nhà máy cam kết cung ứng theo mã × tháng.</p></div><div class="card"><div class="kicker">Bước 4 · S&amp;OP</div><h3 style="margin:4px 0 6px">Quyết định về khoảng trống</h3><p style="margin:0">Thiếu, dư, fill rate, doanh thu và lãi gộp có rủi ro: đầu vào của Pre-S&amp;OP.</p></div></div>
+<div class="callout" style="margin-top:18px"><div class="t">Nguyên tắc</div><p style="margin:0">Demand Planning sở hữu con số nhu cầu chưa giới hạn. Module cung ứng không sửa đè lên nó; họ trả lời bằng một kế hoạch đã giới hạn, và khoảng trống được quyết ở S&amp;OP.</p></div>
+<h2 class="anchor" id="truc-tiep">Trạng thái trực tiếp</h2>
+<p>Bảng dưới đọc thẳng từ API của module đang chạy: nhu cầu chưa giới hạn so với công suất từng dây chuyền trong 12 tháng tới.</p>
+<div id="api-live" class="card" data-ok="tháng đủ công suất" data-ot="tháng cần tăng ca" data-short="tháng thiếu" data-fail="Chưa kết nối được API. Khi deploy cả gói lên Railway, API chạy cùng website ở đường dẫn api/." data-line="Dây chuyền" data-plan="Phiên bản kế hoạch"><p class="muted" style="margin:0">Đang đọc API…</p></div>
+<h2 class="anchor" id="module">Module nào đọc gì, trả lại gì</h2>
+<div class="table-wrap"><table><thead><tr><th>Module</th><th>Đọc từ Demand Planning</th><th>Trả lại</th></tr></thead><tbody><tr><td><strong>Production Planning</strong></td><td>Nhu cầu chưa giới hạn, σ, Safety Stock; dữ liệu gốc mã hàng; kiểm tra công suất thô</td><td>Kế hoạch cung ứng đã giới hạn theo mã × tháng</td></tr><tr><td><strong>Procurement</strong></td><td>Cùng nhu cầu đó (qua MRP của Production Planning); thời gian chờ và MOQ</td><td>Ràng buộc nguyên liệu, bao bì (đưa vào kế hoạch đã giới hạn)</td></tr><tr><td><strong>Warehouse</strong></td><td>Safety Stock; tồn kho theo lô và hạn dùng</td><td>Tồn kho thực tế, lô cận hạn</td></tr><tr><td><strong>Finance</strong></td><td>Nhu cầu và khoảng trống quy ra doanh thu, lãi gộp</td><td>Ngân sách, giá thuần và giá vốn tiêu chuẩn</td></tr></tbody></table></div>
+<h2 class="anchor" id="api">Các địa chỉ API</h2>
+<p>Cùng tên miền với website, tiền tố <code>api/v1/</code>. Trả JSON; thêm <code>?format=csv</code> để lấy CSV. Tên trường bằng tiếng Anh ở cả hai bản ngôn ngữ.</p>
+<div class="table-wrap"><table><thead><tr><th>Địa chỉ</th><th>Nội dung</th></tr></thead><tbody><tr><td><code>GET api/v1/demand-plan</code></td><td>Nhu cầu đồng thuận chưa giới hạn 12 tháng; <code>level=item</code> để gộp kênh</td></tr><tr><td><code>GET api/v1/master/items</code></td><td>Mã hàng: đơn vị tính, quy cách thùng và pallet, hạn dùng, thời gian chờ, MOQ, dây chuyền</td></tr><tr><td><code>GET api/v1/rough-cut</code></td><td>Nhu cầu so với công suất theo dây chuyền và tháng: ok, overtime, short</td></tr><tr><td><code>POST api/v1/supply-response</code></td><td>Nhận kế hoạch cung ứng đã giới hạn; trả về thiếu, dư, fill rate, doanh thu và lãi gộp có rủi ro</td></tr><tr><td><code>GET api/v1/supply-response</code></td><td>Phản hồi cung ứng gần nhất</td></tr><tr><td><code>GET api/v1/capacity · GET api/v1/inventory</code></td><td>Dữ liệu case dùng chung: công suất dây chuyền, tồn kho theo lô</td></tr><tr><td><code>GET api/v1/contract</code></td><td>Mô tả từng trường dữ liệu và phiên bản hợp đồng</td></tr></tbody></table></div>
+<h2 class="anchor" id="quy-uoc">Quy ước dùng chung giữa các module</h2>
+<ul><li>Sản lượng tính bằng thùng trừ khi trường <code>uom</code> ghi khác; tháng viết <code>YYYY-MM</code>; tiền ở trường <code>_m</code> là triệu đồng.</li><li><code>plan_version</code> đổi khi lịch sử nhu cầu được nối thêm; phản hồi cung ứng phải ghi nó đang trả lời phiên bản nào.</li><li>Nhu cầu chưa giới hạn và kế hoạch đã giới hạn luôn là hai trường riêng, không trường nào ghi đè trường nào.</li><li>Mỗi module tự chạy được một mình; khi gắn chung, chỉ cần biết địa chỉ API của module đứng trước nó trong chuỗi.</li><li>Dữ liệu là case mô phỏng Mekong Bloom Foods, dùng chung cho mọi module.</li></ul>
+<p class="small muted" style="margin-top:14px">Phản hồi cung ứng gửi qua API được giữ trong bộ nhớ tạm của dịch vụ; gắn Railway Volume nếu cần giữ lâu dài. Chi tiết kỹ thuật ở file INTEGRATION.md trong mã nguồn.</p>
+</div></main></div>
+<footer class="site-footer"><div class="container row">
+  <div style="display:flex;align-items:center;gap:12px"><img class="logo-l" src="assets/img/ERX_Logo_color.png" alt="ERX" width="66" height="22"><img class="logo-d" src="assets/img/ERX_Logo_white.png" alt="" width="66" height="22"><span>Science of Demand Planning · Thư Nguyễn · <a href="mailto:info@erx.vn">info@erx.vn</a></span></div>
+  <div><span class="contact-line">Liên hệ giảng viên: <span data-cfg="CONTACT" data-hide-empty=".contact-line"></span> · </span>Dữ liệu tiến độ chỉ lưu trên trình duyệt của bạn.</div>
+</div></footer>
+<script>
+(function(){var el=document.getElementById("api-live");if(!el)return;var d=el.dataset;
+ function cell(t){var x=document.createElement("td");x.textContent=t;return x}
+ fetch("../api/v1/rough-cut",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+  var by={};j.rows.forEach(function(r){(by[r.line]=by[r.line]||{ok:0,overtime:0,short:0})[r.status]++});
+  var t=document.createElement("table"),h=document.createElement("tr");[d.line,d.ok,d.ot,d.short].forEach(function(s){var th=document.createElement("th");th.textContent=s;h.appendChild(th)});
+  var th=document.createElement("thead");th.appendChild(h);t.appendChild(th);var tb=document.createElement("tbody");
+  Object.keys(by).sort().forEach(function(k){var tr=document.createElement("tr");var nm=(j.meta.lines[k]||"");var m=nm.match(/\(([^)]*)\)/);tr.appendChild(cell(k+(m?" · "+m[1]:"")));tr.appendChild(cell(by[k].ok));tr.appendChild(cell(by[k].overtime));tr.appendChild(cell(by[k].short));tb.appendChild(tr)});
+  t.appendChild(tb);el.innerHTML="";var w=document.createElement("div");w.className="table-wrap";w.appendChild(t);el.appendChild(w);
+  return fetch("../api/v1/demand-plan?level=item&month_to=2000-01").then(function(r){return r.json()}).then(function(p){var s=document.createElement("p");s.className="small muted";s.style.margin="10px 0 0";s.textContent=d.plan+": "+p.meta.plan_version;el.appendChild(s)})
+ }).catch(function(){el.innerHTML="";var p=document.createElement("p");p.className="muted";p.style.margin="0";p.textContent=d.fail;el.appendChild(p)});
+})();
+</script><script src="config.js"></script><script src="assets/js/site.js" defer></script>
+</body></html>

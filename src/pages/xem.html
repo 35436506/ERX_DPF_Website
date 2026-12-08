@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trình đọc tài liệu · ERX Demand Planning</title>
+<meta name="description" content="Science of Demand Planning">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>try{var t=localStorage.getItem("erx_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+</head>
+<body>
+<a class="sr-only" href="#main" style="position:absolute;left:-9999px">Bỏ qua điều hướng</a>
+<header class="site-header"><div class="container bar">
+  <a class="brand" href="index.html"><img class="logo-l" src="assets/img/ERX_Logo_color.png" alt="ERX" width="78" height="26"><img class="logo-d" src="assets/img/ERX_Logo_white.png" alt="ERX" width="78" height="26"><span class="sep"></span><span class="course-name">Demand Planning &amp; Forecasting</span></a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu" aria-expanded="false">☰ Menu</button>
+  <nav class="nav" id="nav"><a href="lich-hoc.html">Lịch học</a><a href="bai-tap.html">Bài tập</a><a href="tieu-chi-cham.html">Tiêu chí chấm</a><a href="capstone.html">Capstone</a><a href="tien-do.html">Tiến độ</a><a href="tro-choi.html">Trò chơi</a><a href="thu-vien.html">Thư viện</a><a href="so-tay.html">Sổ tay</a><a class="cta" href="lab.html">Forecasting Lab</a><button class="theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></nav>
+</div></header>
+<div id="main"><section class="page-head"><div class="container" style="padding-top:22px;padding-bottom:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+<div><div class="kicker">Trình đọc tài liệu</div><h1 id="doc-title" style="font-size:1.5rem;margin:0">Tài liệu</h1></div>
+<div class="chips"><a class="btn sm" href="thu-vien.html">← Thư viện</a><a class="btn sm" id="doc-dl" href="#" download>⤓ Tải PDF</a></div></div></section>
+<main style="padding-top:18px"><div class="container">
+<div class="viewer doc" id="doc-viewer" data-src="" data-mode="doc" data-hash="1"><div class="stage"><div class="loading">Đang tải…</div><canvas></canvas><div class="hit l"></div><div class="hit r"></div></div>
+<div class="controls"><button class="btn sm" data-act="prev" aria-label="Trang trước">‹</button><span class="count">– / –</span><button class="btn sm" data-act="next" aria-label="Trang sau">›</button>
+<label class="small muted" style="display:flex;align-items:center;gap:6px">Trang <input class="pg" type="number" min="1" value="1" style="width:70px;padding:6px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)"></label><span class="spacer"></span><button class="btn sm" data-act="fs">⛶ Toàn màn hình</button></div></div>
+</div></main></div>
+<footer class="site-footer"><div class="container row">
+  <div style="display:flex;align-items:center;gap:12px"><img class="logo-l" src="assets/img/ERX_Logo_color.png" alt="ERX" width="66" height="22"><img class="logo-d" src="assets/img/ERX_Logo_white.png" alt="" width="66" height="22"><span>Science of Demand Planning · Thư Nguyễn · <a href="mailto:info@erx.vn">info@erx.vn</a></span></div>
+  <div><span class="contact-line">Liên hệ giảng viên: <span data-cfg="CONTACT" data-hide-empty=".contact-line"></span> · </span>Dữ liệu tiến độ chỉ lưu trên trình duyệt của bạn.</div>
+</div></footer>
+<script src="config.js"></script><script src="assets/vendor/pdf.min.js"></script><script src="assets/js/viewer.js" defer></script><script src="assets/js/site.js" defer></script>
+</body></html>
