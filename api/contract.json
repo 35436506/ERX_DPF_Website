@@ -1,0 +1,18 @@
+{
+  "module": "demand-planning",
+  "contract_version": "1.0",
+  "principle": "Demand Planning owns the unconstrained demand. Supply modules never overwrite it; they answer with a constrained plan and the gap is decided in S&OP.",
+  "provides": [
+    {"endpoint": "GET /api/v1/demand-plan", "consumer": ["production-planning", "procurement", "finance"], "grain": "planning item × channel × month (or item × month with level=item)",
+     "fields": {"item": "planning item code, e.g. N01", "channel": "GT | MT", "month": "YYYY-MM", "statistical": "statistical baseline, cartons", "consensus_unconstrained": "demand the market would buy if supply were unlimited, cartons — the number MPS starts from",
+                "error_sigma": "standard deviation of the out-of-sample forecast error, cartons per month", "safety_stock": "z × σ × √lead time at the service level in meta", "method": "model selected out-of-sample", "uom": "unit of measure of the item"}},
+    {"endpoint": "GET /api/v1/master/items", "consumer": ["production-planning", "procurement", "warehouse"], "fields": {"units_per_carton": "conversion carton → consumer unit", "pallet_cartons": "conversion pallet → carton", "shelf_life_days": "total shelf life", "lead_time_weeks": "replenishment lead time", "moq": "minimum production / order quantity", "line": "capacity line id (L1…) when the item runs on a line with capacity data"}},
+    {"endpoint": "GET /api/v1/rough-cut", "consumer": ["production-planning"], "fields": {"status": "ok | overtime | short", "gap_regular": "regular capacity − demand", "gap_with_overtime": "regular + overtime capacity − demand"}}
+  ],
+  "consumes": [
+    {"endpoint": "POST /api/v1/supply-response", "producer": ["production-planning"], "body": {"source_module": "string", "plan_version": "the plan_version the response answers", "rows": [{"item": "planning item", "month": "YYYY-MM", "constrained_supply": "cartons the plant commits to supply", "channel": "optional"}]},
+     "returns": "shortfall, excess, fill rate, revenue and gross margin at risk per item × month and in total"}
+  ],
+  "shared_case_data": ["GET /api/v1/capacity", "GET /api/v1/inventory"],
+  "conventions": {"units": "cartons unless uom says otherwise; money in million VND in *_m fields, thousand VND in *_k fields", "months": "YYYY-MM", "versioning": "plan_version changes when the demand history is extended; contract_version changes when a field is renamed or removed", "formats": "JSON by default, CSV with ?format=csv", "language": "field names are English in both language editions"}
+}
