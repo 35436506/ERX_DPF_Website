@@ -1,0 +1,12 @@
+# Phiên bản đã chạy thử cùng Lab (12/2026). Giữ cố định để Railway không tự nâng lên bản có thay đổi API.
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+plotly==7.2.0
+openpyxl>=3.1,<4
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+segno>=1.6,<2
+lightgbm==4.7.0
