@@ -3,6 +3,7 @@
 #   /vi/…, /en/…         → the module's pages;  /assets, /files, /config.js are shared by both languages
 #   /lab/…               → Forecasting Lab (Streamlit, internal port 8501, bilingual via ?lang=)
 #   /api/…               → integration API for the other ERX modules (FastAPI, internal port 8000)
+#   /api/auth/…          → Google login gate (FastAPI, internal port 8100) — protects EVERYTHING above
 #   /demand-planning/…   → the SAME module mounted under a sub-path, exactly as ERX's central site will host it
 #                          (proves every link is relative; the Lab is reached at /demand-planning/lab/)
 {
@@ -22,6 +23,23 @@
 
 :{$PORT:8080} {
 	encode zstd gzip
+
+	# ===== ĐĂNG NHẬP GOOGLE (ERX) — bắt đầu =====
+	# Mọi yêu cầu phải qua cổng đăng nhập (cổng nội bộ 8100), trừ các trang đăng nhập và /healthz.
+	@erx_protected {
+		not path /api/auth/* /healthz
+	}
+	forward_auth @erx_protected 127.0.0.1:8100 {
+		uri /auth/check
+		copy_headers X-Auth-User-Email
+	}
+	handle /api/auth/* {
+		reverse_proxy 127.0.0.1:8100
+	}
+	handle /healthz {
+		respond "ok" 200
+	}
+	# ===== ĐĂNG NHẬP GOOGLE (ERX) — kết thúc =====
 
 	# --- module mounted under a sub-path (integration preview)
 	redir /demand-planning /demand-planning/ 308
