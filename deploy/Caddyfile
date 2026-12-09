@@ -3,7 +3,6 @@
 #   /vi/…, /en/…         → the module's pages;  /assets, /files, /config.js are shared by both languages
 #   /lab/…               → Forecasting Lab (Streamlit, internal port 8501, bilingual via ?lang=)
 #   /api/…               → integration API for the other ERX modules (FastAPI, internal port 8000)
-#   /api/auth/…          → Google login gate (FastAPI, internal port 8100) — protects EVERYTHING above
 #   /demand-planning/…   → the SAME module mounted under a sub-path, exactly as ERX's central site will host it
 #                          (proves every link is relative; the Lab is reached at /demand-planning/lab/)
 {
@@ -31,6 +30,10 @@
 	}
 	forward_auth @erx_protected 127.0.0.1:8100 {
 		uri /auth/check
+		# Bỏ 2 header nâng cấp kết nối khi hỏi cổng đăng nhập. Thiếu 2 dòng này,
+		# kết nối WebSocket của Forecasting Lab (Streamlit) bị chặn 403 và Lab chỉ hiện khung xám.
+		header_up -Connection
+		header_up -Upgrade
 		copy_headers X-Auth-User-Email
 	}
 	handle /api/auth/* {
