@@ -10,3 +10,5 @@ fastapi>=0.110,<1
 uvicorn>=0.29,<1
 segno>=1.6,<2
 lightgbm==4.7.0
+# LightGBM dùng giao diện scikit-learn (LGBMRegressor) ở Buổi 7 — thiếu gói này thì trang Buổi 7 báo lỗi
+scikit-learn==1.9.1
